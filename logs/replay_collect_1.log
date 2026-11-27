@@ -1,0 +1,6 @@
+seed 105: 601 questions, 2 deaths, 404 unique so far
+seed 106: 602 questions, 3 deaths, 610 unique so far
+seed 107: 603 questions, 8 deaths, 671 unique so far
+seed 108: 604 questions, 6 deaths, 778 unique so far
+seed 109: 603 questions, 6 deaths, 827 unique so far
+saved results/replay_parts/part1.json: 827 unique questions from 3013; {'air_safe': 255, 'calm': 1, 'ground_best': 316, 'air_unsafe': 235, 'ground_unsafe': 20}

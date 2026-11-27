@@ -1,0 +1,38 @@
+{
+  "github_commit": "d5f9ef0fd9bde185df0ceaad4f4ecc6cfe8c34f6",
+  "github_files": [
+    "evaluation/bon_eval.py",
+    "examples/common.py",
+    "examples/t_rex/README.md",
+    "examples/t_rex/results/clm_realtime.json",
+    "examples/t_rex/results/jev_realtime.json",
+    "examples/t_rex/run.py",
+    "examples/t_rex/trex/__init__.py",
+    "examples/t_rex/trex/backends.py",
+    "examples/t_rex/trex/brain.py",
+    "examples/t_rex/trex/course.py",
+    "examples/t_rex/trex/engine.py",
+    "examples/t_rex/trex/match.py",
+    "examples/t_rex/trex/pilot.py",
+    "examples/t_rex/trex/planner.py",
+    "examples/t_rex/trex/safety.py",
+    "preprocessing/hf_embeddings.py"
+  ],
+  "Contrastive-LM/deepswe-clm-heads-8k": {
+    "revision": "c60876f3fdf7a75dc58d33b776e469b7e903d0ee",
+    "files": [
+      ".gitattributes",
+      "README.md",
+      "best_head.pt",
+      "config.json",
+      "heldout_tasks.json",
+      "split_summary.json",
+      "task_split.json",
+      "train_tasks.json",
+      "verification.json"
+    ]
+  },
+  "Contrastive-LM/deepswe-clm-embeddings-8k": {
+    "error": "404 Client Error. (Request ID: Root=1-6afc9938-4f108c7d332fa20c7778d200;307b4b3c-8614-40be-923f-f82a9cc52cc4)\n\nRepository Not Found for url: https://huggingface.co/api/datasets/Contrastive-LM/deepswe-clm-embeddings-8k.\nPlease make sure you specified the correct `repo_id` and `repo_type`.\nIf you are trying to access a private or gated repo, make sure you are authenticated and your token has the required permissions.\nFor more details, see https://huggingface.co/docs/huggingface_hub/authentication"
+  }
+}

@@ -1,0 +1,52 @@
+{
+ "summary": {
+  "model": "qwen-clm-v0.1-8b",
+  "endpoint": "http://127.0.0.1:8767 · qwen-clm-v0.1-8b · 6 requests in flight",
+  "mode": "realtime",
+  "shield": true,
+  "course_style": "original",
+  "prompt": "labeled",
+  "duration_s": 10.0,
+  "seeds": 1,
+  "survived": 1,
+  "deaths": 0,
+  "mean_best_score": 89.0,
+  "mean_decisions": 118.0,
+  "mean_agreement_with_planner": 0.932,
+  "latency_ms_p50_median": 149.3,
+  "model_ms_p50_median": 89.9,
+  "errors": 0,
+  "answers_discarded": 70,
+  "shield_interventions": 24,
+  "inflight": 6
+ },
+ "results": [
+  {
+   "seed": 0,
+   "survived": true,
+   "deaths": 0,
+   "best_score": 89,
+   "scores": [
+    89
+   ],
+   "decisions": 118,
+   "agreement_with_planner": 0.932,
+   "latency_ms_p50": 149.3,
+   "latency_ms_p95": 310.7,
+   "model_ms_p50": 89.9,
+   "answers_discarded": 70,
+   "errors": 0,
+   "last_error": null,
+   "best_effort_decisions": 4,
+   "shield_interventions": 7,
+   "arrival_saves": 15,
+   "emergency_saves": 2,
+   "input_tokens": 0,
+   "game_seconds": 10.0,
+   "wall_seconds": 10.0,
+   "host_stall_seconds_dropped": 0.0,
+   "model": "qwen-clm-v0.1-8b",
+   "endpoint": "http://127.0.0.1:8767 · qwen-clm-v0.1-8b · 6 requests in flight"
+  }
+ ]
+}

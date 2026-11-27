@@ -1,0 +1,4 @@
+../stage1_qwen_1m_s0/best_replay.pt                     {"deaths": 4, "survived": 3, "mean_best_score": 588.0, "mean_agreement_with_planner": 0.702, "seeds": 5}
+../stage1_qwen_1m_s1/epoch048.pt                        {"deaths": 19, "survived": 0, "mean_best_score": 232.2, "mean_agreement_with_planner": 0.746, "seeds": 5}
+../stage1_qwen_1m_s2/epoch096.pt                        {"deaths": 41, "survived": 0, "mean_best_score": 92.0, "mean_agreement_with_planner": 0.578, "seeds": 5}
+vector cache qwen: 2745 -> 2870 texts

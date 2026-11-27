@@ -1,0 +1,636 @@
+{
+ "config": {
+  "format": "qwen",
+  "data": [
+   "qwen_pretrain_cache/shard_00"
+  ],
+  "max_pairs": 3000000,
+  "init": "stage1_qwen_3m_replay/best_replay.pt",
+  "schedule": "6:3e-5",
+  "batch_size": 8192,
+  "probe": "probe_cache_qwen.pt",
+  "hardneg": "qwen_hardneg_cache",
+  "hard_neg_weight": 2.0,
+  "replay": "replay_cache_qwen.pt",
+  "save_every": 0,
+  "seed": 0,
+  "device": "cuda:1",
+  "out": "stage2q_hn_improve"
+ },
+ "pairs": 3000000,
+ "epochs": [
+  {
+   "epoch": 0,
+   "val_loss": 1.0743486015027741,
+   "val_top1_1024": 0.7219620577679029,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.37,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.667,
+    "guided (harness)": 1.0,
+    "mean_labelled": 0.933
+   },
+   "replay": {
+    "air_unsafe": {
+     "n": 496,
+     "agree": 0.99,
+     "unsafe": 0.01
+    },
+    "air_safe": {
+     "n": 722,
+     "agree": 0.521,
+     "unsafe": 0.0
+    },
+    "ground_unsafe": {
+     "n": 71,
+     "agree": 0.93,
+     "unsafe": 0.0
+    },
+    "ground_best": {
+     "n": 706,
+     "agree": 0.892,
+     "unsafe": 0.0
+    },
+    "calm": {
+     "n": 1,
+     "agree": 0.0,
+     "unsafe": 0.0
+    },
+    "patterns": {
+     "air: unsafe=- best=duck": {
+      "n": 346,
+      "agree": 0.0,
+      "safe": 1.0
+     },
+     "air: unsafe=- best=run": {
+      "n": 376,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "air: unsafe=duck best=run": {
+      "n": 464,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "air: unsafe=jump+run best=duck": {
+      "n": 32,
+      "agree": 0.844,
+      "safe": 0.844
+     },
+     "ground: unsafe=- best=jump": {
+      "n": 165,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "ground: unsafe=- best=run": {
+      "n": 541,
+      "agree": 0.86,
+      "safe": 1.0
+     },
+     "ground: unsafe=duck+run best=jump": {
+      "n": 40,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "ground: unsafe=jump best=run": {
+      "n": 31,
+      "agree": 0.839,
+      "safe": 1.0
+     }
+    },
+    "safe_macro": 0.961,
+    "agree_macro": 0.818
+   }
+  },
+  {
+   "epoch": 1,
+   "lr": 3e-05,
+   "train_loss": 2.461990832080484,
+   "val_loss": 1.0996766484103597,
+   "val_top1_1024": 0.7063749786361305,
+   "seconds": 206.3,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.5,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.741,
+    "guided (harness)": 1.0,
+    "mean_labelled": 0.948
+   },
+   "replay": {
+    "air_unsafe": {
+     "n": 496,
+     "agree": 1.0,
+     "unsafe": 0.0
+    },
+    "air_safe": {
+     "n": 722,
+     "agree": 0.972,
+     "unsafe": 0.0
+    },
+    "ground_unsafe": {
+     "n": 71,
+     "agree": 1.0,
+     "unsafe": 0.0
+    },
+    "ground_best": {
+     "n": 706,
+     "agree": 1.0,
+     "unsafe": 0.0
+    },
+    "calm": {
+     "n": 1,
+     "agree": 0.0,
+     "unsafe": 0.0
+    },
+    "patterns": {
+     "air: unsafe=- best=duck": {
+      "n": 346,
+      "agree": 0.942,
+      "safe": 1.0
+     },
+     "air: unsafe=- best=run": {
+      "n": 376,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "air: unsafe=duck best=run": {
+      "n": 464,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "air: unsafe=jump+run best=duck": {
+      "n": 32,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "ground: unsafe=- best=jump": {
+      "n": 165,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "ground: unsafe=- best=run": {
+      "n": 541,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "ground: unsafe=duck+run best=jump": {
+      "n": 40,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "ground: unsafe=jump best=run": {
+      "n": 31,
+      "agree": 1.0,
+      "safe": 1.0
+     }
+    },
+    "safe_macro": 1.0,
+    "agree_macro": 0.993
+   }
+  },
+  {
+   "epoch": 2,
+   "lr": 3e-05,
+   "train_loss": 2.434078806879253,
+   "val_loss": 1.097587884118304,
+   "val_top1_1024": 0.7070586224576996,
+   "seconds": 119.3,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.444,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.667,
+    "guided (harness)": 1.0,
+    "mean_labelled": 0.933
+   },
+   "replay": {
+    "air_unsafe": {
+     "n": 496,
+     "agree": 1.0,
+     "unsafe": 0.0
+    },
+    "air_safe": {
+     "n": 722,
+     "agree": 0.999,
+     "unsafe": 0.0
+    },
+    "ground_unsafe": {
+     "n": 71,
+     "agree": 1.0,
+     "unsafe": 0.0
+    },
+    "ground_best": {
+     "n": 706,
+     "agree": 1.0,
+     "unsafe": 0.0
+    },
+    "calm": {
+     "n": 1,
+     "agree": 0.0,
+     "unsafe": 0.0
+    },
+    "patterns": {
+     "air: unsafe=- best=duck": {
+      "n": 346,
+      "agree": 0.997,
+      "safe": 1.0
+     },
+     "air: unsafe=- best=run": {
+      "n": 376,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "air: unsafe=duck best=run": {
+      "n": 464,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "air: unsafe=jump+run best=duck": {
+      "n": 32,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "ground: unsafe=- best=jump": {
+      "n": 165,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "ground: unsafe=- best=run": {
+      "n": 541,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "ground: unsafe=duck+run best=jump": {
+      "n": 40,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "ground: unsafe=jump best=run": {
+      "n": 31,
+      "agree": 1.0,
+      "safe": 1.0
+     }
+    },
+    "safe_macro": 1.0,
+    "agree_macro": 1.0
+   }
+  },
+  {
+   "epoch": 3,
+   "lr": 3e-05,
+   "train_loss": 2.4195879956277317,
+   "val_loss": 1.0941125967139527,
+   "val_top1_1024": 0.7075713553238763,
+   "seconds": 98.4,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.519,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.87,
+    "guided (harness)": 1.0,
+    "mean_labelled": 0.974
+   },
+   "replay": {
+    "air_unsafe": {
+     "n": 496,
+     "agree": 1.0,
+     "unsafe": 0.0
+    },
+    "air_safe": {
+     "n": 722,
+     "agree": 1.0,
+     "unsafe": 0.0
+    },
+    "ground_unsafe": {
+     "n": 71,
+     "agree": 1.0,
+     "unsafe": 0.0
+    },
+    "ground_best": {
+     "n": 706,
+     "agree": 1.0,
+     "unsafe": 0.0
+    },
+    "calm": {
+     "n": 1,
+     "agree": 0.0,
+     "unsafe": 0.0
+    },
+    "patterns": {
+     "air: unsafe=- best=duck": {
+      "n": 346,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "air: unsafe=- best=run": {
+      "n": 376,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "air: unsafe=duck best=run": {
+      "n": 464,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "air: unsafe=jump+run best=duck": {
+      "n": 32,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "ground: unsafe=- best=jump": {
+      "n": 165,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "ground: unsafe=- best=run": {
+      "n": 541,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "ground: unsafe=duck+run best=jump": {
+      "n": 40,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "ground: unsafe=jump best=run": {
+      "n": 31,
+      "agree": 1.0,
+      "safe": 1.0
+     }
+    },
+    "safe_macro": 1.0,
+    "agree_macro": 1.0
+   }
+  },
+  {
+   "epoch": 4,
+   "lr": 3e-05,
+   "train_loss": 2.40824878017017,
+   "val_loss": 1.088222014908097,
+   "val_top1_1024": 0.7106135703298582,
+   "seconds": 104.1,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.444,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.759,
+    "guided (harness)": 1.0,
+    "mean_labelled": 0.952
+   },
+   "replay": {
+    "air_unsafe": {
+     "n": 496,
+     "agree": 1.0,
+     "unsafe": 0.0
+    },
+    "air_safe": {
+     "n": 722,
+     "agree": 1.0,
+     "unsafe": 0.0
+    },
+    "ground_unsafe": {
+     "n": 71,
+     "agree": 1.0,
+     "unsafe": 0.0
+    },
+    "ground_best": {
+     "n": 706,
+     "agree": 1.0,
+     "unsafe": 0.0
+    },
+    "calm": {
+     "n": 1,
+     "agree": 0.0,
+     "unsafe": 0.0
+    },
+    "patterns": {
+     "air: unsafe=- best=duck": {
+      "n": 346,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "air: unsafe=- best=run": {
+      "n": 376,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "air: unsafe=duck best=run": {
+      "n": 464,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "air: unsafe=jump+run best=duck": {
+      "n": 32,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "ground: unsafe=- best=jump": {
+      "n": 165,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "ground: unsafe=- best=run": {
+      "n": 541,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "ground: unsafe=duck+run best=jump": {
+      "n": 40,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "ground: unsafe=jump best=run": {
+      "n": 31,
+      "agree": 1.0,
+      "safe": 1.0
+     }
+    },
+    "safe_macro": 1.0,
+    "agree_macro": 1.0
+   }
+  },
+  {
+   "epoch": 5,
+   "lr": 3e-05,
+   "train_loss": 2.3979612047494596,
+   "val_loss": 1.0897350885667998,
+   "val_top1_1024": 0.7088019142027004,
+   "seconds": 106.4,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.5,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.778,
+    "guided (harness)": 1.0,
+    "mean_labelled": 0.956
+   },
+   "replay": {
+    "air_unsafe": {
+     "n": 496,
+     "agree": 1.0,
+     "unsafe": 0.0
+    },
+    "air_safe": {
+     "n": 722,
+     "agree": 1.0,
+     "unsafe": 0.0
+    },
+    "ground_unsafe": {
+     "n": 71,
+     "agree": 1.0,
+     "unsafe": 0.0
+    },
+    "ground_best": {
+     "n": 706,
+     "agree": 1.0,
+     "unsafe": 0.0
+    },
+    "calm": {
+     "n": 1,
+     "agree": 0.0,
+     "unsafe": 0.0
+    },
+    "patterns": {
+     "air: unsafe=- best=duck": {
+      "n": 346,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "air: unsafe=- best=run": {
+      "n": 376,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "air: unsafe=duck best=run": {
+      "n": 464,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "air: unsafe=jump+run best=duck": {
+      "n": 32,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "ground: unsafe=- best=jump": {
+      "n": 165,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "ground: unsafe=- best=run": {
+      "n": 541,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "ground: unsafe=duck+run best=jump": {
+      "n": 40,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "ground: unsafe=jump best=run": {
+      "n": 31,
+      "agree": 1.0,
+      "safe": 1.0
+     }
+    },
+    "safe_macro": 1.0,
+    "agree_macro": 1.0
+   }
+  },
+  {
+   "epoch": 6,
+   "lr": 3e-05,
+   "train_loss": 2.3879311523310633,
+   "val_loss": 1.084378571623188,
+   "val_top1_1024": 0.7111946675781917,
+   "seconds": 105.4,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.444,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.778,
+    "guided (harness)": 1.0,
+    "mean_labelled": 0.956
+   },
+   "replay": {
+    "air_unsafe": {
+     "n": 496,
+     "agree": 1.0,
+     "unsafe": 0.0
+    },
+    "air_safe": {
+     "n": 722,
+     "agree": 1.0,
+     "unsafe": 0.0
+    },
+    "ground_unsafe": {
+     "n": 71,
+     "agree": 1.0,
+     "unsafe": 0.0
+    },
+    "ground_best": {
+     "n": 706,
+     "agree": 1.0,
+     "unsafe": 0.0
+    },
+    "calm": {
+     "n": 1,
+     "agree": 0.0,
+     "unsafe": 0.0
+    },
+    "patterns": {
+     "air: unsafe=- best=duck": {
+      "n": 346,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "air: unsafe=- best=run": {
+      "n": 376,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "air: unsafe=duck best=run": {
+      "n": 464,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "air: unsafe=jump+run best=duck": {
+      "n": 32,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "ground: unsafe=- best=jump": {
+      "n": 165,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "ground: unsafe=- best=run": {
+      "n": 541,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "ground: unsafe=duck+run best=jump": {
+      "n": 40,
+      "agree": 1.0,
+      "safe": 1.0
+     },
+     "ground: unsafe=jump best=run": {
+      "n": 31,
+      "agree": 1.0,
+      "safe": 1.0
+     }
+    },
+    "safe_macro": 1.0,
+    "agree_macro": 1.0
+   }
+  }
+ ]
+}

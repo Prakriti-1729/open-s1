@@ -1,0 +1,7 @@
+../stage1_qwen_3m_s0/epoch010.pt                        {"deaths": 12, "survived": 0, "mean_best_score": 303.0, "mean_agreement_with_planner": 0.719, "seeds": 5}
+../stage1_qwen_3m_s1/epoch048.pt                        {"deaths": 38, "survived": 0, "mean_best_score": 111.2, "mean_agreement_with_planner": 0.325, "seeds": 5}
+../stage1_qwen_3m_s2/epoch030.pt                        {"deaths": 16, "survived": 0, "mean_best_score": 231.2, "mean_agreement_with_planner": 0.409, "seeds": 5}
+../stage1_qwen_6m/epoch006.pt                           {"deaths": 43, "survived": 0, "mean_best_score": 87.0, "mean_agreement_with_planner": 0.221, "seeds": 5}
+../stage1_qwen_10m/epoch006.pt                          {"deaths": 44, "survived": 0, "mean_best_score": 86.8, "mean_agreement_with_planner": 0.161, "seeds": 5}
+../stage1_qwen_3m/epoch030.pt                           {"deaths": 31, "survived": 0, "mean_best_score": 141.6, "mean_agreement_with_planner": 0.337, "seeds": 5}
+vector cache qwen: 2398 -> 2491 texts

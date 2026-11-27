@@ -1,0 +1,83 @@
+{
+  "summary": {
+    "model": "random",
+    "endpoint": "SystemOne local",
+    "mode": "realtime",
+    "shield": false,
+    "course_style": "original",
+    "prompt": "labeled",
+    "duration_s": 10.0,
+    "seeds": 2,
+    "survived": 0,
+    "deaths": 2,
+    "mean_best_score": 46.0,
+    "mean_decisions": 0.0,
+    "mean_agreement_with_planner": 0.0,
+    "latency_ms_p50_median": 0.0,
+    "model_ms_p50_median": 0.0,
+    "errors": 68,
+    "answers_discarded": 68,
+    "shield_interventions": 0,
+    "emergency_saves": 0,
+    "arrival_saves": 0,
+    "inflight": 6
+  },
+  "results": [
+    {
+      "seed": 0,
+      "survived": false,
+      "deaths": 1,
+      "best_score": 46,
+      "scores": [
+        46,
+        27
+      ],
+      "decisions": 0,
+      "agreement_with_planner": null,
+      "latency_ms_p50": null,
+      "latency_ms_p95": null,
+      "model_ms_p50": null,
+      "answers_discarded": 34,
+      "errors": 34,
+      "last_error": "too many values to unpack (expected 3)",
+      "best_effort_decisions": 0,
+      "shield_interventions": 0,
+      "arrival_saves": 0,
+      "emergency_saves": 0,
+      "input_tokens": 0,
+      "game_seconds": 8.5,
+      "wall_seconds": 10.0,
+      "host_stall_seconds_dropped": 0.0,
+      "model": "policy-random",
+      "endpoint": "Policy: random"
+    },
+    {
+      "seed": 1,
+      "survived": false,
+      "deaths": 1,
+      "best_score": 46,
+      "scores": [
+        46,
+        27
+      ],
+      "decisions": 0,
+      "agreement_with_planner": null,
+      "latency_ms_p50": null,
+      "latency_ms_p95": null,
+      "model_ms_p50": null,
+      "answers_discarded": 34,
+      "errors": 34,
+      "last_error": "too many values to unpack (expected 3)",
+      "best_effort_decisions": 0,
+      "shield_interventions": 0,
+      "arrival_saves": 0,
+      "emergency_saves": 0,
+      "input_tokens": 0,
+      "game_seconds": 8.5,
+      "wall_seconds": 10.0,
+      "host_stall_seconds_dropped": 0.0,
+      "model": "policy-random",
+      "endpoint": "Policy: random"
+    }
+  ]
+}

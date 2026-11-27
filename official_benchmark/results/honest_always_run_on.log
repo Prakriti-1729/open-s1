@@ -1,0 +1,5 @@
+[always_run_realtime_guarded seed=0] survived=True deaths=0 best_score=697 decisions=6369 agreement=0.76 latency_p50=15.7ms model_p50=0ms errors=0 emerg=2 arr=42 enc_ms=0.0 head_ms=0.0 last_error=None
+[always_run_realtime_guarded seed=1] survived=True deaths=0 best_score=697 decisions=6526 agreement=0.728 latency_p50=15.7ms model_p50=0ms errors=0 emerg=4 arr=44 enc_ms=0.0 head_ms=0.0 last_error=None
+[always_run_realtime_guarded seed=2] survived=True deaths=0 best_score=697 decisions=6451 agreement=0.738 latency_p50=15.7ms model_p50=0ms errors=0 emerg=3 arr=44 enc_ms=0.0 head_ms=0.0 last_error=None
+[always_run_realtime_guarded seed=3] survived=True deaths=0 best_score=697 decisions=6554 agreement=0.732 latency_p50=15.7ms model_p50=0ms errors=0 emerg=3 arr=44 enc_ms=0.0 head_ms=0.0 last_error=None
+[always_run_realtime_guarded seed=4] survived=True deaths=0 best_score=697 decisions=6332 agreement=0.735 latency_p50=15.7ms model_p50=0ms errors=0 emerg=3 arr=44 enc_ms=0.0 head_ms=0.0 last_error=None

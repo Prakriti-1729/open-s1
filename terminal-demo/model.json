@@ -1,0 +1,9 @@
+{
+  "label": "Gemma 4 12B · Aligned Stage 3",
+  "adapter": "model_adapter:GemmaTerminal",
+  "checkpoint": "/home/praks/work/system-one/stage3_head_training_aligned/best.pt",
+  "backbone": "/home/praks/.cache/huggingface/hub/models--google--gemma-4-12B/snapshots/1a2c7729392586f5ecddae8807ee2ef741eabb9a",
+  "device": "cuda:1",
+  "state_tokens": 2048,
+  "action_tokens": 512
+}

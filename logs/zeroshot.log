@@ -1,0 +1,72 @@
+/home/praks/work/system-one/official_benchmark/benchmark_honest.py:71: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  self.logit_scale = float(torch.exp(logit_scale.clamp(max=100.0)))
+============================================================
+STEP 1: Print Stage 3 Training Data Examples
+============================================================
+
+Stage 3 training data path: /home/praks/work/system-one/stage3_agent_cache/
+Note: Data stored as 3840-dim embeddings (not raw text)
+
+Data keys: ['state', 'action', 'trajectory_ids', 'validation', 'keys', 'action_hashes']
+Sample count: 1024
+Embedding dimension: 3840
+
+First 3 samples (embeddings):
+  Sample 1: state emb shape=torch.Size([3840]), action emb shape=torch.Size([3840])
+  Sample 2: state emb shape=torch.Size([3840]), action emb shape=torch.Size([3840])
+  Sample 3: state emb shape=torch.Size([3840]), action emb shape=torch.Size([3840])
+
+Checkpoint keys: ['state_head', 'action_head', 'logit_scale', 'epoch', 'history']
+History keys: dict_keys(['train_loss', 'train_accuracy', 'validation_loss', 'validation_accuracy'])
+
+============================================================
+STEP 2-3: Evaluate Text Templates
+============================================================
+
+Loading planner data...
+Loaded 180000 samples
+
+Loading Stage 3 checkpoint...
+Loading weights:   0%|          | 0/677 [00:00<?, ?it/s]Loading weights:   0%|          | 3/677 [00:00<00:33, 20.42it/s]Loading weights:   3%|▎         | 22/677 [00:00<00:06, 103.93it/s]Loading weights:   8%|▊         | 56/677 [00:00<00:03, 199.60it/s]Loading weights:  12%|█▏        | 83/677 [00:00<00:02, 217.51it/s]Loading weights:  16%|█▌        | 106/677 [00:00<00:02, 215.35it/s]Loading weights:  19%|█▉        | 132/677 [00:00<00:02, 219.83it/s]Loading weights:  24%|██▍       | 161/677 [00:00<00:02, 233.14it/s]Loading weights:  28%|██▊       | 187/677 [00:00<00:02, 228.68it/s]Loading weights:  33%|███▎      | 224/677 [00:01<00:01, 265.38it/s]Loading weights:  37%|███▋      | 251/677 [00:01<00:01, 265.84it/s]Loading weights:  41%|████      | 278/677 [00:01<00:01, 256.42it/s]Loading weights:  45%|████▍     | 304/677 [00:01<00:01, 253.10it/s]Loading weights:  49%|████▊     | 330/677 [00:01<00:01, 243.29it/s]Loading weights:  52%|█████▏    | 355/677 [00:01<00:01, 224.77it/s]Loading weights:  56%|█████▌    | 380/677 [00:01<00:01, 228.16it/s]Loading weights:  60%|█████▉    | 404/677 [00:01<00:01, 223.38it/s]Loading weights:  63%|██████▎   | 427/677 [00:01<00:01, 217.05it/s]Loading weights:  66%|██████▋   | 450/677 [00:02<00:01, 217.81it/s]Loading weights:  71%|███████   | 478/677 [00:02<00:00, 218.54it/s]Loading weights:  75%|███████▍  | 505/677 [00:02<00:00, 228.29it/s]Loading weights:  79%|███████▊  | 533/677 [00:02<00:00, 224.48it/s]Loading weights:  83%|████████▎ | 561/677 [00:02<00:00, 238.92it/s]Loading weights:  87%|████████▋ | 587/677 [00:02<00:00, 241.18it/s]Loading weights:  91%|█████████ | 615/677 [00:02<00:00, 248.78it/s]Loading weights:  95%|█████████▍| 643/677 [00:02<00:00, 249.54it/s]Loading weights:  99%|█████████▉| 669/677 [00:02<00:00, 240.60it/s]Loading weights: 100%|██████████| 677/677 [00:02<00:00, 230.39it/s]
+Stage 3 loaded successfully
+
+Evaluating all 8 combinations...
+Progress (per combination):
+  T1_A1: 50.0% overall, jump=100.0%, run=0.0%
+  T1_A2: 50.0% overall, jump=100.0%, run=0.0%
+  T2_A1: 50.0% overall, jump=100.0%, run=0.0%
+  T2_A2: 50.0% overall, jump=100.0%, run=0.0%
+  T3_A1: 50.0% overall, jump=100.0%, run=0.0%
+  T3_A2: 54.9% overall, jump=100.0%, run=9.8%
+  T4_A1: 50.0% overall, jump=100.0%, run=0.0%
+  T4_A2: 50.0% overall, jump=100.0%, run=0.0%
+
+------------------------------------------------------------
+RESULTS (Accuracy)
+------------------------------------------------------------
+Template        Overall     Jump      Run  Correct    Total
+-------------------------------------------------------
+T1_A1             50.0%   100.0%     0.0%     2281     4562
+T1_A2             50.0%   100.0%     0.0%     2281     4562
+T2_A1             50.0%   100.0%     0.0%     2281     4562
+T2_A2             50.0%   100.0%     0.0%     2281     4562
+T3_A1             50.0%   100.0%     0.0%     2281     4562
+T3_A2             54.9%   100.0%     9.8%     2504     4562
+T4_A1             50.0%   100.0%     0.0%     2281     4562
+T4_A2             50.0%   100.0%     0.0%     2281     4562
+------------------------------------------------------------
+
+Chance baseline (binary jump vs run): 50.0%
+
+Text cache saved to: /home/praks/work/system-one/official_benchmark/data/text_cache.pt
+Results saved to: /home/praks/work/system-one/official_benchmark/results/zeroshot_results.json
+
+============================================================
+TEMPLATE FUNCTIONS (for import)
+============================================================
+
+These functions are defined in zeroshot_prompts.py:
+  - T1, T2, T3, T4: state text templates
+  - A1, A2: action text generators
+  - get_template_functions(): returns all templates

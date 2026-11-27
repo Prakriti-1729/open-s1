@@ -1,0 +1,4 @@
+../stage1_qwen_6m_s1/epoch009.pt                        {"deaths": 59, "survived": 0, "mean_best_score": 50.6, "mean_agreement_with_planner": 0.59, "seeds": 5}
+../stage1_qwen_6m_s2/epoch015.pt                        {"deaths": 60, "survived": 0, "mean_best_score": 49.6, "mean_agreement_with_planner": 0.047, "seeds": 5}
+../stage1_qwen_10m_s1/epoch003.pt                       {"deaths": 46, "survived": 0, "mean_best_score": 80.2, "mean_agreement_with_planner": 0.217, "seeds": 5}
+vector cache qwen: 2870 -> 2870 texts

@@ -1,0 +1,5 @@
+[stage1_realtime_noguarded seed=0] survived=False deaths=10 best_score=46 decisions=855 agreement=0.0 latency_p50=61.6ms model_p50=0.5ms errors=0 emerg=0 arr=0 enc_ms=51.2 head_ms=0.5 last_error=None
+[stage1_realtime_noguarded seed=1] survived=False deaths=10 best_score=46 decisions=865 agreement=0.0 latency_p50=61.3ms model_p50=0.5ms errors=0 emerg=0 arr=0 enc_ms=50.9 head_ms=0.5 last_error=None
+[stage1_realtime_noguarded seed=2] survived=False deaths=10 best_score=46 decisions=843 agreement=0.0 latency_p50=62.5ms model_p50=0.5ms errors=0 emerg=0 arr=0 enc_ms=51.0 head_ms=0.5 last_error=None
+[stage1_realtime_noguarded seed=3] survived=False deaths=10 best_score=46 decisions=750 agreement=0.0 latency_p50=68.7ms model_p50=5.7ms errors=0 emerg=0 arr=0 enc_ms=50.7 head_ms=5.7 last_error=None
+[stage1_realtime_noguarded seed=4] survived=False deaths=10 best_score=46 decisions=761 agreement=0.0 latency_p50=67.8ms model_p50=5.6ms errors=0 emerg=0 arr=0 enc_ms=51.5 head_ms=5.6 last_error=None

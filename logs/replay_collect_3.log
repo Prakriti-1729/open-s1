@@ -1,0 +1,6 @@
+seed 115: 603 questions, 5 deaths, 300 unique so far
+seed 116: 603 questions, 8 deaths, 415 unique so far
+seed 117: 603 questions, 4 deaths, 557 unique so far
+seed 118: 602 questions, 6 deaths, 620 unique so far
+seed 119: 602 questions, 4 deaths, 712 unique so far
+saved results/replay_parts/part3.json: 712 unique questions from 3013; {'air_safe': 215, 'calm': 1, 'ground_best': 258, 'air_unsafe': 223, 'ground_unsafe': 15}

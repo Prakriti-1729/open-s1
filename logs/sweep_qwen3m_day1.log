@@ -1,0 +1,11 @@
+clm                                                     {"deaths": 23, "survived": 1, "mean_best_score": 311.6, "mean_agreement_with_planner": 0.867, "seeds": 5}
+../stage1_qwen_3m/epoch001.pt                           {"deaths": 60, "survived": 0, "mean_best_score": 49.6, "mean_agreement_with_planner": 0.285, "seeds": 5}
+../stage1_qwen_3m/epoch003.pt                           {"deaths": 60, "survived": 0, "mean_best_score": 46.0, "mean_agreement_with_planner": 0.554, "seeds": 5}
+../stage1_qwen_3m/epoch005.pt                           {"deaths": 60, "survived": 0, "mean_best_score": 48.0, "mean_agreement_with_planner": 0.568, "seeds": 5}
+../stage1_qwen_3m/epoch008.pt                           {"deaths": 59, "survived": 0, "mean_best_score": 57.2, "mean_agreement_with_planner": 0.564, "seeds": 5}
+../stage1_qwen_3m/epoch010.pt                           {"deaths": 47, "survived": 0, "mean_best_score": 82.6, "mean_agreement_with_planner": 0.568, "seeds": 5}
+../stage1_qwen_3m/epoch020.pt                           {"deaths": 37, "survived": 0, "mean_best_score": 107.6, "mean_agreement_with_planner": 0.567, "seeds": 5}
+../stage1_qwen_3m/epoch030.pt                           {"deaths": 34, "survived": 0, "mean_best_score": 128.0, "mean_agreement_with_planner": 0.307, "seeds": 5}
+../stage1_qwen_3m/epoch040.pt                           {"deaths": 52, "survived": 0, "mean_best_score": 74.2, "mean_agreement_with_planner": 0.131, "seeds": 5}
+../stage1_qwen_3m/latest.pt                             {"deaths": 60, "survived": 0, "mean_best_score": 50.0, "mean_agreement_with_planner": 0.065, "seeds": 5}
+vector cache qwen: 638 -> 1129 texts

@@ -1,0 +1,80 @@
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   6%|▌         | 22/398 [00:00<00:01, 216.65it/s]Loading weights:  14%|█▍        | 55/398 [00:00<00:01, 281.57it/s]Loading weights:  22%|██▏       | 86/398 [00:00<00:01, 291.81it/s]Loading weights:  30%|██▉       | 119/398 [00:00<00:00, 300.76it/s]Loading weights:  39%|███▊      | 154/398 [00:00<00:00, 317.83it/s]Loading weights:  47%|████▋     | 186/398 [00:00<00:00, 318.43it/s]Loading weights:  55%|█████▍    | 218/398 [00:00<00:00, 312.98it/s]Loading weights:  63%|██████▎   | 252/398 [00:00<00:00, 321.34it/s]Loading weights:  72%|███████▏  | 286/398 [00:00<00:00, 326.97it/s]Loading weights:  81%|████████  | 322/398 [00:01<00:00, 334.38it/s]Loading weights:  89%|████████▉ | 356/398 [00:01<00:00, 331.60it/s]Loading weights:  98%|█████████▊| 390/398 [00:01<00:00, 331.60it/s]Loading weights: 100%|██████████| 398/398 [00:01<00:00, 322.50it/s]
+[transformers] [1mQwen3Model LOAD REPORT[0m from: /home/praks/.cache/huggingface/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218
+Key            | Status     |  | 
+---------------+------------+--+-
+lm_head.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[clm_realtime_noguarded_labeled seed=0] survived=False deaths=6 best_score=118 decisions=1766 agreement=0.89 latency_p50=37.1ms model_p50=26.3ms errors=0 emerg=0 arr=0 enc_ms=25.9 head_ms=0.4 last_error=None
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   4%|▍         | 15/398 [00:00<00:02, 138.35it/s]Loading weights:  12%|█▏        | 49/398 [00:00<00:01, 249.78it/s]Loading weights:  21%|██        | 83/398 [00:00<00:01, 289.48it/s]Loading weights:  31%|███       | 124/398 [00:00<00:00, 326.34it/s]Loading weights:  40%|███▉      | 158/398 [00:00<00:00, 326.74it/s]Loading weights:  48%|████▊     | 191/398 [00:00<00:00, 324.72it/s]Loading weights:  56%|█████▋    | 224/398 [00:00<00:00, 325.43it/s]Loading weights:  65%|██████▍   | 258/398 [00:00<00:00, 324.06it/s]Loading weights:  73%|███████▎  | 291/398 [00:00<00:00, 323.30it/s]Loading weights:  84%|████████▎ | 333/398 [00:01<00:00, 346.27it/s]Loading weights:  92%|█████████▏| 368/398 [00:01<00:00, 330.19it/s]Loading weights: 100%|██████████| 398/398 [00:01<00:00, 322.78it/s]
+[transformers] [1mQwen3Model LOAD REPORT[0m from: /home/praks/.cache/huggingface/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218
+Key            | Status     |  | 
+---------------+------------+--+-
+lm_head.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[clm_realtime_noguarded_labeled seed=1] survived=False deaths=8 best_score=100 decisions=1736 agreement=0.9 latency_p50=35.8ms model_p50=25.9ms errors=0 emerg=0 arr=0 enc_ms=25.5 head_ms=0.4 last_error=None
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   4%|▍         | 15/398 [00:00<00:02, 139.56it/s]Loading weights:  12%|█▏        | 49/398 [00:00<00:01, 248.30it/s]Loading weights:  21%|██        | 82/398 [00:00<00:01, 277.85it/s]Loading weights:  29%|██▉       | 115/398 [00:00<00:00, 296.22it/s]Loading weights:  37%|███▋      | 148/398 [00:00<00:00, 307.78it/s]Loading weights:  45%|████▌     | 181/398 [00:00<00:00, 312.25it/s]Loading weights:  54%|█████▍    | 214/398 [00:00<00:00, 316.00it/s]Loading weights:  63%|██████▎   | 251/398 [00:00<00:00, 331.26it/s]Loading weights:  72%|███████▏  | 285/398 [00:00<00:00, 332.92it/s]Loading weights:  81%|████████  | 323/398 [00:01<00:00, 341.76it/s]Loading weights:  90%|████████▉ | 358/398 [00:01<00:00, 328.82it/s]Loading weights:  98%|█████████▊| 391/398 [00:01<00:00, 326.51it/s]Loading weights: 100%|██████████| 398/398 [00:01<00:00, 316.44it/s]
+[transformers] [1mQwen3Model LOAD REPORT[0m from: /home/praks/.cache/huggingface/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218
+Key            | Status     |  | 
+---------------+------------+--+-
+lm_head.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[clm_realtime_noguarded_labeled seed=2] survived=False deaths=7 best_score=125 decisions=1754 agreement=0.865 latency_p50=36.2ms model_p50=26.5ms errors=0 emerg=0 arr=0 enc_ms=26.0 head_ms=0.4 last_error=None
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   4%|▍         | 15/398 [00:00<00:02, 148.32it/s]Loading weights:  12%|█▏        | 49/398 [00:00<00:01, 251.92it/s]Loading weights:  21%|██        | 82/398 [00:00<00:01, 281.73it/s]Loading weights:  29%|██▉       | 115/398 [00:00<00:00, 300.08it/s]Loading weights:  37%|███▋      | 148/398 [00:00<00:00, 310.67it/s]Loading weights:  45%|████▌     | 181/398 [00:00<00:00, 315.49it/s]Loading weights:  55%|█████▍    | 218/398 [00:00<00:00, 332.26it/s]Loading weights:  64%|██████▍   | 256/398 [00:00<00:00, 346.48it/s]Loading weights:  74%|███████▍  | 294/398 [00:00<00:00, 356.16it/s]Loading weights:  84%|████████▎ | 333/398 [00:01<00:00, 361.02it/s]Loading weights:  93%|█████████▎| 370/398 [00:01<00:00, 339.04it/s]Loading weights: 100%|██████████| 398/398 [00:01<00:00, 326.32it/s]
+[transformers] [1mQwen3Model LOAD REPORT[0m from: /home/praks/.cache/huggingface/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218
+Key            | Status     |  | 
+---------------+------------+--+-
+lm_head.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[clm_realtime_noguarded_labeled seed=3] survived=False deaths=2 best_score=393 decisions=1977 agreement=0.832 latency_p50=36.9ms model_p50=26.4ms errors=0 emerg=0 arr=0 enc_ms=26.0 head_ms=0.4 last_error=None
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   4%|▍         | 16/398 [00:00<00:02, 146.87it/s]Loading weights:  14%|█▍        | 57/398 [00:00<00:01, 288.53it/s]Loading weights:  23%|██▎       | 93/398 [00:00<00:00, 319.93it/s]Loading weights:  34%|███▍      | 137/398 [00:00<00:00, 360.02it/s]Loading weights:  45%|████▍     | 179/398 [00:00<00:00, 378.81it/s]Loading weights:  56%|█████▌    | 223/398 [00:00<00:00, 398.63it/s]Loading weights:  66%|██████▋   | 264/398 [00:00<00:00, 399.59it/s]Loading weights:  77%|███████▋  | 305/398 [00:00<00:00, 384.43it/s]Loading weights:  86%|████████▋ | 344/398 [00:00<00:00, 374.47it/s]Loading weights:  96%|█████████▌| 382/398 [00:01<00:00, 357.73it/s]Loading weights: 100%|██████████| 398/398 [00:01<00:00, 360.44it/s]
+[transformers] [1mQwen3Model LOAD REPORT[0m from: /home/praks/.cache/huggingface/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218
+Key            | Status     |  | 
+---------------+------------+--+-
+lm_head.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[clm_realtime_noguarded_labeled seed=4] survived=False deaths=6 best_score=82 decisions=1807 agreement=0.891 latency_p50=36.2ms model_p50=26.2ms errors=0 emerg=0 arr=0 enc_ms=25.8 head_ms=0.4 last_error=None
+
+Policy          Guard    Survived     Deaths   Mean Score   Mean Dec     Emerg    Arr      Err    Enc_ms     Head_ms   
+--------------------------------------------------------------------------------------------------------------
+clm_realtime_noguarded_labeled False    0/5          29       163.6        1808.0       0        0        0      25.9       0.4       
+
+{
+ "model": "clm",
+ "endpoint": "SystemOne local",
+ "checkpoint": null,
+ "candidates": "labeled",
+ "encoder_device": "cuda:0",
+ "head_device": "cuda:0",
+ "mode": "realtime",
+ "shield": false,
+ "course_style": "original",
+ "prompt": "labeled",
+ "duration_s": 60.0,
+ "seeds": 5,
+ "survived": 0,
+ "deaths": 29,
+ "mean_best_score": 163.6,
+ "mean_decisions": 1808.0,
+ "mean_agreement_with_planner": 0.876,
+ "latency_ms_p50_median": 36.2,
+ "model_ms_p50_median": 26.3,
+ "errors": 0,
+ "answers_discarded": 29,
+ "shield_interventions": 0,
+ "emergency_saves": 0,
+ "arrival_saves": 0,
+ "encode_ms_p50_median": 25.91727243270725,
+ "head_ms_p50_median": 0.4056580364704132,
+ "inflight": 1
+}
+terminate called without an active exception

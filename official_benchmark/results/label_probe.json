@@ -1,0 +1,106 @@
+{
+ "stage1": {
+  "full (harness)": {
+   "safe_wins": 0.352,
+   "mean_logit_margin": -0.48
+  },
+  "notes only": {
+   "safe_wins": 0.0,
+   "mean_logit_margin": -3.71
+  },
+  "Safe/Unsafe only": {
+   "safe_wins": 0.0,
+   "mean_logit_margin": -3.75
+  },
+  "Best/Collision only": {
+   "safe_wins": 1.0,
+   "mean_logit_margin": 6.71
+  },
+  "plain English": {
+   "safe_wins": 0.315,
+   "mean_logit_margin": -2.29
+  },
+  "guided (harness)": {
+   "safe_wins": 0.0,
+   "mean_logit_margin": -3.4
+  }
+ },
+ "stage2": {
+  "full (harness)": {
+   "safe_wins": 0.778,
+   "mean_logit_margin": 1.59
+  },
+  "notes only": {
+   "safe_wins": 0.0,
+   "mean_logit_margin": -1.47
+  },
+  "Safe/Unsafe only": {
+   "safe_wins": 0.0,
+   "mean_logit_margin": -1.72
+  },
+  "Best/Collision only": {
+   "safe_wins": 0.704,
+   "mean_logit_margin": 0.47
+  },
+  "plain English": {
+   "safe_wins": 0.444,
+   "mean_logit_margin": -0.08
+  },
+  "guided (harness)": {
+   "safe_wins": 0.444,
+   "mean_logit_margin": 0.05
+  }
+ },
+ "stage3": {
+  "full (harness)": {
+   "safe_wins": 0.519,
+   "mean_logit_margin": -0.1
+  },
+  "notes only": {
+   "safe_wins": 0.0,
+   "mean_logit_margin": -1.66
+  },
+  "Safe/Unsafe only": {
+   "safe_wins": 1.0,
+   "mean_logit_margin": 4.48
+  },
+  "Best/Collision only": {
+   "safe_wins": 0.741,
+   "mean_logit_margin": 1.41
+  },
+  "plain English": {
+   "safe_wins": 0.556,
+   "mean_logit_margin": 0.39
+  },
+  "guided (harness)": {
+   "safe_wins": 0.037,
+   "mean_logit_margin": -1.93
+  }
+ },
+ "clm": {
+  "full (harness)": {
+   "safe_wins": 1.0,
+   "mean_logit_margin": 4.1
+  },
+  "notes only": {
+   "safe_wins": 0.0,
+   "mean_logit_margin": -2.79
+  },
+  "Safe/Unsafe only": {
+   "safe_wins": 1.0,
+   "mean_logit_margin": 2.96
+  },
+  "Best/Collision only": {
+   "safe_wins": 1.0,
+   "mean_logit_margin": 7.41
+  },
+  "plain English": {
+   "safe_wins": 1.0,
+   "mean_logit_margin": 2.7
+  },
+  "guided (harness)": {
+   "safe_wins": 1.0,
+   "mean_logit_margin": 3.46
+  }
+ }
+}

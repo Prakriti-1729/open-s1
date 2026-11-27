@@ -1,0 +1,80 @@
+{
+ "1M pairs, ep5 (stage1_head_training)": {
+  "full (harness)": {
+   "safe_wins": 0.037,
+   "mean_logit_margin": -3.05
+  },
+  "notes only": {
+   "safe_wins": 0.667,
+   "mean_logit_margin": 0.49
+  },
+  "Safe/Unsafe only": {
+   "safe_wins": 0.0,
+   "mean_logit_margin": -1.49
+  },
+  "Best/Collision only": {
+   "safe_wins": 0.0,
+   "mean_logit_margin": -3.91
+  },
+  "plain English": {
+   "safe_wins": 0.019,
+   "mean_logit_margin": -1.42
+  },
+  "guided (harness)": {
+   "safe_wins": 0.222,
+   "mean_logit_margin": -3.47
+  }
+ },
+ "3M pairs, ep3 (stage1_head_training_3m)": {
+  "full (harness)": {
+   "safe_wins": 0.111,
+   "mean_logit_margin": -2.63
+  },
+  "notes only": {
+   "safe_wins": 0.667,
+   "mean_logit_margin": 0.4
+  },
+  "Safe/Unsafe only": {
+   "safe_wins": 0.0,
+   "mean_logit_margin": -1.67
+  },
+  "Best/Collision only": {
+   "safe_wins": 0.0,
+   "mean_logit_margin": -3.74
+  },
+  "plain English": {
+   "safe_wins": 0.111,
+   "mean_logit_margin": -1.93
+  },
+  "guided (harness)": {
+   "safe_wins": 0.0,
+   "mean_logit_margin": -4.7
+  }
+ },
+ "3M pairs, ep64 (stage1_head_training_3m_lr3e5)": {
+  "full (harness)": {
+   "safe_wins": 0.352,
+   "mean_logit_margin": -0.48
+  },
+  "notes only": {
+   "safe_wins": 0.0,
+   "mean_logit_margin": -3.71
+  },
+  "Safe/Unsafe only": {
+   "safe_wins": 0.0,
+   "mean_logit_margin": -3.75
+  },
+  "Best/Collision only": {
+   "safe_wins": 1.0,
+   "mean_logit_margin": 6.71
+  },
+  "plain English": {
+   "safe_wins": 0.315,
+   "mean_logit_margin": -2.29
+  },
+  "guided (harness)": {
+   "safe_wins": 0.0,
+   "mean_logit_margin": -3.4
+  }
+ }
+}

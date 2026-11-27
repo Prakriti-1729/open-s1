@@ -1,0 +1,47 @@
+{
+  "config": {
+    "stage1_cache": "stage1_cache",
+    "stage2_cache": "stage2_cache_aligned",
+    "checkpoint": "stage1_head_training_3m_lr3e5/best.pt",
+    "lr": 0.0001,
+    "batch_size": 512,
+    "epochs": 3,
+    "chunks_per_group": 4,
+    "device": "cuda:1",
+    "output_dir": "stage2_head_training_v2",
+    "limit_chunks": null
+  },
+  "init_epoch": 64,
+  "baseline": {
+    "loss": 0.9433451646037957,
+    "hard_negative_accuracy": 0.688534579059612,
+    "in_batch_top1": 0.831116075962222,
+    "count": 9847
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.9858589159780418,
+      "val_loss": 0.5993063640410469,
+      "val_hard_negative_accuracy": 0.7623641718289834,
+      "val_in_batch_top1": 0.7207271250126942,
+      "val_count": 9847
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.902828620356654,
+      "val_loss": 0.6208569858477807,
+      "val_hard_negative_accuracy": 0.7651061236924952,
+      "val_in_batch_top1": 0.7165634203310653,
+      "val_count": 9847
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.8526336425582507,
+      "val_loss": 0.6215651251524732,
+      "val_hard_negative_accuracy": 0.770488473646796,
+      "val_in_batch_top1": 0.7129074845130496,
+      "val_count": 9847
+    }
+  ]
+}

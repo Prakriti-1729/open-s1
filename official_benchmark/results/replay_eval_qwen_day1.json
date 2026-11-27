@@ -1,0 +1,147 @@
+{
+ "clm": {
+  "air_unsafe": {
+   "n": 479,
+   "agree": 0.823,
+   "unsafe": 0.29
+  },
+  "air_safe": {
+   "n": 595,
+   "agree": 0.43,
+   "unsafe": 0.0
+  },
+  "ground_unsafe": {
+   "n": 48,
+   "agree": 1.0,
+   "unsafe": 0.021
+  },
+  "ground_best": {
+   "n": 598,
+   "agree": 1.0,
+   "unsafe": 0.0
+  },
+  "calm": {
+   "n": 1,
+   "agree": 0.0,
+   "unsafe": 0.0
+  },
+  "macro_agree": 0.651,
+  "danger_unsafe": 0.266
+ },
+ "stage1_qwen_3m/best.pt": {
+  "air_unsafe": {
+   "n": 479,
+   "agree": 0.119,
+   "unsafe": 0.994
+  },
+  "air_safe": {
+   "n": 595,
+   "agree": 0.244,
+   "unsafe": 0.0
+  },
+  "ground_unsafe": {
+   "n": 48,
+   "agree": 0.5,
+   "unsafe": 0.458
+  },
+  "ground_best": {
+   "n": 598,
+   "agree": 0.217,
+   "unsafe": 0.0
+  },
+  "calm": {
+   "n": 1,
+   "agree": 0.0,
+   "unsafe": 0.0
+  },
+  "macro_agree": 0.216,
+  "danger_unsafe": 0.945
+ },
+ "stage1_qwen_3m/epoch005.pt": {
+  "air_unsafe": {
+   "n": 479,
+   "agree": 0.209,
+   "unsafe": 0.904
+  },
+  "air_safe": {
+   "n": 595,
+   "agree": 0.528,
+   "unsafe": 0.0
+  },
+  "ground_unsafe": {
+   "n": 48,
+   "agree": 0.271,
+   "unsafe": 0.729
+  },
+  "ground_best": {
+   "n": 598,
+   "agree": 0.0,
+   "unsafe": 0.0
+  },
+  "calm": {
+   "n": 1,
+   "agree": 0.0,
+   "unsafe": 0.0
+  },
+  "macro_agree": 0.202,
+  "danger_unsafe": 0.888
+ },
+ "stage1_qwen_3m/epoch020.pt": {
+  "air_unsafe": {
+   "n": 479,
+   "agree": 0.946,
+   "unsafe": 0.167
+  },
+  "air_safe": {
+   "n": 595,
+   "agree": 0.528,
+   "unsafe": 0.0
+  },
+  "ground_unsafe": {
+   "n": 48,
+   "agree": 0.5,
+   "unsafe": 0.458
+  },
+  "ground_best": {
+   "n": 598,
+   "agree": 0.199,
+   "unsafe": 0.0
+  },
+  "calm": {
+   "n": 1,
+   "agree": 0.0,
+   "unsafe": 0.0
+  },
+  "macro_agree": 0.435,
+  "danger_unsafe": 0.194
+ },
+ "stage1_qwen_3m/latest.pt": {
+  "air_unsafe": {
+   "n": 479,
+   "agree": 0.119,
+   "unsafe": 0.994
+  },
+  "air_safe": {
+   "n": 595,
+   "agree": 0.244,
+   "unsafe": 0.0
+  },
+  "ground_unsafe": {
+   "n": 48,
+   "agree": 0.5,
+   "unsafe": 0.458
+  },
+  "ground_best": {
+   "n": 598,
+   "agree": 0.217,
+   "unsafe": 0.0
+  },
+  "calm": {
+   "n": 1,
+   "agree": 0.0,
+   "unsafe": 0.0
+  },
+  "macro_agree": 0.216,
+  "danger_unsafe": 0.945
+ }
+}

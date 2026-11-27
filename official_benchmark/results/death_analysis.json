@@ -1,0 +1,2751 @@
+{
+ "trace_dir": "results/traces/stage1_off",
+ "seeds": 5,
+ "deaths": 45,
+ "death_causes": {
+  "picked_unsafe": "45 (100%)"
+ },
+ "decisions": 4487,
+ "top_choice_unsafe_rate": 0.02,
+ "agreement_overall": 0.682,
+ "agreement_when_threat": 0.16,
+ "threat_decisions": 1305,
+ "proposed_when_threat": {
+  "jump": 907,
+  "run": 327,
+  "duck": 71
+ },
+ "planner_best_when_threat": {
+  "run": 257,
+  "duck": 834,
+  "jump": 214
+ },
+ "latency_frames_p50": 3,
+ "latency_minus_planner_assumed_p50": 0,
+ "mean_late_discards_per_death": 0.0,
+ "examples": [
+  {
+   "seed": 0,
+   "kind": "picked_unsafe",
+   "score": 46,
+   "last": {
+    "proposed": "jump",
+    "best": "run",
+    "safe": {
+     "jump": false,
+     "duck": false,
+     "run": false
+    },
+    "threat": "large cactus",
+    "latency_frames": 3,
+    "expected_first": [
+     3,
+     15
+    ]
+   },
+   "probabilities": {
+    "jump": 0.923,
+    "duck": 0.077,
+    "run": 0.0
+   },
+   "obstacles_at_crash": [
+    {
+     "id": 1,
+     "label": "large cactus",
+     "bird": false,
+     "x": 61,
+     "y": 90,
+     "width": 25,
+     "height": 50,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       12,
+       7,
+       38
+      ],
+      [
+       8,
+       0,
+       7,
+       49
+      ],
+      [
+       13,
+       10,
+       10,
+       38
+      ]
+     ]
+    },
+    {
+     "id": 2,
+     "label": "large cactus",
+     "bird": false,
+     "x": 367,
+     "y": 90,
+     "width": 25,
+     "height": 50,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       12,
+       7,
+       38
+      ],
+      [
+       8,
+       0,
+       7,
+       49
+      ],
+      [
+       13,
+       10,
+       10,
+       38
+      ]
+     ]
+    }
+   ],
+   "late_discards_last_2s": 0
+  },
+  {
+   "seed": 0,
+   "kind": "picked_unsafe",
+   "score": 42,
+   "last": {
+    "proposed": "duck",
+    "best": "jump",
+    "safe": {
+     "jump": true,
+     "duck": false,
+     "run": false
+    },
+    "threat": "2 small cacti",
+    "latency_frames": 3,
+    "expected_first": [
+     3,
+     6
+    ]
+   },
+   "probabilities": {
+    "jump": 0.099,
+    "duck": 0.451,
+    "run": 0.451
+   },
+   "obstacles_at_crash": [
+    {
+     "id": 3,
+     "label": "2 small cacti",
+     "bird": false,
+     "x": 59,
+     "y": 105,
+     "width": 34,
+     "height": 35,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       7,
+       5,
+       27
+      ],
+      [
+       4,
+       0,
+       22,
+       34
+      ],
+      [
+       27,
+       4,
+       7,
+       14
+      ]
+     ]
+    },
+    {
+     "id": 4,
+     "label": "large cactus",
+     "bird": false,
+     "x": 487,
+     "y": 90,
+     "width": 25,
+     "height": 50,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       12,
+       7,
+       38
+      ],
+      [
+       8,
+       0,
+       7,
+       49
+      ],
+      [
+       13,
+       10,
+       10,
+       38
+      ]
+     ]
+    }
+   ],
+   "late_discards_last_2s": 0
+  },
+  {
+   "seed": 0,
+   "kind": "picked_unsafe",
+   "score": 42,
+   "last": {
+    "proposed": "duck",
+    "best": "jump",
+    "safe": {
+     "jump": true,
+     "duck": false,
+     "run": false
+    },
+    "threat": "large cactus",
+    "latency_frames": 3,
+    "expected_first": [
+     3,
+     7
+    ]
+   },
+   "probabilities": {
+    "jump": 0.004,
+    "duck": 0.498,
+    "run": 0.498
+   },
+   "obstacles_at_crash": [
+    {
+     "id": 5,
+     "label": "large cactus",
+     "bird": false,
+     "x": 61,
+     "y": 90,
+     "width": 25,
+     "height": 50,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       12,
+       7,
+       38
+      ],
+      [
+       8,
+       0,
+       7,
+       49
+      ],
+      [
+       13,
+       10,
+       10,
+       38
+      ]
+     ]
+    },
+    {
+     "id": 6,
+     "label": "small cactus",
+     "bird": false,
+     "x": 449,
+     "y": 105,
+     "width": 17,
+     "height": 35,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       7,
+       5,
+       27
+      ],
+      [
+       4,
+       0,
+       6,
+       34
+      ],
+      [
+       10,
+       4,
+       7,
+       14
+      ]
+     ]
+    }
+   ],
+   "late_discards_last_2s": 0
+  },
+  {
+   "seed": 0,
+   "kind": "picked_unsafe",
+   "score": 42,
+   "last": {
+    "proposed": "duck",
+    "best": "jump",
+    "safe": {
+     "jump": true,
+     "duck": false,
+     "run": false
+    },
+    "threat": "3 small cacti",
+    "latency_frames": 3,
+    "expected_first": [
+     3,
+     6
+    ]
+   },
+   "probabilities": {
+    "jump": 0.054,
+    "duck": 0.473,
+    "run": 0.473
+   },
+   "obstacles_at_crash": [
+    {
+     "id": 7,
+     "label": "3 small cacti",
+     "bird": false,
+     "x": 59,
+     "y": 105,
+     "width": 51,
+     "height": 35,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       7,
+       5,
+       27
+      ],
+      [
+       4,
+       0,
+       39,
+       34
+      ],
+      [
+       44,
+       4,
+       7,
+       14
+      ]
+     ]
+    }
+   ],
+   "late_discards_last_2s": 0
+  },
+  {
+   "seed": 0,
+   "kind": "picked_unsafe",
+   "score": 42,
+   "last": {
+    "proposed": "duck",
+    "best": "jump",
+    "safe": {
+     "jump": true,
+     "duck": false,
+     "run": false
+    },
+    "threat": "large cactus",
+    "latency_frames": 3,
+    "expected_first": [
+     3,
+     4
+    ]
+   },
+   "probabilities": {
+    "jump": 0.002,
+    "duck": 0.499,
+    "run": 0.499
+   },
+   "obstacles_at_crash": [
+    {
+     "id": 8,
+     "label": "large cactus",
+     "bird": false,
+     "x": 61,
+     "y": 90,
+     "width": 25,
+     "height": 50,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       12,
+       7,
+       38
+      ],
+      [
+       8,
+       0,
+       7,
+       49
+      ],
+      [
+       13,
+       10,
+       10,
+       38
+      ]
+     ]
+    },
+    {
+     "id": 9,
+     "label": "large cactus",
+     "bird": false,
+     "x": 433,
+     "y": 90,
+     "width": 25,
+     "height": 50,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       12,
+       7,
+       38
+      ],
+      [
+       8,
+       0,
+       7,
+       49
+      ],
+      [
+       13,
+       10,
+       10,
+       38
+      ]
+     ]
+    }
+   ],
+   "late_discards_last_2s": 0
+  },
+  {
+   "seed": 0,
+   "kind": "picked_unsafe",
+   "score": 42,
+   "last": {
+    "proposed": "duck",
+    "best": "jump",
+    "safe": {
+     "jump": true,
+     "duck": false,
+     "run": false
+    },
+    "threat": "2 small cacti",
+    "latency_frames": 3,
+    "expected_first": [
+     3,
+     4
+    ]
+   },
+   "probabilities": {
+    "jump": 0.099,
+    "duck": 0.451,
+    "run": 0.451
+   },
+   "obstacles_at_crash": [
+    {
+     "id": 10,
+     "label": "2 small cacti",
+     "bird": false,
+     "x": 59,
+     "y": 105,
+     "width": 34,
+     "height": 35,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       7,
+       5,
+       27
+      ],
+      [
+       4,
+       0,
+       22,
+       34
+      ],
+      [
+       27,
+       4,
+       7,
+       14
+      ]
+     ]
+    },
+    {
+     "id": 11,
+     "label": "large cactus",
+     "bird": false,
+     "x": 487,
+     "y": 90,
+     "width": 25,
+     "height": 50,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       12,
+       7,
+       38
+      ],
+      [
+       8,
+       0,
+       7,
+       49
+      ],
+      [
+       13,
+       10,
+       10,
+       38
+      ]
+     ]
+    }
+   ],
+   "late_discards_last_2s": 0
+  }
+ ]
+}
+{
+ "trace_dir": "results/traces/stage3_off",
+ "seeds": 5,
+ "deaths": 42,
+ "death_causes": {
+  "picked_unsafe": "40 (95%)",
+  "followed_planner": "2 (5%)"
+ },
+ "decisions": 4532,
+ "top_choice_unsafe_rate": 0.031,
+ "agreement_overall": 0.18,
+ "agreement_when_threat": 0.253,
+ "threat_decisions": 1567,
+ "proposed_when_threat": {
+  "duck": 1194,
+  "run": 98,
+  "jump": 275
+ },
+ "planner_best_when_threat": {
+  "duck": 151,
+  "run": 1266,
+  "jump": 150
+ },
+ "latency_frames_p50": 3.0,
+ "latency_minus_planner_assumed_p50": 0.0,
+ "mean_late_discards_per_death": 0.0,
+ "examples": [
+  {
+   "seed": 0,
+   "kind": "picked_unsafe",
+   "score": 46,
+   "last": {
+    "proposed": "run",
+    "best": "jump",
+    "safe": {
+     "jump": true,
+     "duck": false,
+     "run": false
+    },
+    "threat": "large cactus",
+    "latency_frames": 3,
+    "expected_first": [
+     3,
+     15
+    ]
+   },
+   "probabilities": {
+    "jump": 0.023,
+    "duck": 0.46,
+    "run": 0.517
+   },
+   "obstacles_at_crash": [
+    {
+     "id": 1,
+     "label": "large cactus",
+     "bird": false,
+     "x": 61,
+     "y": 90,
+     "width": 25,
+     "height": 50,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       12,
+       7,
+       38
+      ],
+      [
+       8,
+       0,
+       7,
+       49
+      ],
+      [
+       13,
+       10,
+       10,
+       38
+      ]
+     ]
+    },
+    {
+     "id": 2,
+     "label": "large cactus",
+     "bird": false,
+     "x": 367,
+     "y": 90,
+     "width": 25,
+     "height": 50,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       12,
+       7,
+       38
+      ],
+      [
+       8,
+       0,
+       7,
+       49
+      ],
+      [
+       13,
+       10,
+       10,
+       38
+      ]
+     ]
+    }
+   ],
+   "late_discards_last_2s": 0
+  },
+  {
+   "seed": 0,
+   "kind": "followed_planner",
+   "score": 42,
+   "last": {
+    "proposed": "jump",
+    "best": "run",
+    "safe": {
+     "jump": true,
+     "duck": false,
+     "run": true
+    },
+    "threat": "2 small cacti",
+    "latency_frames": 6,
+    "expected_first": [
+     3,
+     6
+    ]
+   },
+   "probabilities": {
+    "jump": 0.507,
+    "duck": 0.405,
+    "run": 0.088
+   },
+   "obstacles_at_crash": [
+    {
+     "id": 3,
+     "label": "2 small cacti",
+     "bird": false,
+     "x": 53,
+     "y": 105,
+     "width": 34,
+     "height": 35,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       7,
+       5,
+       27
+      ],
+      [
+       4,
+       0,
+       22,
+       34
+      ],
+      [
+       27,
+       4,
+       7,
+       14
+      ]
+     ]
+    },
+    {
+     "id": 4,
+     "label": "large cactus",
+     "bird": false,
+     "x": 481,
+     "y": 90,
+     "width": 25,
+     "height": 50,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       12,
+       7,
+       38
+      ],
+      [
+       8,
+       0,
+       7,
+       49
+      ],
+      [
+       13,
+       10,
+       10,
+       38
+      ]
+     ]
+    }
+   ],
+   "late_discards_last_2s": 0
+  },
+  {
+   "seed": 0,
+   "kind": "picked_unsafe",
+   "score": 42,
+   "last": {
+    "proposed": "run",
+    "best": "run",
+    "safe": {
+     "jump": false,
+     "duck": false,
+     "run": false
+    },
+    "threat": "large cactus",
+    "latency_frames": 3,
+    "expected_first": [
+     3,
+     7
+    ]
+   },
+   "probabilities": {
+    "jump": 0.191,
+    "duck": 0.167,
+    "run": 0.642
+   },
+   "obstacles_at_crash": [
+    {
+     "id": 5,
+     "label": "large cactus",
+     "bird": false,
+     "x": 49,
+     "y": 90,
+     "width": 25,
+     "height": 50,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       12,
+       7,
+       38
+      ],
+      [
+       8,
+       0,
+       7,
+       49
+      ],
+      [
+       13,
+       10,
+       10,
+       38
+      ]
+     ]
+    },
+    {
+     "id": 6,
+     "label": "small cactus",
+     "bird": false,
+     "x": 437,
+     "y": 105,
+     "width": 17,
+     "height": 35,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       7,
+       5,
+       27
+      ],
+      [
+       4,
+       0,
+       6,
+       34
+      ],
+      [
+       10,
+       4,
+       7,
+       14
+      ]
+     ]
+    }
+   ],
+   "late_discards_last_2s": 0
+  },
+  {
+   "seed": 0,
+   "kind": "picked_unsafe",
+   "score": 96,
+   "last": {
+    "proposed": "run",
+    "best": "run",
+    "safe": {
+     "jump": false,
+     "duck": false,
+     "run": false
+    },
+    "threat": "2 small cacti",
+    "latency_frames": 3,
+    "expected_first": [
+     3,
+     4
+    ]
+   },
+   "probabilities": {
+    "jump": 0.281,
+    "duck": 0.163,
+    "run": 0.556
+   },
+   "obstacles_at_crash": [
+    {
+     "id": 11,
+     "label": "2 small cacti",
+     "bird": false,
+     "x": 47,
+     "y": 105,
+     "width": 34,
+     "height": 35,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       7,
+       5,
+       27
+      ],
+      [
+       4,
+       0,
+       22,
+       34
+      ],
+      [
+       27,
+       4,
+       7,
+       14
+      ]
+     ]
+    },
+    {
+     "id": 12,
+     "label": "large cactus",
+     "bird": false,
+     "x": 511,
+     "y": 90,
+     "width": 25,
+     "height": 50,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       12,
+       7,
+       38
+      ],
+      [
+       8,
+       0,
+       7,
+       49
+      ],
+      [
+       13,
+       10,
+       10,
+       38
+      ]
+     ]
+    }
+   ],
+   "late_discards_last_2s": 0
+  },
+  {
+   "seed": 0,
+   "kind": "picked_unsafe",
+   "score": 42,
+   "last": {
+    "proposed": "duck",
+    "best": "jump",
+    "safe": {
+     "jump": true,
+     "duck": false,
+     "run": false
+    },
+    "threat": "large cactus",
+    "latency_frames": 3,
+    "expected_first": [
+     3,
+     4
+    ]
+   },
+   "probabilities": {
+    "jump": 0.191,
+    "duck": 0.405,
+    "run": 0.405
+   },
+   "obstacles_at_crash": [
+    {
+     "id": 13,
+     "label": "large cactus",
+     "bird": false,
+     "x": 61,
+     "y": 90,
+     "width": 25,
+     "height": 50,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       12,
+       7,
+       38
+      ],
+      [
+       8,
+       0,
+       7,
+       49
+      ],
+      [
+       13,
+       10,
+       10,
+       38
+      ]
+     ]
+    },
+    {
+     "id": 14,
+     "label": "large cactus",
+     "bird": false,
+     "x": 433,
+     "y": 90,
+     "width": 25,
+     "height": 50,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       12,
+       7,
+       38
+      ],
+      [
+       8,
+       0,
+       7,
+       49
+      ],
+      [
+       13,
+       10,
+       10,
+       38
+      ]
+     ]
+    }
+   ],
+   "late_discards_last_2s": 0
+  },
+  {
+   "seed": 0,
+   "kind": "picked_unsafe",
+   "score": 42,
+   "last": {
+    "proposed": "run",
+    "best": "run",
+    "safe": {
+     "jump": false,
+     "duck": false,
+     "run": false
+    },
+    "threat": "2 small cacti",
+    "latency_frames": 3,
+    "expected_first": [
+     3,
+     4
+    ]
+   },
+   "probabilities": {
+    "jump": 0.281,
+    "duck": 0.163,
+    "run": 0.556
+   },
+   "obstacles_at_crash": [
+    {
+     "id": 15,
+     "label": "2 small cacti",
+     "bird": false,
+     "x": 47,
+     "y": 105,
+     "width": 34,
+     "height": 35,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       7,
+       5,
+       27
+      ],
+      [
+       4,
+       0,
+       22,
+       34
+      ],
+      [
+       27,
+       4,
+       7,
+       14
+      ]
+     ]
+    },
+    {
+     "id": 16,
+     "label": "large cactus",
+     "bird": false,
+     "x": 475,
+     "y": 90,
+     "width": 25,
+     "height": 50,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       12,
+       7,
+       38
+      ],
+      [
+       8,
+       0,
+       7,
+       49
+      ],
+      [
+       13,
+       10,
+       10,
+       38
+      ]
+     ]
+    }
+   ],
+   "late_discards_last_2s": 0
+  }
+ ]
+}
+{
+ "trace_dir": "results/traces/clm_off",
+ "seeds": 5,
+ "deaths": 29,
+ "death_causes": {
+  "picked_unsafe": "29 (100%)"
+ },
+ "decisions": 9040,
+ "top_choice_unsafe_rate": 0.016,
+ "agreement_overall": 0.874,
+ "agreement_when_threat": 0.842,
+ "threat_decisions": 4828,
+ "proposed_when_threat": {
+  "duck": 799,
+  "run": 2518,
+  "jump": 1511
+ },
+ "planner_best_when_threat": {
+  "duck": 997,
+  "run": 3560,
+  "jump": 271
+ },
+ "latency_frames_p50": 2.0,
+ "latency_minus_planner_assumed_p50": 1.0,
+ "mean_late_discards_per_death": 0.0,
+ "examples": [
+  {
+   "seed": 0,
+   "kind": "picked_unsafe",
+   "score": 83,
+   "last": {
+    "proposed": "run",
+    "best": "run",
+    "safe": {
+     "jump": false,
+     "duck": false,
+     "run": false
+    },
+    "threat": null,
+    "latency_frames": 1,
+    "expected_first": [
+     2,
+     3
+    ]
+   },
+   "probabilities": {
+    "jump": 0.013,
+    "duck": 0.005,
+    "run": 0.982
+   },
+   "obstacles_at_crash": [
+    {
+     "id": 5,
+     "label": "large cactus",
+     "bird": false,
+     "x": 61,
+     "y": 90,
+     "width": 25,
+     "height": 50,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       12,
+       7,
+       38
+      ],
+      [
+       8,
+       0,
+       7,
+       49
+      ],
+      [
+       13,
+       10,
+       10,
+       38
+      ]
+     ]
+    },
+    {
+     "id": 6,
+     "label": "small cactus",
+     "bird": false,
+     "x": 383,
+     "y": 105,
+     "width": 17,
+     "height": 35,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       7,
+       5,
+       27
+      ],
+      [
+       4,
+       0,
+       6,
+       34
+      ],
+      [
+       10,
+       4,
+       7,
+       14
+      ]
+     ]
+    }
+   ],
+   "late_discards_last_2s": 0
+  },
+  {
+   "seed": 0,
+   "kind": "picked_unsafe",
+   "score": 108,
+   "last": {
+    "proposed": "run",
+    "best": "run",
+    "safe": {
+     "jump": false,
+     "duck": false,
+     "run": false
+    },
+    "threat": "3 small cacti",
+    "latency_frames": 2,
+    "expected_first": [
+     1,
+     2
+    ]
+   },
+   "probabilities": {
+    "jump": 0.009,
+    "duck": 0.004,
+    "run": 0.987
+   },
+   "obstacles_at_crash": [
+    {
+     "id": 13,
+     "label": "3 small cacti",
+     "bird": false,
+     "x": 53,
+     "y": 105,
+     "width": 51,
+     "height": 35,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       7,
+       5,
+       27
+      ],
+      [
+       4,
+       0,
+       39,
+       34
+      ],
+      [
+       44,
+       4,
+       7,
+       14
+      ]
+     ]
+    },
+    {
+     "id": 14,
+     "label": "small cactus",
+     "bird": false,
+     "x": 551,
+     "y": 105,
+     "width": 17,
+     "height": 35,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       7,
+       5,
+       27
+      ],
+      [
+       4,
+       0,
+       6,
+       34
+      ],
+      [
+       10,
+       4,
+       7,
+       14
+      ]
+     ]
+    }
+   ],
+   "late_discards_last_2s": 0
+  },
+  {
+   "seed": 0,
+   "kind": "picked_unsafe",
+   "score": 42,
+   "last": {
+    "proposed": "run",
+    "best": "run",
+    "safe": {
+     "jump": false,
+     "duck": false,
+     "run": false
+    },
+    "threat": "large cactus",
+    "latency_frames": 1,
+    "expected_first": [
+     1,
+     2
+    ]
+   },
+   "probabilities": {
+    "jump": 0.013,
+    "duck": 0.005,
+    "run": 0.982
+   },
+   "obstacles_at_crash": [
+    {
+     "id": 15,
+     "label": "large cactus",
+     "bird": false,
+     "x": 49,
+     "y": 90,
+     "width": 25,
+     "height": 50,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       12,
+       7,
+       38
+      ],
+      [
+       8,
+       0,
+       7,
+       49
+      ],
+      [
+       13,
+       10,
+       10,
+       38
+      ]
+     ]
+    },
+    {
+     "id": 16,
+     "label": "small cactus",
+     "bird": false,
+     "x": 437,
+     "y": 105,
+     "width": 17,
+     "height": 35,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       7,
+       5,
+       27
+      ],
+      [
+       4,
+       0,
+       6,
+       34
+      ],
+      [
+       10,
+       4,
+       7,
+       14
+      ]
+     ]
+    }
+   ],
+   "late_discards_last_2s": 0
+  },
+  {
+   "seed": 0,
+   "kind": "picked_unsafe",
+   "score": 118,
+   "last": {
+    "proposed": "run",
+    "best": "run",
+    "safe": {
+     "jump": false,
+     "duck": false,
+     "run": false
+    },
+    "threat": "large cactus",
+    "latency_frames": 1,
+    "expected_first": [
+     2,
+     3
+    ]
+   },
+   "probabilities": {
+    "jump": 0.013,
+    "duck": 0.005,
+    "run": 0.982
+   },
+   "obstacles_at_crash": [
+    {
+     "id": 23,
+     "label": "large cactus",
+     "bird": false,
+     "x": 55,
+     "y": 90,
+     "width": 25,
+     "height": 50,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       12,
+       7,
+       38
+      ],
+      [
+       8,
+       0,
+       7,
+       49
+      ],
+      [
+       13,
+       10,
+       10,
+       38
+      ]
+     ]
+    },
+    {
+     "id": 24,
+     "label": "small cactus",
+     "bird": false,
+     "x": 395,
+     "y": 105,
+     "width": 17,
+     "height": 35,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       7,
+       5,
+       27
+      ],
+      [
+       4,
+       0,
+       6,
+       34
+      ],
+      [
+       10,
+       4,
+       7,
+       14
+      ]
+     ]
+    }
+   ],
+   "late_discards_last_2s": 0
+  },
+  {
+   "seed": 0,
+   "kind": "picked_unsafe",
+   "score": 84,
+   "last": {
+    "proposed": "run",
+    "best": "run",
+    "safe": {
+     "jump": false,
+     "duck": false,
+     "run": false
+    },
+    "threat": "large cactus",
+    "latency_frames": 1,
+    "expected_first": [
+     2,
+     3
+    ]
+   },
+   "probabilities": {
+    "jump": 0.013,
+    "duck": 0.005,
+    "run": 0.982
+   },
+   "obstacles_at_crash": [
+    {
+     "id": 29,
+     "label": "large cactus",
+     "bird": false,
+     "x": 49,
+     "y": 90,
+     "width": 25,
+     "height": 50,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       12,
+       7,
+       38
+      ],
+      [
+       8,
+       0,
+       7,
+       49
+      ],
+      [
+       13,
+       10,
+       10,
+       38
+      ]
+     ]
+    },
+    {
+     "id": 30,
+     "label": "small cactus",
+     "bird": false,
+     "x": 365,
+     "y": 105,
+     "width": 17,
+     "height": 35,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       7,
+       5,
+       27
+      ],
+      [
+       4,
+       0,
+       6,
+       34
+      ],
+      [
+       10,
+       4,
+       7,
+       14
+      ]
+     ]
+    }
+   ],
+   "late_discards_last_2s": 0
+  },
+  {
+   "seed": 0,
+   "kind": "picked_unsafe",
+   "score": 53,
+   "last": {
+    "proposed": "run",
+    "best": "jump",
+    "safe": {
+     "jump": true,
+     "duck": false,
+     "run": false
+    },
+    "threat": "large cactus",
+    "latency_frames": 1,
+    "expected_first": [
+     1,
+     2
+    ]
+   },
+   "probabilities": {
+    "jump": 0.274,
+    "duck": 0.175,
+    "run": 0.551
+   },
+   "obstacles_at_crash": [
+    {
+     "id": 33,
+     "label": "large cactus",
+     "bird": false,
+     "x": 61,
+     "y": 90,
+     "width": 25,
+     "height": 50,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       12,
+       7,
+       38
+      ],
+      [
+       8,
+       0,
+       7,
+       49
+      ],
+      [
+       13,
+       10,
+       10,
+       38
+      ]
+     ]
+    },
+    {
+     "id": 34,
+     "label": "small cactus",
+     "bird": false,
+     "x": 437,
+     "y": 105,
+     "width": 17,
+     "height": 35,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       7,
+       5,
+       27
+      ],
+      [
+       4,
+       0,
+       6,
+       34
+      ],
+      [
+       10,
+       4,
+       7,
+       14
+      ]
+     ]
+    }
+   ],
+   "late_discards_last_2s": 0
+  }
+ ]
+}
+{
+ "trace_dir": "results/traces/stage1_lockstep",
+ "seeds": 5,
+ "deaths": 60,
+ "death_causes": {
+  "picked_unsafe": "60 (100%)"
+ },
+ "decisions": 3030,
+ "top_choice_unsafe_rate": 0.02,
+ "agreement_overall": 0.612,
+ "agreement_when_threat": 0.184,
+ "threat_decisions": 965,
+ "proposed_when_threat": {
+  "jump": 551,
+  "run": 354,
+  "duck": 60
+ },
+ "planner_best_when_threat": {
+  "duck": 510,
+  "run": 219,
+  "jump": 236
+ },
+ "latency_frames_p50": 4.0,
+ "latency_minus_planner_assumed_p50": 4.0,
+ "mean_late_discards_per_death": 0.0,
+ "examples": [
+  {
+   "seed": 0,
+   "kind": "picked_unsafe",
+   "score": 46,
+   "last": {
+    "proposed": "duck",
+    "best": "jump",
+    "safe": {
+     "jump": true,
+     "duck": false,
+     "run": false
+    },
+    "threat": "large cactus",
+    "latency_frames": 6,
+    "expected_first": [
+     0,
+     0
+    ]
+   },
+   "probabilities": {
+    "jump": 0.005,
+    "duck": 0.498,
+    "run": 0.498
+   },
+   "obstacles_at_crash": [
+    {
+     "id": 1,
+     "label": "large cactus",
+     "bird": false,
+     "x": 61,
+     "y": 90,
+     "width": 25,
+     "height": 50,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       12,
+       7,
+       38
+      ],
+      [
+       8,
+       0,
+       7,
+       49
+      ],
+      [
+       13,
+       10,
+       10,
+       38
+      ]
+     ]
+    },
+    {
+     "id": 2,
+     "label": "large cactus",
+     "bird": false,
+     "x": 367,
+     "y": 90,
+     "width": 25,
+     "height": 50,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       12,
+       7,
+       38
+      ],
+      [
+       8,
+       0,
+       7,
+       49
+      ],
+      [
+       13,
+       10,
+       10,
+       38
+      ]
+     ]
+    }
+   ],
+   "late_discards_last_2s": 0
+  },
+  {
+   "seed": 0,
+   "kind": "picked_unsafe",
+   "score": 42,
+   "last": {
+    "proposed": "duck",
+    "best": "jump",
+    "safe": {
+     "jump": true,
+     "duck": false,
+     "run": false
+    },
+    "threat": "2 small cacti",
+    "latency_frames": 7,
+    "expected_first": [
+     0,
+     0
+    ]
+   },
+   "probabilities": {
+    "jump": 0.176,
+    "duck": 0.412,
+    "run": 0.412
+   },
+   "obstacles_at_crash": [
+    {
+     "id": 3,
+     "label": "2 small cacti",
+     "bird": false,
+     "x": 59,
+     "y": 105,
+     "width": 34,
+     "height": 35,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       7,
+       5,
+       27
+      ],
+      [
+       4,
+       0,
+       22,
+       34
+      ],
+      [
+       27,
+       4,
+       7,
+       14
+      ]
+     ]
+    },
+    {
+     "id": 4,
+     "label": "large cactus",
+     "bird": false,
+     "x": 487,
+     "y": 90,
+     "width": 25,
+     "height": 50,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       12,
+       7,
+       38
+      ],
+      [
+       8,
+       0,
+       7,
+       49
+      ],
+      [
+       13,
+       10,
+       10,
+       38
+      ]
+     ]
+    }
+   ],
+   "late_discards_last_2s": 0
+  },
+  {
+   "seed": 0,
+   "kind": "picked_unsafe",
+   "score": 42,
+   "last": {
+    "proposed": "duck",
+    "best": "jump",
+    "safe": {
+     "jump": true,
+     "duck": false,
+     "run": false
+    },
+    "threat": "large cactus",
+    "latency_frames": 5,
+    "expected_first": [
+     0,
+     0
+    ]
+   },
+   "probabilities": {
+    "jump": 0.004,
+    "duck": 0.498,
+    "run": 0.498
+   },
+   "obstacles_at_crash": [
+    {
+     "id": 5,
+     "label": "large cactus",
+     "bird": false,
+     "x": 61,
+     "y": 90,
+     "width": 25,
+     "height": 50,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       12,
+       7,
+       38
+      ],
+      [
+       8,
+       0,
+       7,
+       49
+      ],
+      [
+       13,
+       10,
+       10,
+       38
+      ]
+     ]
+    },
+    {
+     "id": 6,
+     "label": "small cactus",
+     "bird": false,
+     "x": 449,
+     "y": 105,
+     "width": 17,
+     "height": 35,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       7,
+       5,
+       27
+      ],
+      [
+       4,
+       0,
+       6,
+       34
+      ],
+      [
+       10,
+       4,
+       7,
+       14
+      ]
+     ]
+    }
+   ],
+   "late_discards_last_2s": 0
+  },
+  {
+   "seed": 0,
+   "kind": "picked_unsafe",
+   "score": 42,
+   "last": {
+    "proposed": "duck",
+    "best": "jump",
+    "safe": {
+     "jump": true,
+     "duck": false,
+     "run": false
+    },
+    "threat": "3 small cacti",
+    "latency_frames": 4,
+    "expected_first": [
+     0,
+     0
+    ]
+   },
+   "probabilities": {
+    "jump": 0.086,
+    "duck": 0.457,
+    "run": 0.457
+   },
+   "obstacles_at_crash": [
+    {
+     "id": 7,
+     "label": "3 small cacti",
+     "bird": false,
+     "x": 59,
+     "y": 105,
+     "width": 51,
+     "height": 35,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       7,
+       5,
+       27
+      ],
+      [
+       4,
+       0,
+       39,
+       34
+      ],
+      [
+       44,
+       4,
+       7,
+       14
+      ]
+     ]
+    }
+   ],
+   "late_discards_last_2s": 0
+  },
+  {
+   "seed": 0,
+   "kind": "picked_unsafe",
+   "score": 42,
+   "last": {
+    "proposed": "duck",
+    "best": "jump",
+    "safe": {
+     "jump": true,
+     "duck": false,
+     "run": false
+    },
+    "threat": "large cactus",
+    "latency_frames": 3,
+    "expected_first": [
+     0,
+     0
+    ]
+   },
+   "probabilities": {
+    "jump": 0.004,
+    "duck": 0.498,
+    "run": 0.498
+   },
+   "obstacles_at_crash": [
+    {
+     "id": 8,
+     "label": "large cactus",
+     "bird": false,
+     "x": 61,
+     "y": 90,
+     "width": 25,
+     "height": 50,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       12,
+       7,
+       38
+      ],
+      [
+       8,
+       0,
+       7,
+       49
+      ],
+      [
+       13,
+       10,
+       10,
+       38
+      ]
+     ]
+    },
+    {
+     "id": 9,
+     "label": "large cactus",
+     "bird": false,
+     "x": 433,
+     "y": 90,
+     "width": 25,
+     "height": 50,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       12,
+       7,
+       38
+      ],
+      [
+       8,
+       0,
+       7,
+       49
+      ],
+      [
+       13,
+       10,
+       10,
+       38
+      ]
+     ]
+    }
+   ],
+   "late_discards_last_2s": 0
+  },
+  {
+   "seed": 0,
+   "kind": "picked_unsafe",
+   "score": 42,
+   "last": {
+    "proposed": "duck",
+    "best": "jump",
+    "safe": {
+     "jump": true,
+     "duck": false,
+     "run": false
+    },
+    "threat": "2 small cacti",
+    "latency_frames": 4,
+    "expected_first": [
+     0,
+     0
+    ]
+   },
+   "probabilities": {
+    "jump": 0.176,
+    "duck": 0.412,
+    "run": 0.412
+   },
+   "obstacles_at_crash": [
+    {
+     "id": 10,
+     "label": "2 small cacti",
+     "bird": false,
+     "x": 59,
+     "y": 105,
+     "width": 34,
+     "height": 35,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       7,
+       5,
+       27
+      ],
+      [
+       4,
+       0,
+       22,
+       34
+      ],
+      [
+       27,
+       4,
+       7,
+       14
+      ]
+     ]
+    },
+    {
+     "id": 11,
+     "label": "large cactus",
+     "bird": false,
+     "x": 487,
+     "y": 90,
+     "width": 25,
+     "height": 50,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       12,
+       7,
+       38
+      ],
+      [
+       8,
+       0,
+       7,
+       49
+      ],
+      [
+       13,
+       10,
+       10,
+       38
+      ]
+     ]
+    }
+   ],
+   "late_discards_last_2s": 0
+  }
+ ]
+}
+{
+ "trace_dir": "results/traces/clm_lockstep",
+ "seeds": 5,
+ "deaths": 22,
+ "death_causes": {
+  "picked_unsafe": "22 (100%)"
+ },
+ "decisions": 3012,
+ "top_choice_unsafe_rate": 0.019,
+ "agreement_overall": 0.882,
+ "agreement_when_threat": 0.92,
+ "threat_decisions": 1954,
+ "proposed_when_threat": {
+  "duck": 235,
+  "run": 1211,
+  "jump": 508
+ },
+ "planner_best_when_threat": {
+  "duck": 85,
+  "run": 1671,
+  "jump": 198
+ },
+ "latency_frames_p50": 3.0,
+ "latency_minus_planner_assumed_p50": 3.0,
+ "mean_late_discards_per_death": 0.0,
+ "examples": [
+  {
+   "seed": 0,
+   "kind": "picked_unsafe",
+   "score": 84,
+   "last": {
+    "proposed": "duck",
+    "best": "run",
+    "safe": {
+     "jump": true,
+     "duck": false,
+     "run": true
+    },
+    "threat": "small cactus",
+    "latency_frames": 3,
+    "expected_first": [
+     0,
+     0
+    ]
+   },
+   "probabilities": {
+    "jump": 0.348,
+    "duck": 0.425,
+    "run": 0.227
+   },
+   "obstacles_at_crash": [
+    {
+     "id": 5,
+     "label": "large cactus",
+     "bird": false,
+     "x": 31,
+     "y": 90,
+     "width": 25,
+     "height": 50,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       12,
+       7,
+       38
+      ],
+      [
+       8,
+       0,
+       7,
+       49
+      ],
+      [
+       13,
+       10,
+       10,
+       38
+      ]
+     ]
+    },
+    {
+     "id": 6,
+     "label": "small cactus",
+     "bird": false,
+     "x": 353,
+     "y": 105,
+     "width": 17,
+     "height": 35,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       7,
+       5,
+       27
+      ],
+      [
+       4,
+       0,
+       6,
+       34
+      ],
+      [
+       10,
+       4,
+       7,
+       14
+      ]
+     ]
+    },
+    {
+     "id": 7,
+     "label": "2 small cacti",
+     "bird": false,
+     "x": 593,
+     "y": 105,
+     "width": 34,
+     "height": 35,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       7,
+       5,
+       27
+      ],
+      [
+       4,
+       0,
+       22,
+       34
+      ],
+      [
+       27,
+       4,
+       7,
+       14
+      ]
+     ]
+    }
+   ],
+   "late_discards_last_2s": 0
+  },
+  {
+   "seed": 0,
+   "kind": "picked_unsafe",
+   "score": 108,
+   "last": {
+    "proposed": "run",
+    "best": "run",
+    "safe": {
+     "jump": false,
+     "duck": false,
+     "run": false
+    },
+    "threat": "3 small cacti",
+    "latency_frames": 5,
+    "expected_first": [
+     0,
+     0
+    ]
+   },
+   "probabilities": {
+    "jump": 0.009,
+    "duck": 0.004,
+    "run": 0.987
+   },
+   "obstacles_at_crash": [
+    {
+     "id": 14,
+     "label": "3 small cacti",
+     "bird": false,
+     "x": 41,
+     "y": 105,
+     "width": 51,
+     "height": 35,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       7,
+       5,
+       27
+      ],
+      [
+       4,
+       0,
+       39,
+       34
+      ],
+      [
+       44,
+       4,
+       7,
+       14
+      ]
+     ]
+    },
+    {
+     "id": 15,
+     "label": "small cactus",
+     "bird": false,
+     "x": 539,
+     "y": 105,
+     "width": 17,
+     "height": 35,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       7,
+       5,
+       27
+      ],
+      [
+       4,
+       0,
+       6,
+       34
+      ],
+      [
+       10,
+       4,
+       7,
+       14
+      ]
+     ]
+    }
+   ],
+   "late_discards_last_2s": 0
+  },
+  {
+   "seed": 0,
+   "kind": "picked_unsafe",
+   "score": 43,
+   "last": {
+    "proposed": "duck",
+    "best": "run",
+    "safe": {
+     "jump": true,
+     "duck": false,
+     "run": true
+    },
+    "threat": "small cactus",
+    "latency_frames": 1,
+    "expected_first": [
+     0,
+     0
+    ]
+   },
+   "probabilities": {
+    "jump": 0.323,
+    "duck": 0.491,
+    "run": 0.186
+   },
+   "obstacles_at_crash": [
+    {
+     "id": 16,
+     "label": "large cactus",
+     "bird": false,
+     "x": 31,
+     "y": 90,
+     "width": 25,
+     "height": 50,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       12,
+       7,
+       38
+      ],
+      [
+       8,
+       0,
+       7,
+       49
+      ],
+      [
+       13,
+       10,
+       10,
+       38
+      ]
+     ]
+    },
+    {
+     "id": 17,
+     "label": "small cactus",
+     "bird": false,
+     "x": 419,
+     "y": 105,
+     "width": 17,
+     "height": 35,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       7,
+       5,
+       27
+      ],
+      [
+       4,
+       0,
+       6,
+       34
+      ],
+      [
+       10,
+       4,
+       7,
+       14
+      ]
+     ]
+    }
+   ],
+   "late_discards_last_2s": 0
+  },
+  {
+   "seed": 0,
+   "kind": "picked_unsafe",
+   "score": 119,
+   "last": {
+    "proposed": "duck",
+    "best": "run",
+    "safe": {
+     "jump": true,
+     "duck": false,
+     "run": true
+    },
+    "threat": "small cactus",
+    "latency_frames": 3,
+    "expected_first": [
+     0,
+     0
+    ]
+   },
+   "probabilities": {
+    "jump": 0.35,
+    "duck": 0.434,
+    "run": 0.216
+   },
+   "obstacles_at_crash": [
+    {
+     "id": 24,
+     "label": "large cactus",
+     "bird": false,
+     "x": 19,
+     "y": 90,
+     "width": 25,
+     "height": 50,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       12,
+       7,
+       38
+      ],
+      [
+       8,
+       0,
+       7,
+       49
+      ],
+      [
+       13,
+       10,
+       10,
+       38
+      ]
+     ]
+    },
+    {
+     "id": 25,
+     "label": "small cactus",
+     "bird": false,
+     "x": 359,
+     "y": 105,
+     "width": 17,
+     "height": 35,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       7,
+       5,
+       27
+      ],
+      [
+       4,
+       0,
+       6,
+       34
+      ],
+      [
+       10,
+       4,
+       7,
+       14
+      ]
+     ]
+    }
+   ],
+   "late_discards_last_2s": 0
+  },
+  {
+   "seed": 0,
+   "kind": "picked_unsafe",
+   "score": 84,
+   "last": {
+    "proposed": "run",
+    "best": "run",
+    "safe": {
+     "jump": false,
+     "duck": false,
+     "run": false
+    },
+    "threat": "large cactus",
+    "latency_frames": 5,
+    "expected_first": [
+     0,
+     0
+    ]
+   },
+   "probabilities": {
+    "jump": 0.011,
+    "duck": 0.004,
+    "run": 0.985
+   },
+   "obstacles_at_crash": [
+    {
+     "id": 31,
+     "label": "large cactus",
+     "bird": false,
+     "x": 61,
+     "y": 90,
+     "width": 25,
+     "height": 50,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       12,
+       7,
+       38
+      ],
+      [
+       8,
+       0,
+       7,
+       49
+      ],
+      [
+       13,
+       10,
+       10,
+       38
+      ]
+     ]
+    },
+    {
+     "id": 32,
+     "label": "small cactus",
+     "bird": false,
+     "x": 377,
+     "y": 105,
+     "width": 17,
+     "height": 35,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       7,
+       5,
+       27
+      ],
+      [
+       4,
+       0,
+       6,
+       34
+      ],
+      [
+       10,
+       4,
+       7,
+       14
+      ]
+     ]
+    }
+   ],
+   "late_discards_last_2s": 0
+  },
+  {
+   "seed": 0,
+   "kind": "picked_unsafe",
+   "score": 54,
+   "last": {
+    "proposed": "duck",
+    "best": "run",
+    "safe": {
+     "jump": true,
+     "duck": false,
+     "run": true
+    },
+    "threat": "small cactus",
+    "latency_frames": 3,
+    "expected_first": [
+     0,
+     0
+    ]
+   },
+   "probabilities": {
+    "jump": 0.338,
+    "duck": 0.461,
+    "run": 0.2
+   },
+   "obstacles_at_crash": [
+    {
+     "id": 35,
+     "label": "large cactus",
+     "bird": false,
+     "x": 19,
+     "y": 90,
+     "width": 25,
+     "height": 50,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       12,
+       7,
+       38
+      ],
+      [
+       8,
+       0,
+       7,
+       49
+      ],
+      [
+       13,
+       10,
+       10,
+       38
+      ]
+     ]
+    },
+    {
+     "id": 36,
+     "label": "small cactus",
+     "bird": false,
+     "x": 395,
+     "y": 105,
+     "width": 17,
+     "height": 35,
+     "offset": 0.0,
+     "boxes": [
+      [
+       0,
+       7,
+       5,
+       27
+      ],
+      [
+       4,
+       0,
+       6,
+       34
+      ],
+      [
+       10,
+       4,
+       7,
+       14
+      ]
+     ]
+    }
+   ],
+   "late_discards_last_2s": 0
+  }
+ ]
+}

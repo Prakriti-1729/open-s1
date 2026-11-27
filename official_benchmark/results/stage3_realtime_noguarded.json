@@ -1,0 +1,59 @@
+{
+  "summary": {
+    "model": "stage3",
+    "endpoint": "SystemOne local",
+    "mode": "realtime",
+    "shield": false,
+    "course_style": "original",
+    "prompt": "labeled",
+    "duration_s": 10.0,
+    "seeds": 1,
+    "survived": 0,
+    "deaths": 1,
+    "mean_best_score": 74.0,
+    "mean_decisions": 156.0,
+    "mean_agreement_with_planner": 0.667,
+    "latency_ms_p50_median": 62.0,
+    "model_ms_p50_median": 0.5,
+    "errors": 0,
+    "answers_discarded": 1,
+    "shield_interventions": 0,
+    "emergency_saves": 0,
+    "arrival_saves": 0,
+    "encode_ms_p50_median": 51.11345904879272,
+    "head_ms_p50_median": 0.49825594760477543,
+    "inflight": 6
+  },
+  "results": [
+    {
+      "seed": 0,
+      "survived": false,
+      "deaths": 1,
+      "best_score": 74,
+      "scores": [
+        74,
+        1
+      ],
+      "decisions": 156,
+      "agreement_with_planner": 0.667,
+      "latency_ms_p50": 62.0,
+      "latency_ms_p95": 69.7,
+      "model_ms_p50": 0.5,
+      "answers_discarded": 1,
+      "errors": 0,
+      "last_error": null,
+      "best_effort_decisions": 6,
+      "shield_interventions": 0,
+      "arrival_saves": 0,
+      "emergency_saves": 0,
+      "input_tokens": 0,
+      "game_seconds": 8.5,
+      "wall_seconds": 10.0,
+      "host_stall_seconds_dropped": 0.0,
+      "model": "systemone-latest",
+      "endpoint": "/home/praks/work/system-one/stage3_head_training_now/best.pt",
+      "encode_ms_p50": 51.11345904879272,
+      "head_ms_p50": 0.49825594760477543
+    }
+  ]
+}

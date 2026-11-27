@@ -1,0 +1,18 @@
+============================================================
+Stage 3 Training (Agent-style)
+============================================================
+
+Loading initialization checkpoint...
+Initialized from epoch 64
+
+Starting training...
+
+Loading Stage 3 data...
+Training samples: 247357
+Validation samples: 2643
+Starting training from epoch 65
+Device: cuda:1
+Batch size: 16
+Learning rate: 0.0001
+Epochs: 50
+

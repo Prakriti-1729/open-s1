@@ -1,0 +1,29 @@
+Loaded 180000 samples from /home/praks/work/system-one/official_benchmark/data/planner_data.pkl
+
+============================================================
+STEP 3: TRAIN MLP
+============================================================
+Training samples: 144000
+Validation samples: 36000
+Using binary classification: jump vs run (duck dropped, 0 samples)
+Training samples (binary): 144000
+Validation samples (binary): 36000
+Class weights (jump, run): [1.873862862586975, 0.1261371374130249]
+  Epoch 10/50 - Train Loss: 0.0011 - Val Loss: 0.0060 - Val Acc: 0.9972
+  Epoch 20/50 - Train Loss: 0.0020 - Val Loss: 0.0065 - Val Acc: 1.0000
+  Epoch 30/50 - Train Loss: 0.0000 - Val Loss: 0.0000 - Val Acc: 1.0000
+  Epoch 40/50 - Train Loss: 0.0001 - Val Loss: 0.0000 - Val Acc: 1.0000
+  Epoch 50/50 - Train Loss: 0.0003 - Val Loss: 0.0002 - Val Acc: 1.0000
+
+Per-class validation accuracy (jump vs run):
+  jump: 1.0000 (2281 samples)
+  run: 1.0000 (33719 samples)
+  Overall: 1.0000
+
+Confusion matrix (rows=true, cols=pred):
+            Pred
+           jump   run   
+  jump    2281     0
+   run       0 33719
+
+Saved model to: /home/praks/work/system-one/official_benchmark/models/mlp.pt

@@ -1,0 +1,22 @@
+# Large data and vector caches (see BACKUP.md for where the full copy lives)
+qwen_pretrain_cache/
+qwen_hardneg_cache/
+stage1_cache/
+stage1_cache_extra_2m/
+stage2_cache_aligned/
+stage3_agent_cache/
+stage3_agent_cache_extra/
+stage1_vectors/
+final_qa_test_cache/
+official_benchmark/vcache/
+official_benchmark/data/
+official_benchmark/results/traces/
+# Checkpoints and tensors
+*.pt
+*.npy
+*.parquet
+# Notebooks contain proxy settings; kept in the backup only
+*.ipynb
+.ipynb_checkpoints/
+__pycache__/
+*.pyc

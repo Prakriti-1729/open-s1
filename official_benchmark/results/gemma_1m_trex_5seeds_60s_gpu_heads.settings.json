@@ -1,0 +1,33 @@
+{
+  "model": "gemma-clm-1m-aligned",
+  "checkpoint": "/home/praks/work/system-one/stage3_head_training_aligned/best.pt",
+  "backbone": "/home/praks/.cache/huggingface/hub/models--google--gemma-4-12B/snapshots/1a2c7729392586f5ecddae8807ee2ef741eabb9a",
+  "device": "cuda:0",
+  "encoder_dtype": "bfloat16",
+  "head_dtype": "float32",
+  "max_tokens": 2048,
+  "candidate_cache_entries": 256,
+  "gpu_name": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "torch_version": "2.15.0+cu132",
+  "runner_revision": "d5f9ef0fd9bde185df0ceaad4f4ecc6cfe8c34f6",
+  "command": [
+    "/home/praks/work/envs/si-env/bin/python",
+    "examples/t_rex/run.py",
+    "--model",
+    "clm",
+    "--seeds",
+    "5",
+    "--seed",
+    "0",
+    "--duration",
+    "60",
+    "--inflight",
+    "6",
+    "--course-style",
+    "original",
+    "--prompt",
+    "labeled",
+    "--out",
+    "/home/praks/work/system-one/official_benchmark/results/gemma_1m_trex_5seeds_60s_gpu_heads.json"
+  ]
+}

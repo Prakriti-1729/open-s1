@@ -1,0 +1,103 @@
+# System One: status report (2026-11-27)
+
+Replaces the claims in `COMPLETE_REPORT.md` and `CORRECTED_REPORT.md`, which are kept unchanged for history.
+Every number below comes from a file in this repo, cited inline.
+
+> **Latest (Day 2, `official_benchmark/results/DAY2_RESULTS.md`).** The setup:
+> - Heads trained by `train_stage1.py` on CLM's published Qwen3-8B embeddings, so they sit on CLM's own encoder.
+> - 3M Q&A pairs, then 6 epochs on the published hard negatives for those pairs.
+>
+> In lockstep T-Rex on held-out seeds it gets **0 deaths, 5/5 survived**, versus CLM-v0.1-8B's 22 deaths, 0/5.
+> In real time (same seeds, one GPU each): **1 death, 4/5**, versus CLM's 20 deaths, 0/5, at equal latency (16 ms p50).
+> Our one death came with no model error (it matched the planner on every decision before it), while each of CLM's followed Unsafe picks.
+> Day 2 also found that label reading depends on the seed and appears with *repeated passes*, not more unique data
+> (1M/3M pairs: 5 of 8 runs beat CLM; 6M/10M: 0 of 6). Validation loss picks bad checkpoints, so checkpoints are
+> selected by a replay probe plus cached-vector game play on validation seeds.
+> The Gemma results below stand as the encoder ablation.
+
+## What the project is
+
+A reimplementation of Contrastive-LM's CLM ("System One" Choice/Noul/Score API) on **Gemma 4 12B** instead of
+Qwen3-8B. The frozen encoder's last-token hidden state (3840-d, L2-normalised) feeds two projection MLPs, a state
+head and an action head (3840→1536→512). They are trained with InfoNCE, and a (state, candidate) score is the scaled
+cosine of their outputs.
+
+| Stage | Data | Checkpoint |
+|---|---|---|
+| 1 | Nemotron-CC HQA, document + question → answer, 3M pairs | `stage1_head_training_3m_lr3e5/best.pt` |
+| 2 | Stage 1's first 1M pairs + 3 Gemini hard negatives each (`stage2_cache_aligned`) | `stage2_head_training_v2/best.pt` (new) |
+| 3 | neulab/adp-v2 agent trajectories, 247,357 train / 2,643 val | `stage3_head_training_now/best.pt` |
+
+## Training: corrected numbers
+
+**Stage 1** (`stage1_head_training_3m_lr3e5/history.json`)
+- Validation top-1 peaked at **75.6%**, not 86.4%. After about epoch 106 the logged top-1 drops to ~0.06% while
+  validation loss keeps falling, so the metric changed or broke there. Every top-1 number after that point is invalid.
+- Final validation loss is 0.856. Final **training** loss is 1.27. They are not both 0.856.
+- In-batch top-1 on the Stage 2 validation questions (9,847, batch 512): 83.1%.
+
+**Stage 2**: retrained 2026-11-26 with a fixed `train_stage2.py` (`logs/stage2_v2.log`)
+- The old script (a) loaded the action head's weights into both heads, (b) measured accuracy as `argmax == 0` for
+  every row (that is where the old "~5%" came from), (c) defaulted to `stage2_cache`, whose negatives are reversed
+  within each document and so belong to other questions, and (d) let the Stage 1 epoch number decide how many
+  epochs ran.
+- From Stage 1 heads, 3 epochs, batch 512, lr 1e-4. Hard-negative accuracy **68.9% → 76.2%** (best.pt, epoch 1;
+  epoch 3 reached 77.0% at higher loss). In-batch top-1 fell 83.1% → 72.1%.
+
+**Stage 3** (`stage3_training.log`, `train_stage3.py`)
+- "85% train vs 8% val" is **not overfitting**. Training accuracy is top-1 among 16 in-batch candidates (chance
+  6.25%). Validation is top-1 among all 2,643 validation samples at once (chance 0.04%). The two can't be compared.
+  To check overfitting, evaluate validation in batches of 16.
+- The sample count is 250K, not 314K.
+
+## T-Rex benchmark: what actually holds
+
+Details and every table: `official_benchmark/results/LABELED_SUMMARY.md`.
+
+**The old headline results were artifacts:**
+- With the shield on, even always_run survives 5/5 with a score of 697 (`honest_always_run_on.json`). The emergency
+  shield acts on almost every obstacle and throws away ~98% of answers. Shield-on survival and agreement say
+  nothing about the model.
+- The old System One backend ignored the planner's option texts and scored three fixed sentences, so it wasn't
+  answering the question CLM answers. `benchmark_honest.py` now uses CLM's own `build_pairs` layout
+  (`--candidates labeled`, default).
+- The old CLM reference (79.5%, 2/5) used an HTTP server, 6 requests in flight, and the shield on. Not like for like.
+
+**Like for like (same harness and backend, shield off, 5 seeds × 60 s):**
+
+| Model | Deaths | Mean best | Agreement | Agreement when threatened | Picks Unsafe when it matters |
+|---|---|---|---|---|---|
+| CLM-v0.1-8B | 22–29 | 164–191 | 87% | 84% | 8% |
+| Stage 1 | 45 | 47 | 68% | 16% | **85%** |
+| Stage 2 | 45 | 63 | 25% | — | — |
+| Stage 3 | 42 | 73–76 | 18–19% | 25% | 39% |
+| random (old backend) | 47 | 48 | 53% | — | — |
+
+- **Every death is a decision error.** In every case the last applied answer was an option the planner had labelled
+  Unsafe. Answers were never late. In lockstep (no latency pressure) Stage 1 dies *more* (60), and CLM about the
+  same (22).
+- **Stage 1 reads the safety labels backwards**, and no wording fixes it (`probe_labels.py`). CLM ranks the safe
+  text first in 100% of probe states for every wording that states safety. Our heads react to individual words.
+- Stage 2 and 3 lost what label-reading Stage 1 had. Q&A validation gains (Stage 2) did not carry over.
+- Gemma takes ~50 ms to encode against Qwen's ~26 ms. That doesn't explain the deaths today, but it will matter later.
+
+## Recommendations
+
+1. Build a held-out-safe **criteria-following Choice dataset** (option descriptions decide the answer, with
+   negated-label hard negatives) and train on it, starting from Stage 1. That is the missing skill.
+2. Keep T-Rex out of training. Evaluate every checkpoint with `probe_labels.py` plus a shield-off labeled T-Rex run.
+3. Fix the Stage 1 history's top-1 metric and Stage 3's validation batching so the training curves mean something.
+
+## Tooling added or changed (2026-11-26/27)
+
+- `train_stage2.py`: rewritten (fixes above, resumable, logs baseline and per-epoch metrics).
+- `official_benchmark/benchmark_honest.py`: `--candidates labeled|fixed`; `--policy clm` (Qwen3-8B with the official
+  heads); `--policy stage2`; `--checkpoint`; `--trace DIR`; `--encoder-device/--head-device`. `--inflight` is now
+  honoured (default 1); `--model X` no longer silently plays always_run; reported model time includes encoding.
+  The previous version is saved as `benchmark_honest.py.pre_labels`.
+- `official_benchmark/analyze_crashes.py`: classifies each death from the traces.
+- `official_benchmark/probe_labels.py`: text-only test of safe vs unsafe wording.
+- `run_honest_benchmark.py`: rewritten to drive `benchmark_honest.py` for any set of policies (including `clm`) and shield on/off.
+- Cleanup (2026-11-27): deleted `stage2_cache/` (misaligned negatives, 22 GB), `stage2_head_training/` (buggy
+  script), `stage3_head_training_{debug,test,new}/`, `benchmark_simple_backup.py`, `benchmark_honest.py.bak`.
+  Moved `benchmark_simple.py`, `benchmark_stage1.py` and `benchmark_systemone.py` to `official_benchmark/old/`.

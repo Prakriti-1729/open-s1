@@ -1,0 +1,53 @@
+vector cache: 2745 texts from /home/praks/work/system-one/official_benchmark/vcache/sweep_test_seeds/stage1_qwen_1m_s0_best_replay.pt
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:02<14:00,  2.12s/it]Loading weights:   1%|          | 3/398 [00:02<04:27,  1.48it/s]Loading weights:   1%|          | 4/398 [00:02<03:34,  1.83it/s]Loading weights:   1%|▏         | 5/398 [00:02<02:53,  2.26it/s]Loading weights:   3%|▎         | 11/398 [00:03<00:54,  7.10it/s]Loading weights:   4%|▍         | 16/398 [00:03<00:32, 11.64it/s]Loading weights:   7%|▋         | 26/398 [00:03<00:21, 17.59it/s]Loading weights:   7%|▋         | 29/398 [00:03<00:23, 15.49it/s]Loading weights:   8%|▊         | 32/398 [00:04<00:30, 12.09it/s]Loading weights:   9%|▉         | 36/398 [00:04<00:28, 12.90it/s]Loading weights:  10%|▉         | 38/398 [00:05<00:39,  9.20it/s]Loading weights:  11%|█         | 43/398 [00:05<00:27, 12.80it/s]Loading weights:  12%|█▏        | 47/398 [00:05<00:26, 13.23it/s]Loading weights:  12%|█▏        | 49/398 [00:06<00:40,  8.69it/s]Loading weights:  13%|█▎        | 53/398 [00:06<00:29, 11.53it/s]Loading weights:  14%|█▍        | 55/398 [00:06<00:27, 12.38it/s]Loading weights:  15%|█▍        | 58/398 [00:06<00:24, 14.15it/s]Loading weights:  17%|█▋        | 69/398 [00:06<00:11, 28.82it/s]Loading weights:  19%|█▊        | 74/398 [00:07<00:18, 17.50it/s]Loading weights:  20%|█▉        | 78/398 [00:07<00:17, 17.84it/s]Loading weights:  20%|██        | 81/398 [00:08<00:26, 11.75it/s]Loading weights:  21%|██        | 84/398 [00:08<00:27, 11.26it/s]Loading weights:  22%|██▏       | 88/398 [00:08<00:23, 13.41it/s]Loading weights:  23%|██▎       | 91/398 [00:08<00:25, 12.04it/s]Loading weights:  23%|██▎       | 93/398 [00:09<00:27, 11.20it/s]Loading weights:  26%|██▌       | 103/398 [00:09<00:14, 20.01it/s]Loading weights:  27%|██▋       | 108/398 [00:09<00:11, 24.22it/s]Loading weights:  28%|██▊       | 112/398 [00:09<00:11, 24.72it/s]Loading weights:  29%|██▉       | 116/398 [00:10<00:28,  9.87it/s]Loading weights:  30%|██▉       | 119/398 [00:10<00:24, 11.32it/s]Loading weights:  31%|███       | 122/398 [00:10<00:21, 12.97it/s]Loading weights:  31%|███▏      | 125/398 [00:11<00:32,  8.45it/s]Loading weights:  32%|███▏      | 127/398 [00:11<00:34,  7.74it/s]Loading weights:  33%|███▎      | 130/398 [00:12<00:27,  9.65it/s]Loading weights:  33%|███▎      | 132/398 [00:12<00:24, 10.72it/s]Loading weights:  35%|███▌      | 141/398 [00:12<00:11, 21.55it/s]Loading weights:  37%|███▋      | 147/398 [00:12<00:13, 18.11it/s]Loading weights:  38%|███▊      | 150/398 [00:13<00:18, 13.74it/s]Loading weights:  38%|███▊      | 153/398 [00:13<00:16, 15.13it/s]Loading weights:  39%|███▉      | 156/398 [00:13<00:15, 16.04it/s]Loading weights:  40%|███▉      | 159/398 [00:14<00:34,  6.99it/s]Loading weights:  41%|████      | 163/398 [00:14<00:25,  9.29it/s]Loading weights:  42%|████▏     | 167/398 [00:14<00:18, 12.31it/s]Loading weights:  44%|████▎     | 174/398 [00:14<00:11, 19.29it/s]Loading weights:  45%|████▍     | 179/398 [00:15<00:16, 13.17it/s]Loading weights:  46%|████▌     | 182/398 [00:15<00:18, 11.49it/s]Loading weights:  46%|████▋     | 185/398 [00:16<00:16, 13.03it/s]Loading weights:  47%|████▋     | 188/398 [00:16<00:14, 14.78it/s]Loading weights:  48%|████▊     | 191/398 [00:16<00:23,  8.77it/s]Loading weights:  48%|████▊     | 193/398 [00:17<00:25,  7.89it/s]Loading weights:  49%|████▉     | 195/398 [00:17<00:22,  8.89it/s]Loading weights:  50%|████▉     | 198/398 [00:17<00:18, 11.06it/s]Loading weights:  51%|█████     | 201/398 [00:17<00:18, 10.90it/s]Loading weights:  53%|█████▎    | 212/398 [00:17<00:07, 24.02it/s]Loading weights:  54%|█████▍    | 216/398 [00:18<00:08, 20.71it/s]Loading weights:  55%|█████▌    | 220/398 [00:18<00:09, 18.55it/s]Loading weights:  56%|█████▌    | 223/398 [00:18<00:12, 14.13it/s]Loading weights:  57%|█████▋    | 226/398 [00:19<00:17,  9.76it/s]Loading weights:  58%|█████▊    | 230/398 [00:19<00:13, 12.23it/s]Loading weights:  59%|█████▉    | 234/398 [00:20<00:15, 10.84it/s]Loading weights:  59%|█████▉    | 236/398 [00:20<00:15, 10.52it/s]Loading weights:  60%|██████    | 240/398 [00:20<00:11, 13.50it/s]Loading weights:  62%|██████▏   | 247/398 [00:20<00:07, 20.62it/s]Loading weights:  65%|██████▍   | 257/398 [00:20<00:04, 28.94it/s]Loading weights:  66%|██████▌   | 261/398 [00:21<00:05, 25.06it/s]Loading weights:  67%|██████▋   | 265/398 [00:21<00:05, 26.01it/s]Loading weights:  68%|██████▊   | 269/398 [00:21<00:09, 13.43it/s]Loading weights:  69%|██████▉   | 275/398 [00:22<00:06, 17.92it/s]Loading weights:  70%|██████▉   | 278/398 [00:22<00:07, 16.30it/s]Loading weights:  71%|███████   | 281/398 [00:22<00:10, 11.25it/s]Loading weights:  71%|███████▏  | 284/398 [00:22<00:08, 12.81it/s]Loading weights:  72%|███████▏  | 286/398 [00:23<00:08, 12.94it/s]Loading weights:  73%|███████▎  | 289/398 [00:23<00:11,  9.63it/s]Loading weights:  73%|███████▎  | 291/398 [00:23<00:12,  8.88it/s]Loading weights:  76%|███████▌  | 302/398 [00:24<00:04, 19.29it/s]Loading weights:  77%|███████▋  | 306/398 [00:24<00:05, 18.14it/s]Loading weights:  78%|███████▊  | 311/398 [00:24<00:04, 18.52it/s]Loading weights:  79%|███████▉  | 314/398 [00:25<00:07, 11.97it/s]Loading weights:  80%|████████  | 319/398 [00:25<00:05, 15.37it/s]Loading weights:  81%|████████  | 322/398 [00:25<00:05, 13.94it/s]Loading weights:  81%|████████▏ | 324/398 [00:26<00:08,  8.94it/s]Loading weights:  84%|████████▍ | 334/398 [00:26<00:03, 18.00it/s]Loading weights:  86%|████████▋ | 344/398 [00:26<00:02, 26.93it/s]Loading weights:  88%|████████▊ | 349/398 [00:27<00:02, 17.72it/s]Loading weights:  89%|████████▊ | 353/398 [00:27<00:02, 19.13it/s]Loading weights:  90%|████████▉ | 357/398 [00:28<00:03, 10.31it/s]Loading weights:  91%|█████████ | 361/398 [00:28<00:03, 11.74it/s]Loading weights:  92%|█████████▏| 366/398 [00:28<00:02, 11.49it/s]Loading weights:  92%|█████████▏| 368/398 [00:29<00:03,  8.10it/s]Loading weights:  95%|█████████▌| 379/398 [00:29<00:01, 16.02it/s]Loading weights:  97%|█████████▋| 388/398 [00:29<00:00, 22.96it/s]Loading weights:  99%|█████████▊| 393/398 [00:30<00:00, 16.05it/s]Loading weights: 100%|█████████▉| 397/398 [00:30<00:00, 17.37it/s]Loading weights: 100%|██████████| 398/398 [00:30<00:00, 13.05it/s]
+[transformers] [1mQwen3Model LOAD REPORT[0m from: /home/praks/.cache/huggingface/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218
+Key            | Status     |  | 
+---------------+------------+--+-
+lm_head.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+vector cache: +29 new, 2774 texts saved to /home/praks/work/system-one/official_benchmark/vcache/sweep_test_seeds/stage1_qwen_1m_s0_best_replay.pt
+[stage1_lockstep6_noguarded_labeled seed=0] survived=True deaths=0 best_score=697 decisions=600 agreement=0.722 latency_p50=16.5ms model_p50=1.7ms errors=0 emerg=0 arr=0 enc_ms=0.4 head_ms=1.0 last_error=None
+vector cache: +14 new, 2788 texts saved to /home/praks/work/system-one/official_benchmark/vcache/sweep_test_seeds/stage1_qwen_1m_s0_best_replay.pt
+[stage1_lockstep6_noguarded_labeled seed=1] survived=False deaths=2 best_score=458 decisions=602 agreement=0.663 latency_p50=16.5ms model_p50=1.2ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.9 last_error=None
+vector cache: +28 new, 2816 texts saved to /home/praks/work/system-one/official_benchmark/vcache/sweep_test_seeds/stage1_qwen_1m_s0_best_replay.pt
+[stage1_lockstep6_noguarded_labeled seed=2] survived=True deaths=0 best_score=697 decisions=600 agreement=0.713 latency_p50=16.5ms model_p50=1.4ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.9 last_error=None
+vector cache: +12 new, 2828 texts saved to /home/praks/work/system-one/official_benchmark/vcache/sweep_test_seeds/stage1_qwen_1m_s0_best_replay.pt
+[stage1_lockstep6_noguarded_labeled seed=3] survived=False deaths=2 best_score=391 decisions=602 agreement=0.691 latency_p50=16.5ms model_p50=1.4ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.9 last_error=None
+vector cache: +42 new, 2870 texts saved to /home/praks/work/system-one/official_benchmark/vcache/sweep_test_seeds/stage1_qwen_1m_s0_best_replay.pt
+[stage1_lockstep6_noguarded_labeled seed=4] survived=True deaths=0 best_score=697 decisions=600 agreement=0.722 latency_p50=16.5ms model_p50=1.2ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.8 last_error=None
+
+Policy          Guard    Survived     Deaths   Mean Score   Mean Dec     Emerg    Arr      Err    Enc_ms     Head_ms   
+--------------------------------------------------------------------------------------------------------------
+stage1_lockstep6_noguarded_labeled False    3/5          4        588.0        600.8        0        0        0      0.3        0.9       
+
+{
+ "model": "stage1",
+ "endpoint": "SystemOne local",
+ "checkpoint": "../stage1_qwen_1m_s0/best_replay.pt",
+ "candidates": "labeled",
+ "encoder_device": "cuda:0",
+ "head_device": "cuda:0",
+ "mode": "lockstep6",
+ "shield": false,
+ "course_style": "original",
+ "prompt": "labeled",
+ "duration_s": 60.0,
+ "seeds": 5,
+ "survived": 3,
+ "deaths": 4,
+ "mean_best_score": 588.0,
+ "mean_decisions": 600.8,
+ "mean_agreement_with_planner": 0.702,
+ "latency_ms_p50_median": 16.5,
+ "model_ms_p50_median": 1.4,
+ "errors": 0,
+ "answers_discarded": 0,
+ "shield_interventions": 0,
+ "emergency_saves": 0,
+ "arrival_saves": 0,
+ "encode_ms_p50_median": 0.33051997888833284,
+ "head_ms_p50_median": 0.8913393830880523,
+ "inflight": 1
+}

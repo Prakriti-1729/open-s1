@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>System One | Terminal next action</title>
+<style>
+:root{color-scheme:dark;--ink:#edeee8;--dim:#a8b1a1;--green:#c5f28e;--line:#353e35}
+*{box-sizing:border-box}
+body{margin:0;background:#151b17;color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{width:min(1060px,calc(100% - 36px));margin:56px auto}
+header{border-bottom:1px solid var(--line);padding-bottom:30px;margin-bottom:26px}
+.label,pre,code{font-family:ui-monospace,monospace}
+.label{color:var(--green)}
+h1{font-size:clamp(2.1rem,6vw,4rem);line-height:1.05;letter-spacing:-.045em;margin:12px 0}
+p{margin:6px 0;color:var(--dim)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+section{background:#1c241e;border:1px solid var(--line);border-radius:12px;padding:23px;min-width:0}
+h2{margin:0 0 16px;font-size:1.15rem}
+label{display:block;margin:13px 0 5px;font-size:.9rem;font-weight:650}
+textarea,input{display:block;width:100%;background:#101611;color:var(--ink);border:1px solid #414e42;border-radius:6px;padding:10px;font:inherit}
+textarea{resize:vertical}
+button{background:var(--green);color:#182414;border:0;border-radius:6px;padding:10px 14px;font:inherit;font-weight:700;cursor:pointer}
+button:disabled{opacity:.55;cursor:wait}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.secondary{background:#28362a;color:var(--ink)}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#111811;border:1px solid var(--line);padding:14px;color:var(--green);border-radius:6px}
+li{padding:7px 0;overflow-wrap:anywhere}
+[hidden]{display:none!important}
+@media(max-width:700px){main{margin:25px auto}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="label">System One</div>
+    <h1>Terminal next action</h1>
+    <p>Describe a task and get a suggested command from a built-in read-only catalog.</p>
+    <p id="model">Loading model details…</p>
+  </header>
+  <div class="grid">
+    <section aria-labelledby="input-title">
+      <h2 id="input-title">Your terminal session</h2>
+      <form id="suggest">
+        <label for="task">Task</label>
+        <textarea id="task" rows="3" maxlength="8000" required placeholder="Find which directories use the most disk space."></textarea>
+        <label for="previous">Previous command (optional)</label>
+        <input id="previous" maxlength="500" autocomplete="off" spellcheck="false" placeholder="ls -la">
+        <label for="output">Latest terminal output (optional)</label>
+        <textarea id="output" rows="5" maxlength="12000" spellcheck="false" placeholder="Paste the terminal output here."></textarea>
+        <div class="actions">
+          <button id="submit" type="submit">Suggest next action</button>
+          <button id="example" class="secondary" type="button">Load example</button>
+        </div>
+      </form>
+    </section>
+    <section aria-labelledby="result-title">
+      <h2 id="result-title">Recommendation</h2>
+      <p id="status" role="status">Enter a task to get a command suggestion.</p>
+      <div id="result" hidden>
+        <pre id="command"></pre>
+        <p id="description"></p>
+        <div class="actions"><button id="copy" class="secondary" type="button">Copy command</button></div>
+        <details><summary>Other ranked commands</summary><ol id="alternatives" start="2"></ol></details>
+      </div>
+    </section>
+  </div>
+</main>
+<script>
+const element = id => document.getElementById(id);
+const status = element("status");
+fetch("/api/model").then(response => {
+  if (!response.ok) throw new Error("Model details unavailable.");
+  return response.json();
+}).then(model => {
+  element("model").textContent = model.label + " · " + model.candidate_count + " commands";
+}).catch(error => { element("model").textContent = error.message; });
+
+element("example").addEventListener("click", () => {
+  element("task").value = "Find which directories use the most disk space in the current folder.";
+  element("previous").value = "ls -la";
+  element("output").value = "drwxr-xr-x 2 user user 4096 datasets\ndrwxr-xr-x 2 user user 4096 checkpoints";
+});
+element("suggest").addEventListener("submit", async event => {
+  event.preventDefault();
+  element("submit").disabled = true;
+  element("result").hidden = true;
+  status.textContent = "Scoring candidate commands…";
+  try {
+    const response = await fetch("/api/suggest", {
+      method: "POST",
+      headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({
+        task: element("task").value,
+        previous_command: element("previous").value,
+        output: element("output").value
+      })
+    });
+    const result = await response.json();
+    if (!response.ok) throw new Error(result.error);
+    const [best, ...others] = result.choices;
+    element("command").textContent = best.command;
+    element("description").textContent = best.description;
+    element("alternatives").replaceChildren(...others.map(choice => {
+      const row = document.createElement("li");
+      row.textContent = choice.command + " · " + choice.description;
+      return row;
+    }));
+    element("result").hidden = false;
+    status.textContent = "";
+  } catch (error) {
+    status.textContent = error.message;
+  } finally {
+    element("submit").disabled = false;
+  }
+});
+element("copy").addEventListener("click", async () => {
+  try {
+    await navigator.clipboard.writeText(element("command").textContent);
+    status.textContent = "Command copied.";
+  } catch {
+    status.textContent = "Select the command text to copy it.";
+  }
+});
+</script>
+</body>
+</html>

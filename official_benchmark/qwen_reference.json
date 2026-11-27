@@ -1,0 +1,8 @@
+{
+  "encoder_repo": "Qwen/Qwen3-8B",
+  "encoder_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "heads_repo": "Contrastive-LM/CLM-v0.1-8B",
+  "heads_revision": "e939398d4556fcd9400c76fa8c5a513202f42b0a",
+  "encoder_path": "/home/praks/.cache/huggingface/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+  "head_path": "/home/praks/.cache/huggingface/hub/models--Contrastive-LM--CLM-v0.1-8B/snapshots/e939398d4556fcd9400c76fa8c5a513202f42b0a/CLM_v0.1-8B.pt"
+}

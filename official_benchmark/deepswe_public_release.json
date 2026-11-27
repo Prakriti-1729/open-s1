@@ -1,0 +1,24 @@
+{
+  "dataset": "tarsur385/deepswe-prm-embeddings-8k",
+  "revision": "e57c9483f9cc09eb2328ff41b3aa9c0452dea513",
+  "files": [
+    ".gitattributes",
+    "README.md",
+    "deepswe_eval_opus5max.parquet"
+  ],
+  "splits": [
+    "train"
+  ],
+  "fields": [
+    "trajectory_id",
+    "step_idx",
+    "task_id",
+    "model",
+    "config",
+    "reward",
+    "fold",
+    "prm_score",
+    "state_embedding",
+    "action_embedding"
+  ]
+}

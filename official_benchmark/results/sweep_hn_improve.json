@@ -1,0 +1,44 @@
+{
+ "../stage2q_hn_improve/epoch001.pt@seed100x5": {
+  "deaths": 0,
+  "survived": 5,
+  "mean_best_score": 697.0,
+  "mean_agreement_with_planner": 0.883,
+  "seeds": 5
+ },
+ "../stage2q_hn_improve/epoch002.pt@seed100x5": {
+  "deaths": 0,
+  "survived": 5,
+  "mean_best_score": 697.0,
+  "mean_agreement_with_planner": 0.9,
+  "seeds": 5
+ },
+ "../stage2q_hn_improve/epoch003.pt@seed100x5": {
+  "deaths": 0,
+  "survived": 5,
+  "mean_best_score": 697.0,
+  "mean_agreement_with_planner": 0.92,
+  "seeds": 5
+ },
+ "../stage2q_hn_improve/epoch004.pt@seed100x5": {
+  "deaths": 0,
+  "survived": 5,
+  "mean_best_score": 697.0,
+  "mean_agreement_with_planner": 0.919,
+  "seeds": 5
+ },
+ "../stage2q_hn_improve/epoch005.pt@seed100x5": {
+  "deaths": 0,
+  "survived": 5,
+  "mean_best_score": 697.0,
+  "mean_agreement_with_planner": 0.902,
+  "seeds": 5
+ },
+ "../stage2q_hn_improve/epoch006.pt@seed100x5": {
+  "deaths": 0,
+  "survived": 5,
+  "mean_best_score": 697.0,
+  "mean_agreement_with_planner": 0.921,
+  "seeds": 5
+ }
+}

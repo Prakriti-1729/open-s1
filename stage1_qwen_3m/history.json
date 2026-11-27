@@ -1,0 +1,848 @@
+{
+ "config": {
+  "format": "qwen",
+  "data": [
+   "qwen_pretrain_cache/shard_00"
+  ],
+  "max_pairs": 3000000,
+  "init": null,
+  "schedule": "5:1e-3,3:1e-4,40:3e-5",
+  "batch_size": 8192,
+  "probe": "probe_cache_qwen.pt",
+  "device": "cuda:0",
+  "out": "stage1_qwen_3m"
+ },
+ "pairs": 3000000,
+ "epochs": [
+  {
+   "epoch": 0,
+   "val_loss": 6.920788995344768,
+   "val_top1_1024": 0.0009912835412749957,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.333,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 1.0,
+    "guided (harness)": 1.0,
+    "mean_labelled": 1.0
+   }
+  },
+  {
+   "epoch": 1,
+   "lr": 0.001,
+   "train_loss": 7.447475758756707,
+   "val_loss": 3.9096430390742145,
+   "val_top1_1024": 0.10996410869936762,
+   "seconds": 28.5,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 1.0,
+    "Safe/Unsafe only": 0.0,
+    "Best/Collision only": 0.093,
+    "plain English": 0.0,
+    "guided (harness)": 0.556,
+    "mean_labelled": 0.33
+   }
+  },
+  {
+   "epoch": 2,
+   "lr": 0.001,
+   "train_loss": 5.166525363747001,
+   "val_loss": 2.5555421498836033,
+   "val_top1_1024": 0.3662621774055717,
+   "seconds": 28.6,
+   "probe": {
+    "full (harness)": 0.037,
+    "notes only": 1.0,
+    "Safe/Unsafe only": 0.0,
+    "Best/Collision only": 0.519,
+    "plain English": 0.667,
+    "guided (harness)": 0.0,
+    "mean_labelled": 0.245
+   }
+  },
+  {
+   "epoch": 3,
+   "lr": 0.001,
+   "train_loss": 3.9782741951352847,
+   "val_loss": 1.9101288918857187,
+   "val_top1_1024": 0.5098957443172107,
+   "seconds": 21.0,
+   "probe": {
+    "full (harness)": 0.0,
+    "notes only": 0.37,
+    "Safe/Unsafe only": 0.963,
+    "Best/Collision only": 0.389,
+    "plain English": 0.0,
+    "guided (harness)": 0.0,
+    "mean_labelled": 0.27
+   }
+  },
+  {
+   "epoch": 4,
+   "lr": 0.001,
+   "train_loss": 3.2941251105079754,
+   "val_loss": 1.5680266337850282,
+   "val_top1_1024": 0.5944624850452914,
+   "seconds": 29.6,
+   "probe": {
+    "full (harness)": 0.37,
+    "notes only": 0.333,
+    "Safe/Unsafe only": 0.593,
+    "Best/Collision only": 0.556,
+    "plain English": 0.0,
+    "guided (harness)": 0.0,
+    "mean_labelled": 0.304
+   }
+  },
+  {
+   "epoch": 5,
+   "lr": 0.001,
+   "train_loss": 2.8400249584318233,
+   "val_loss": 1.388950063322084,
+   "val_top1_1024": 0.6379764142881559,
+   "seconds": 21.2,
+   "probe": {
+    "full (harness)": 0.407,
+    "notes only": 0.259,
+    "Safe/Unsafe only": 0.074,
+    "Best/Collision only": 0.556,
+    "plain English": 0.0,
+    "guided (harness)": 0.0,
+    "mean_labelled": 0.207
+   }
+  },
+  {
+   "epoch": 6,
+   "lr": 0.0001,
+   "train_loss": 2.5065636055115617,
+   "val_loss": 1.2566462997126184,
+   "val_top1_1024": 0.6763630148692531,
+   "seconds": 29.9,
+   "probe": {
+    "full (harness)": 0.5,
+    "notes only": 0.222,
+    "Safe/Unsafe only": 0.981,
+    "Best/Collision only": 0.556,
+    "plain English": 0.0,
+    "guided (harness)": 0.0,
+    "mean_labelled": 0.407
+   }
+  },
+  {
+   "epoch": 7,
+   "lr": 0.0001,
+   "train_loss": 2.423235005739743,
+   "val_loss": 1.2235764548098444,
+   "val_top1_1024": 0.6848401982567083,
+   "seconds": 21.8,
+   "probe": {
+    "full (harness)": 0.556,
+    "notes only": 0.222,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 0.574,
+    "plain English": 0.0,
+    "guided (harness)": 0.0,
+    "mean_labelled": 0.426
+   }
+  },
+  {
+   "epoch": 8,
+   "lr": 0.0001,
+   "train_loss": 2.3630292141263114,
+   "val_loss": 1.1982503051493762,
+   "val_top1_1024": 0.6898991625363186,
+   "seconds": 41.4,
+   "probe": {
+    "full (harness)": 0.556,
+    "notes only": 0.222,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 0.574,
+    "plain English": 0.0,
+    "guided (harness)": 0.0,
+    "mean_labelled": 0.426
+   }
+  },
+  {
+   "epoch": 9,
+   "lr": 3e-05,
+   "train_loss": 2.311509325975527,
+   "val_loss": 1.183010071938801,
+   "val_top1_1024": 0.695197402153478,
+   "seconds": 21.4,
+   "probe": {
+    "full (harness)": 0.574,
+    "notes only": 0.222,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 0.778,
+    "plain English": 0.0,
+    "guided (harness)": 0.0,
+    "mean_labelled": 0.47
+   }
+  },
+  {
+   "epoch": 10,
+   "lr": 3e-05,
+   "train_loss": 2.291980859651852,
+   "val_loss": 1.1753300892595673,
+   "val_top1_1024": 0.6972825158092634,
+   "seconds": 29.1,
+   "probe": {
+    "full (harness)": 0.796,
+    "notes only": 0.222,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.0,
+    "guided (harness)": 0.0,
+    "mean_labelled": 0.559
+   }
+  },
+  {
+   "epoch": 11,
+   "lr": 3e-05,
+   "train_loss": 2.274864398142969,
+   "val_loss": 1.1676822155056967,
+   "val_top1_1024": 0.6979319774397539,
+   "seconds": 21.6,
+   "probe": {
+    "full (harness)": 0.759,
+    "notes only": 0.222,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.0,
+    "guided (harness)": 0.0,
+    "mean_labelled": 0.552
+   }
+  },
+  {
+   "epoch": 12,
+   "lr": 3e-05,
+   "train_loss": 2.2586367467024733,
+   "val_loss": 1.1605291630076335,
+   "val_top1_1024": 0.7008716458725004,
+   "seconds": 29.8,
+   "probe": {
+    "full (harness)": 0.889,
+    "notes only": 0.222,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.0,
+    "guided (harness)": 0.0,
+    "mean_labelled": 0.578
+   }
+  },
+  {
+   "epoch": 13,
+   "lr": 3e-05,
+   "train_loss": 2.2431542199775816,
+   "val_loss": 1.153830301360256,
+   "val_top1_1024": 0.7026149376175013,
+   "seconds": 21.4,
+   "probe": {
+    "full (harness)": 0.889,
+    "notes only": 0.222,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.0,
+    "guided (harness)": 0.111,
+    "mean_labelled": 0.6
+   }
+  },
+  {
+   "epoch": 14,
+   "lr": 3e-05,
+   "train_loss": 2.228496731916123,
+   "val_loss": 1.146950004944698,
+   "val_top1_1024": 0.7042898649803453,
+   "seconds": 29.3,
+   "probe": {
+    "full (harness)": 0.889,
+    "notes only": 0.222,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.0,
+    "guided (harness)": 0.111,
+    "mean_labelled": 0.6
+   }
+  },
+  {
+   "epoch": 15,
+   "lr": 3e-05,
+   "train_loss": 2.2143672069986926,
+   "val_loss": 1.1421573966471603,
+   "val_top1_1024": 0.7054520594770125,
+   "seconds": 22.1,
+   "probe": {
+    "full (harness)": 0.981,
+    "notes only": 0.222,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.0,
+    "guided (harness)": 0.111,
+    "mean_labelled": 0.618
+   }
+  },
+  {
+   "epoch": 16,
+   "lr": 3e-05,
+   "train_loss": 2.1998966530612836,
+   "val_loss": 1.1348125473492534,
+   "val_top1_1024": 0.7079473594257392,
+   "seconds": 30.5,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.222,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.074,
+    "guided (harness)": 0.111,
+    "mean_labelled": 0.637
+   }
+  },
+  {
+   "epoch": 17,
+   "lr": 3e-05,
+   "train_loss": 2.1870338897254813,
+   "val_loss": 1.129019688533078,
+   "val_top1_1024": 0.7090411895402495,
+   "seconds": 21.5,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.222,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.074,
+    "guided (harness)": 0.111,
+    "mean_labelled": 0.637
+   }
+  },
+  {
+   "epoch": 18,
+   "lr": 3e-05,
+   "train_loss": 2.1733518076304863,
+   "val_loss": 1.12316507981427,
+   "val_top1_1024": 0.7108870278584857,
+   "seconds": 29.3,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.222,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.111,
+    "guided (harness)": 0.111,
+    "mean_labelled": 0.644
+   }
+  },
+  {
+   "epoch": 19,
+   "lr": 3e-05,
+   "train_loss": 2.160817737915568,
+   "val_loss": 1.116874772610776,
+   "val_top1_1024": 0.7123910442659375,
+   "seconds": 21.6,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.222,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.37,
+    "guided (harness)": 0.111,
+    "mean_labelled": 0.696
+   }
+  },
+  {
+   "epoch": 20,
+   "lr": 3e-05,
+   "train_loss": 2.1489607665925576,
+   "val_loss": 1.1130727649101781,
+   "val_top1_1024": 0.7128012305588788,
+   "seconds": 30.3,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.222,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.296,
+    "guided (harness)": 0.111,
+    "mean_labelled": 0.681
+   }
+  },
+  {
+   "epoch": 21,
+   "lr": 3e-05,
+   "train_loss": 2.1365140293746765,
+   "val_loss": 1.1070192424767324,
+   "val_top1_1024": 0.7147496154503503,
+   "seconds": 21.7,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.222,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.222,
+    "guided (harness)": 0.111,
+    "mean_labelled": 0.667
+   }
+  },
+  {
+   "epoch": 22,
+   "lr": 3e-05,
+   "train_loss": 2.1240576851790878,
+   "val_loss": 1.1024524316056694,
+   "val_top1_1024": 0.7152965305076056,
+   "seconds": 30.1,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.222,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.185,
+    "guided (harness)": 0.111,
+    "mean_labelled": 0.659
+   }
+  },
+  {
+   "epoch": 23,
+   "lr": 3e-05,
+   "train_loss": 2.1128075651566016,
+   "val_loss": 1.0984377415358277,
+   "val_top1_1024": 0.716629635959665,
+   "seconds": 21.9,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.222,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.426,
+    "guided (harness)": 0.111,
+    "mean_labelled": 0.707
+   }
+  },
+  {
+   "epoch": 24,
+   "lr": 3e-05,
+   "train_loss": 2.101037004124327,
+   "val_loss": 1.0927251319521778,
+   "val_top1_1024": 0.7177576482652538,
+   "seconds": 29.1,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.222,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 0.963,
+    "plain English": 0.444,
+    "guided (harness)": 0.111,
+    "mean_labelled": 0.704
+   }
+  },
+  {
+   "epoch": 25,
+   "lr": 3e-05,
+   "train_loss": 2.0902279097806913,
+   "val_loss": 1.088374672264467,
+   "val_top1_1024": 0.718988207144078,
+   "seconds": 21.4,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.222,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 0.963,
+    "plain English": 0.444,
+    "guided (harness)": 0.111,
+    "mean_labelled": 0.704
+   }
+  },
+  {
+   "epoch": 26,
+   "lr": 3e-05,
+   "train_loss": 2.079147343887088,
+   "val_loss": 1.0835362042836338,
+   "val_top1_1024": 0.7205605879336866,
+   "seconds": 30.0,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.222,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.444,
+    "guided (harness)": 0.222,
+    "mean_labelled": 0.733
+   }
+  },
+  {
+   "epoch": 27,
+   "lr": 3e-05,
+   "train_loss": 2.0678251168800945,
+   "val_loss": 1.0783580713161258,
+   "val_top1_1024": 0.7214493249017262,
+   "seconds": 22.0,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.222,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 0.963,
+    "plain English": 0.444,
+    "guided (harness)": 0.204,
+    "mean_labelled": 0.722
+   }
+  },
+  {
+   "epoch": 28,
+   "lr": 3e-05,
+   "train_loss": 2.0572452040140323,
+   "val_loss": 1.0750803044363486,
+   "val_top1_1024": 0.7224064262519228,
+   "seconds": 30.5,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.222,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.444,
+    "guided (harness)": 0.241,
+    "mean_labelled": 0.737
+   }
+  },
+  {
+   "epoch": 29,
+   "lr": 3e-05,
+   "train_loss": 2.0469578135420856,
+   "val_loss": 1.0706118181859747,
+   "val_top1_1024": 0.723876260468296,
+   "seconds": 21.3,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.259,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 0.981,
+    "plain English": 0.444,
+    "guided (harness)": 0.278,
+    "mean_labelled": 0.741
+   }
+  },
+  {
+   "epoch": 30,
+   "lr": 3e-05,
+   "train_loss": 2.036114361436245,
+   "val_loss": 1.065845472395797,
+   "val_top1_1024": 0.725858827550846,
+   "seconds": 30.3,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.278,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.444,
+    "guided (harness)": 0.593,
+    "mean_labelled": 0.807
+   }
+  },
+  {
+   "epoch": 31,
+   "lr": 3e-05,
+   "train_loss": 2.026479264127633,
+   "val_loss": 1.0640623489805132,
+   "val_top1_1024": 0.7260981028883952,
+   "seconds": 22.0,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.259,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.444,
+    "guided (harness)": 0.259,
+    "mean_labelled": 0.741
+   }
+  },
+  {
+   "epoch": 32,
+   "lr": 3e-05,
+   "train_loss": 2.01643616650969,
+   "val_loss": 1.0590082921812298,
+   "val_top1_1024": 0.7278755768244745,
+   "seconds": 36.6,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.259,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.444,
+    "guided (harness)": 0.574,
+    "mean_labelled": 0.804
+   }
+  },
+  {
+   "epoch": 33,
+   "lr": 3e-05,
+   "train_loss": 2.0071428101908535,
+   "val_loss": 1.0545737307390746,
+   "val_top1_1024": 0.7289694069389848,
+   "seconds": 21.3,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.296,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.444,
+    "guided (harness)": 0.667,
+    "mean_labelled": 0.822
+   }
+  },
+  {
+   "epoch": 34,
+   "lr": 3e-05,
+   "train_loss": 1.9978643101042641,
+   "val_loss": 1.0508236329833822,
+   "val_top1_1024": 0.7286617672192788,
+   "seconds": 30.1,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.259,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.444,
+    "guided (harness)": 0.63,
+    "mean_labelled": 0.815
+   }
+  },
+  {
+   "epoch": 35,
+   "lr": 3e-05,
+   "train_loss": 1.9884628539490286,
+   "val_loss": 1.0483783455551883,
+   "val_top1_1024": 0.7303025123910443,
+   "seconds": 21.4,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.333,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 0.981,
+    "plain English": 0.444,
+    "guided (harness)": 0.667,
+    "mean_labelled": 0.818
+   }
+  },
+  {
+   "epoch": 36,
+   "lr": 3e-05,
+   "train_loss": 1.9792458322326918,
+   "val_loss": 1.0447883302667083,
+   "val_top1_1024": 0.731191249359084,
+   "seconds": 30.3,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.296,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.444,
+    "guided (harness)": 0.667,
+    "mean_labelled": 0.822
+   }
+  },
+  {
+   "epoch": 37,
+   "lr": 3e-05,
+   "train_loss": 1.9702046430190243,
+   "val_loss": 1.0408799330162566,
+   "val_top1_1024": 0.7316356178431037,
+   "seconds": 21.3,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.333,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.444,
+    "guided (harness)": 0.667,
+    "mean_labelled": 0.822
+   }
+  },
+  {
+   "epoch": 38,
+   "lr": 3e-05,
+   "train_loss": 1.961603877675376,
+   "val_loss": 1.0382907673652875,
+   "val_top1_1024": 0.7333105452059477,
+   "seconds": 30.2,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.296,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.444,
+    "guided (harness)": 0.667,
+    "mean_labelled": 0.822
+   }
+  },
+  {
+   "epoch": 39,
+   "lr": 3e-05,
+   "train_loss": 1.9521452625526272,
+   "val_loss": 1.0339089153852448,
+   "val_top1_1024": 0.7337207314988891,
+   "seconds": 21.1,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.333,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.444,
+    "guided (harness)": 0.685,
+    "mean_labelled": 0.826
+   }
+  },
+  {
+   "epoch": 40,
+   "lr": 3e-05,
+   "train_loss": 1.9438145001766782,
+   "val_loss": 1.0316372401692728,
+   "val_top1_1024": 0.7350538369509485,
+   "seconds": 30.1,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.333,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.444,
+    "guided (harness)": 0.685,
+    "mean_labelled": 0.826
+   }
+  },
+  {
+   "epoch": 41,
+   "lr": 3e-05,
+   "train_loss": 1.9347847827710392,
+   "val_loss": 1.030013467645751,
+   "val_top1_1024": 0.7348145616133994,
+   "seconds": 21.2,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.333,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.444,
+    "guided (harness)": 0.778,
+    "mean_labelled": 0.844
+   }
+  },
+  {
+   "epoch": 42,
+   "lr": 3e-05,
+   "train_loss": 1.9267661937861347,
+   "val_loss": 1.0259532791144867,
+   "val_top1_1024": 0.7356007520082037,
+   "seconds": 30.1,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.333,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.444,
+    "guided (harness)": 0.778,
+    "mean_labelled": 0.844
+   }
+  },
+  {
+   "epoch": 43,
+   "lr": 3e-05,
+   "train_loss": 1.9182903527012478,
+   "val_loss": 1.0223853867800903,
+   "val_top1_1024": 0.7371047684156554,
+   "seconds": 21.7,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.333,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.444,
+    "guided (harness)": 0.685,
+    "mean_labelled": 0.826
+   }
+  },
+  {
+   "epoch": 44,
+   "lr": 3e-05,
+   "train_loss": 1.9110442096526632,
+   "val_loss": 1.0213255557254366,
+   "val_top1_1024": 0.7379593231926167,
+   "seconds": 29.6,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.333,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.444,
+    "guided (harness)": 0.778,
+    "mean_labelled": 0.844
+   }
+  },
+  {
+   "epoch": 45,
+   "lr": 3e-05,
+   "train_loss": 1.9025855242129899,
+   "val_loss": 1.0173510709556224,
+   "val_top1_1024": 0.7378225944283029,
+   "seconds": 21.5,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.333,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.444,
+    "guided (harness)": 0.796,
+    "mean_labelled": 0.848
+   }
+  },
+  {
+   "epoch": 46,
+   "lr": 3e-05,
+   "train_loss": 1.8945391451153841,
+   "val_loss": 1.015532434388035,
+   "val_top1_1024": 0.7396342505554606,
+   "seconds": 29.3,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.333,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.444,
+    "guided (harness)": 0.796,
+    "mean_labelled": 0.848
+   }
+  },
+  {
+   "epoch": 47,
+   "lr": 3e-05,
+   "train_loss": 1.8872135259716258,
+   "val_loss": 1.0106511472657367,
+   "val_top1_1024": 0.7411724491539907,
+   "seconds": 21.3,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.333,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.444,
+    "guided (harness)": 0.926,
+    "mean_labelled": 0.874
+   }
+  },
+  {
+   "epoch": 48,
+   "lr": 3e-05,
+   "train_loss": 1.879503655711459,
+   "val_loss": 1.0083384155473267,
+   "val_top1_1024": 0.742027003930952,
+   "seconds": 29.3,
+   "probe": {
+    "full (harness)": 1.0,
+    "notes only": 0.333,
+    "Safe/Unsafe only": 1.0,
+    "Best/Collision only": 1.0,
+    "plain English": 0.444,
+    "guided (harness)": 0.963,
+    "mean_labelled": 0.881
+   }
+  }
+ ]
+}

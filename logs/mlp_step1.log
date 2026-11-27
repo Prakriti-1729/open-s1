@@ -1,0 +1,37 @@
+============================================================
+STEP 1: INSPECT SNAPSHOT AND PLANNER
+============================================================
+
+Snapshot type: <class 'trex.planner.Snapshot'>
+
+Snapshot fields and values:
+  held: run
+  obstacles: ()
+  pending: None
+  playing: False
+  speed: 6
+  trex: (93, 0.0, False, False, False, False, 'run')
+  trex_x: 0
+
+Planner.plan() return type: <class 'trex.planner.Plan'>
+Planner.plan() return value:
+  best: run
+  safe: {'jump': True, 'duck': True, 'run': True}
+  airborne: False
+  threat: None
+  ahead: None
+  distance: None
+  eta_ms: None
+  robust: True
+
+Chosen features:
+  1. dino_y (float)
+  2. dino_velocity (float)
+  3. dino_is_jumping (int)
+  4. dino_is_ducking (int)
+  5. game_speed (float)
+  6. next_obs_distance (float)
+  7. next_obs_type (int)
+  8. next_obs_height (int)
+  9. next_obs_width (int)
+  10. held_duck (int)

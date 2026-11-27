@@ -1,0 +1,6 @@
+seed 125: 602 questions, 6 deaths, 269 unique so far
+seed 126: 602 questions, 4 deaths, 516 unique so far
+seed 127: 602 questions, 5 deaths, 606 unique so far
+seed 128: 603 questions, 6 deaths, 684 unique so far
+seed 129: 602 questions, 6 deaths, 772 unique so far
+saved results/replay_parts/part5.json: 772 unique questions from 3011; {'air_safe': 240, 'calm': 1, 'ground_best': 296, 'air_unsafe': 222, 'ground_unsafe': 13}

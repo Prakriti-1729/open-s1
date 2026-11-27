@@ -1,0 +1,118 @@
+{
+ "stage1_head_training_3m_lr3e5/best.pt": {
+  "air_unsafe": {
+   "n": 479,
+   "agree": 0.551,
+   "unsafe": 0.562
+  },
+  "air_safe": {
+   "n": 595,
+   "agree": 0.395,
+   "unsafe": 0.0
+  },
+  "ground_unsafe": {
+   "n": 48,
+   "agree": 0.521,
+   "unsafe": 0.479
+  },
+  "ground_best": {
+   "n": 598,
+   "agree": 0.4,
+   "unsafe": 0.0
+  },
+  "calm": {
+   "n": 1,
+   "agree": 0.0,
+   "unsafe": 0.0
+  },
+  "macro_agree": 0.373,
+  "danger_unsafe": 0.554
+ },
+ "stage2_head_training_v2/best.pt": {
+  "air_unsafe": {
+   "n": 479,
+   "agree": 0.797,
+   "unsafe": 0.315
+  },
+  "air_safe": {
+   "n": 595,
+   "agree": 0.472,
+   "unsafe": 0.0
+  },
+  "ground_unsafe": {
+   "n": 48,
+   "agree": 0.792,
+   "unsafe": 0.229
+  },
+  "ground_best": {
+   "n": 598,
+   "agree": 0.784,
+   "unsafe": 0.0
+  },
+  "calm": {
+   "n": 1,
+   "agree": 0.0,
+   "unsafe": 0.0
+  },
+  "macro_agree": 0.569,
+  "danger_unsafe": 0.307
+ },
+ "stage3_head_training_now/best.pt": {
+  "air_unsafe": {
+   "n": 479,
+   "agree": 0.66,
+   "unsafe": 0.453
+  },
+  "air_safe": {
+   "n": 595,
+   "agree": 1.0,
+   "unsafe": 0.0
+  },
+  "ground_unsafe": {
+   "n": 48,
+   "agree": 0.333,
+   "unsafe": 0.271
+  },
+  "ground_best": {
+   "n": 598,
+   "agree": 0.139,
+   "unsafe": 0.0
+  },
+  "calm": {
+   "n": 1,
+   "agree": 0.0,
+   "unsafe": 0.0
+  },
+  "macro_agree": 0.426,
+  "danger_unsafe": 0.436
+ },
+ "stage1_gemma_continue/best.pt": {
+  "air_unsafe": {
+   "n": 479,
+   "agree": 0.441,
+   "unsafe": 0.672
+  },
+  "air_safe": {
+   "n": 595,
+   "agree": 0.439,
+   "unsafe": 0.0
+  },
+  "ground_unsafe": {
+   "n": 48,
+   "agree": 0.5,
+   "unsafe": 0.5
+  },
+  "ground_best": {
+   "n": 598,
+   "agree": 0.423,
+   "unsafe": 0.0
+  },
+  "calm": {
+   "n": 1,
+   "agree": 0.0,
+   "unsafe": 0.0
+  },
+  "macro_agree": 0.361,
+  "danger_unsafe": 0.657
+ }
+}

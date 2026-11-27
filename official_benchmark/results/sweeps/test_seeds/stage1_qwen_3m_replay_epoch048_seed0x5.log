@@ -1,0 +1,53 @@
+vector cache: 1853 texts from /home/praks/work/system-one/official_benchmark/vcache/sweep_test_seeds/stage1_qwen_3m_replay_epoch048.pt
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<01:29,  4.45it/s]Loading weights:   3%|▎         | 13/398 [00:00<00:07, 48.71it/s]Loading weights:   7%|▋         | 26/398 [00:00<00:04, 75.78it/s]Loading weights:  10%|▉         | 38/398 [00:00<00:04, 88.05it/s]Loading weights:  14%|█▍        | 55/398 [00:00<00:03, 112.96it/s]Loading weights:  17%|█▋        | 69/398 [00:00<00:02, 118.86it/s]Loading weights:  21%|██        | 82/398 [00:00<00:02, 112.82it/s]Loading weights:  24%|██▍       | 97/398 [00:00<00:02, 123.32it/s]Loading weights:  28%|██▊       | 113/398 [00:01<00:02, 131.03it/s]Loading weights:  32%|███▏      | 127/398 [00:01<00:02, 119.65it/s]Loading weights:  36%|███▌      | 144/398 [00:01<00:01, 132.95it/s]Loading weights:  40%|███▉      | 158/398 [00:01<00:01, 125.10it/s]Loading weights:  43%|████▎     | 171/398 [00:01<00:01, 124.42it/s]Loading weights:  47%|████▋     | 188/398 [00:01<00:01, 136.77it/s]Loading weights:  51%|█████     | 202/398 [00:01<00:01, 127.39it/s]Loading weights:  54%|█████▍    | 216/398 [00:01<00:01, 128.75it/s]Loading weights:  58%|█████▊    | 232/398 [00:01<00:01, 136.86it/s]Loading weights:  62%|██████▏   | 246/398 [00:02<00:01, 127.65it/s]Loading weights:  65%|██████▌   | 260/398 [00:02<00:01, 127.19it/s]Loading weights:  69%|██████▉   | 275/398 [00:02<00:00, 132.92it/s]Loading weights:  73%|███████▎  | 289/398 [00:02<00:00, 132.43it/s]Loading weights:  76%|███████▌  | 303/398 [00:02<00:00, 123.58it/s]Loading weights:  80%|████████  | 319/398 [00:02<00:00, 131.98it/s]Loading weights:  84%|████████▎ | 333/398 [00:02<00:00, 130.82it/s]Loading weights:  87%|████████▋ | 347/398 [00:02<00:00, 122.41it/s]Loading weights:  91%|█████████ | 363/398 [00:03<00:00, 132.10it/s]Loading weights:  95%|█████████▍| 377/398 [00:03<00:00, 131.02it/s]Loading weights:  98%|█████████▊| 391/398 [00:03<00:00, 123.17it/s]Loading weights: 100%|██████████| 398/398 [00:03<00:00, 121.43it/s]
+[transformers] [1mQwen3Model LOAD REPORT[0m from: /home/praks/.cache/huggingface/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218
+Key            | Status     |  | 
+---------------+------------+--+-
+lm_head.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+vector cache: +24 new, 1877 texts saved to /home/praks/work/system-one/official_benchmark/vcache/sweep_test_seeds/stage1_qwen_3m_replay_epoch048.pt
+[stage1_lockstep6_noguarded_labeled seed=0] survived=False deaths=1 best_score=319 decisions=601 agreement=0.749 latency_p50=16.5ms model_p50=2.8ms errors=0 emerg=0 arr=0 enc_ms=0.6 head_ms=1.1 last_error=None
+vector cache: +99 new, 1976 texts saved to /home/praks/work/system-one/official_benchmark/vcache/sweep_test_seeds/stage1_qwen_3m_replay_epoch048.pt
+[stage1_lockstep6_noguarded_labeled seed=1] survived=True deaths=0 best_score=697 decisions=600 agreement=0.753 latency_p50=16.5ms model_p50=4.8ms errors=0 emerg=0 arr=0 enc_ms=1.7 head_ms=2.5 last_error=None
+vector cache: +17 new, 1993 texts saved to /home/praks/work/system-one/official_benchmark/vcache/sweep_test_seeds/stage1_qwen_3m_replay_epoch048.pt
+[stage1_lockstep6_noguarded_labeled seed=2] survived=False deaths=2 best_score=238 decisions=602 agreement=0.656 latency_p50=16.5ms model_p50=4.0ms errors=0 emerg=0 arr=0 enc_ms=1.2 head_ms=2.4 last_error=None
+vector cache: +16 new, 2009 texts saved to /home/praks/work/system-one/official_benchmark/vcache/sweep_test_seeds/stage1_qwen_3m_replay_epoch048.pt
+[stage1_lockstep6_noguarded_labeled seed=3] survived=False deaths=3 best_score=294 decisions=602 agreement=0.628 latency_p50=16.5ms model_p50=4.0ms errors=0 emerg=0 arr=0 enc_ms=1.1 head_ms=2.4 last_error=None
+vector cache: +38 new, 2047 texts saved to /home/praks/work/system-one/official_benchmark/vcache/sweep_test_seeds/stage1_qwen_3m_replay_epoch048.pt
+[stage1_lockstep6_noguarded_labeled seed=4] survived=False deaths=1 best_score=482 decisions=601 agreement=0.715 latency_p50=16.5ms model_p50=4.0ms errors=0 emerg=0 arr=0 enc_ms=1.1 head_ms=2.4 last_error=None
+
+Policy          Guard    Survived     Deaths   Mean Score   Mean Dec     Emerg    Arr      Err    Enc_ms     Head_ms   
+--------------------------------------------------------------------------------------------------------------
+stage1_lockstep6_noguarded_labeled False    1/5          7        406.0        601.2        0        0        0      1.1        2.4       
+
+{
+ "model": "stage1",
+ "endpoint": "SystemOne local",
+ "checkpoint": "../stage1_qwen_3m_replay/epoch048.pt",
+ "candidates": "labeled",
+ "encoder_device": "cuda:1",
+ "head_device": "cuda:1",
+ "mode": "lockstep6",
+ "shield": false,
+ "course_style": "original",
+ "prompt": "labeled",
+ "duration_s": 60.0,
+ "seeds": 5,
+ "survived": 1,
+ "deaths": 7,
+ "mean_best_score": 406.0,
+ "mean_decisions": 601.2,
+ "mean_agreement_with_planner": 0.7,
+ "latency_ms_p50_median": 16.5,
+ "model_ms_p50_median": 4.0,
+ "errors": 0,
+ "answers_discarded": 0,
+ "shield_interventions": 0,
+ "emergency_saves": 0,
+ "arrival_saves": 0,
+ "encode_ms_p50_median": 1.1016795178875327,
+ "head_ms_p50_median": 2.3805146338418126,
+ "inflight": 1
+}

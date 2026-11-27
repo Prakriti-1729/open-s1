@@ -1,0 +1,4 @@
+seed 215: 604 questions, 7 deaths, 260 unique so far
+seed 216: 604 questions, 7 deaths, 387 unique so far
+seed 217: 603 questions, 4 deaths, 628 unique so far
+saved results/replay_parts/lazy5.json: 628 unique questions from 1811; {'air_safe': 175, 'calm': 1, 'ground_best': 259, 'ground_unsafe': 21, 'air_unsafe': 172}

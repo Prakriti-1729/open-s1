@@ -1,0 +1,53 @@
+vector cache: 638 texts from /home/praks/work/system-one/official_benchmark/vcache/sweep_qwen3m_day1/clm.pt
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<00:46,  8.48it/s]Loading weights:   8%|▊         | 32/398 [00:00<00:02, 172.05it/s]Loading weights:  18%|█▊        | 70/398 [00:00<00:01, 259.54it/s]Loading weights:  27%|██▋       | 109/398 [00:00<00:00, 306.49it/s]Loading weights:  36%|███▌      | 142/398 [00:00<00:00, 312.79it/s]Loading weights:  44%|████▎     | 174/398 [00:00<00:00, 313.06it/s]Loading weights:  53%|█████▎    | 212/398 [00:00<00:00, 328.12it/s]Loading weights:  62%|██████▏   | 245/398 [00:00<00:00, 282.35it/s]Loading weights:  69%|██████▉   | 275/398 [00:01<00:00, 237.33it/s]Loading weights:  76%|███████▌  | 301/398 [00:01<00:00, 202.16it/s]Loading weights:  81%|████████▏ | 324/398 [00:01<00:00, 183.22it/s]Loading weights:  86%|████████▋ | 344/398 [00:01<00:00, 183.68it/s]Loading weights:  91%|█████████▏| 364/398 [00:01<00:00, 175.17it/s]Loading weights:  97%|█████████▋| 385/398 [00:01<00:00, 182.66it/s]Loading weights: 100%|██████████| 398/398 [00:01<00:00, 220.62it/s]
+[transformers] [1mQwen3Model LOAD REPORT[0m from: /home/praks/.cache/huggingface/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218
+Key            | Status     |  | 
+---------------+------------+--+-
+lm_head.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+vector cache: +8 new, 646 texts saved to /home/praks/work/system-one/official_benchmark/vcache/sweep_qwen3m_day1/clm.pt
+[clm_lockstep6_noguarded_labeled seed=100] survived=False deaths=6 best_score=164 decisions=602 agreement=0.855 latency_p50=16.5ms model_p50=0.9ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.7 last_error=None
+vector cache: +115 new, 761 texts saved to /home/praks/work/system-one/official_benchmark/vcache/sweep_qwen3m_day1/clm.pt
+[clm_lockstep6_noguarded_labeled seed=101] survived=False deaths=5 best_score=280 decisions=603 agreement=0.879 latency_p50=16.5ms model_p50=1.1ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.8 last_error=None
+vector cache: +82 new, 843 texts saved to /home/praks/work/system-one/official_benchmark/vcache/sweep_qwen3m_day1/clm.pt
+[clm_lockstep6_noguarded_labeled seed=102] survived=False deaths=4 best_score=298 decisions=602 agreement=0.894 latency_p50=16.5ms model_p50=1.0ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.6 last_error=None
+vector cache: +243 new, 1086 texts saved to /home/praks/work/system-one/official_benchmark/vcache/sweep_qwen3m_day1/clm.pt
+[clm_lockstep6_noguarded_labeled seed=103] survived=True deaths=0 best_score=697 decisions=600 agreement=0.835 latency_p50=16.5ms model_p50=1.2ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.6 last_error=None
+vector cache: +8 new, 1094 texts saved to /home/praks/work/system-one/official_benchmark/vcache/sweep_qwen3m_day1/clm.pt
+[clm_lockstep6_noguarded_labeled seed=104] survived=False deaths=8 best_score=119 decisions=603 agreement=0.874 latency_p50=16.5ms model_p50=1.1ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.8 last_error=None
+
+Policy          Guard    Survived     Deaths   Mean Score   Mean Dec     Emerg    Arr      Err    Enc_ms     Head_ms   
+--------------------------------------------------------------------------------------------------------------
+clm_lockstep6_noguarded_labeled False    1/5          23       311.6        602.0        0        0        0      0.3        0.7       
+
+{
+ "model": "clm",
+ "endpoint": "SystemOne local",
+ "checkpoint": null,
+ "candidates": "labeled",
+ "encoder_device": "cuda:0",
+ "head_device": "cuda:0",
+ "mode": "lockstep6",
+ "shield": false,
+ "course_style": "original",
+ "prompt": "labeled",
+ "duration_s": 60.0,
+ "seeds": 5,
+ "survived": 1,
+ "deaths": 23,
+ "mean_best_score": 311.6,
+ "mean_decisions": 602.0,
+ "mean_agreement_with_planner": 0.867,
+ "latency_ms_p50_median": 16.5,
+ "model_ms_p50_median": 1.1,
+ "errors": 0,
+ "answers_discarded": 0,
+ "shield_interventions": 0,
+ "emergency_saves": 0,
+ "arrival_saves": 0,
+ "encode_ms_p50_median": 0.28796191327273846,
+ "head_ms_p50_median": 0.662676990032196,
+ "inflight": 1
+}

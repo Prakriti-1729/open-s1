@@ -1,0 +1,59 @@
+{
+  "summary": {
+    "model": "always_run",
+    "endpoint": "SystemOne local",
+    "mode": "realtime",
+    "shield": false,
+    "course_style": "original",
+    "prompt": "labeled",
+    "duration_s": 10.0,
+    "seeds": 1,
+    "survived": 0,
+    "deaths": 1,
+    "mean_best_score": 46.0,
+    "mean_decisions": 969.0,
+    "mean_agreement_with_planner": 0.967,
+    "latency_ms_p50_median": 16.5,
+    "model_ms_p50_median": 0,
+    "errors": 0,
+    "answers_discarded": 0,
+    "shield_interventions": 0,
+    "emergency_saves": 0,
+    "arrival_saves": 0,
+    "encode_ms_p50_median": 0,
+    "head_ms_p50_median": 0,
+    "inflight": 6
+  },
+  "results": [
+    {
+      "seed": 0,
+      "survived": false,
+      "deaths": 1,
+      "best_score": 46,
+      "scores": [
+        46,
+        27
+      ],
+      "decisions": 969,
+      "agreement_with_planner": 0.967,
+      "latency_ms_p50": 16.5,
+      "latency_ms_p95": 17.3,
+      "model_ms_p50": 0,
+      "answers_discarded": 0,
+      "errors": 0,
+      "last_error": null,
+      "best_effort_decisions": 2,
+      "shield_interventions": 0,
+      "arrival_saves": 0,
+      "emergency_saves": 0,
+      "input_tokens": 0,
+      "game_seconds": 8.5,
+      "wall_seconds": 10.0,
+      "host_stall_seconds_dropped": 0.03,
+      "model": "policy-always_run",
+      "endpoint": "Policy: always_run",
+      "encode_ms_p50": 0,
+      "head_ms_p50": 0
+    }
+  ]
+}
