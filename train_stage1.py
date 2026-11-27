@@ -69,6 +69,9 @@ def is_validation(doc_id):
     return int.from_bytes(digest, "little") % 100 == 0
 
 
+LOADED_GEMMA = []  # (chunk path, first global row, rows) of every chunk load_gemma read, in order
+
+
 def load_gemma(dirs, max_pairs):
     S, A, docs, val = [], [], [], []
     n = 0
@@ -77,6 +80,7 @@ def load_gemma(dirs, max_pairs):
         assert files, f"no chunks in {d}"
         for f in files:
             c = torch.load(f, map_location="cpu", weights_only=True)
+            LOADED_GEMMA.append((f, n, len(c["state"])))
             S.append(c["state"]); A.append(c["action"])
             docs += [str(x) for x in c["doc_ids"]]; val += list(c["validation"])
             n += len(c["state"])
@@ -179,6 +183,35 @@ class HardNegatives:
         return torch.from_numpy(out), torch.from_numpy(cnt)
 
 
+class GemmaHardNegatives:
+    """Our Gemma 4 12B hard negatives (stage2_cache_aligned): chunk_NNNNNN.pt with 'negative' [rows, 3, 3840]
+    fp16 and a prefix-shaped 'negative_mask', one file per stage1_cache chunk of the same name and length.
+    Small enough (1M pairs, 23 GB) to hold in RAM; same gather() interface as HardNegatives."""
+
+    def __init__(self, root):
+        root = Path(root)
+        hits = [(f, start, rows) for f, start, rows in LOADED_GEMMA if (root / f.name).exists()
+                and f.parent.name == "stage1_cache"]
+        assert hits, f"no hard negatives under {root} match the loaded stage1_cache chunks"
+        first = torch.load(root / hits[0][0].name, map_location="cpu", weights_only=True)["negative"]
+        self.k, self.dim = first.shape[1:]
+        self.total = max(start + rows for _, start, rows in LOADED_GEMMA)
+        self.neg = torch.zeros(self.total, self.k, self.dim, dtype=torch.float16)
+        self.cnt = torch.zeros(self.total, dtype=torch.uint8)
+        for f, start, rows in hits:
+            c = torch.load(root / f.name, map_location="cpu", weights_only=True)
+            m = c["negative_mask"]
+            assert len(m) == rows, f"{f.name}: {len(m)} negative rows vs {rows} pairs"
+            assert not (m[:, 1:] & ~m[:, :-1]).any(), f"{f.name}: mask is not prefix-shaped"
+            self.neg[start:start + rows] = c["negative"]
+            self.cnt[start:start + rows] = m.sum(1).to(torch.uint8)
+        print(f"hard negatives (gemma): {len(hits)} chunks, {sum(r for *_, r in hits):,} rows covered, "
+              f"{int((self.cnt > 0).sum()):,} with >=1 negative, k={self.k}", flush=True)
+
+    def gather(self, idx, parts=16):
+        return self.neg[idx], self.cnt[idx]
+
+
 def contrastive_hn(clm, s, a, doc, neg, cnt, weight):
     """InfoNCE as `contrastive`, plus each pair's hard negatives appended to the q->a logits.
 
@@ -268,7 +301,7 @@ def main():
     ap.add_argument("--schedule", default="40:3e-5", help="comma list of epochs:lr")
     ap.add_argument("--batch-size", type=int, default=8192)
     ap.add_argument("--probe", default=None, help="probe cache from make_probe_cache.py (same encoder!)")
-    ap.add_argument("--hardneg", default=None, help="root of the hard-negative store (qwen format only)")
+    ap.add_argument("--hardneg", default=None, help="hard-negative store: qwen_hardneg_cache (qwen) or stage2_cache_aligned (gemma)")
     ap.add_argument("--hard-neg-weight", type=float, default=2.0)
     ap.add_argument("--replay", default=None, help="replay cache from replay_probe.py cache (same encoder!)")
     ap.add_argument("--save-every", type=int, default=0, help="also keep epochNNN.pt every N epochs")
@@ -300,7 +333,8 @@ def main():
     if probe is not None:
         assert probe["states"].shape[1] == dim, "probe cache was made with a different encoder"
 
-    hardneg = HardNegatives(a.hardneg) if a.hardneg else None
+    hardneg = ((GemmaHardNegatives if a.format == "gemma" else HardNegatives)(a.hardneg)
+               if a.hardneg else None)
     replay = torch.load(a.replay, map_location="cpu", weights_only=False) if a.replay else None
     if replay is not None:
         assert replay["states"].shape[1] == dim, "replay cache was made with a different encoder"
