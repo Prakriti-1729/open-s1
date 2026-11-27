@@ -1,0 +1,40 @@
+vector cache: 665 texts from /home/praks/work/system-one/official_benchmark/vcache/sweep_gemma_hn/stage2g_hn_s0_epoch005.pt
+[stage1_lockstep6_noguarded_labeled seed=100] survived=False deaths=9 best_score=85 decisions=605 agreement=0.537 latency_p50=16.5ms model_p50=1.1ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.8 last_error=None
+[stage1_lockstep6_noguarded_labeled seed=101] survived=False deaths=7 best_score=84 decisions=604 agreement=0.526 latency_p50=16.5ms model_p50=1.1ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.8 last_error=None
+[stage1_lockstep6_noguarded_labeled seed=102] survived=False deaths=7 best_score=108 decisions=605 agreement=0.531 latency_p50=16.5ms model_p50=1.1ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.8 last_error=None
+[stage1_lockstep6_noguarded_labeled seed=103] survived=False deaths=8 best_score=113 decisions=604 agreement=0.533 latency_p50=16.5ms model_p50=1.2ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.9 last_error=None
+[stage1_lockstep6_noguarded_labeled seed=104] survived=False deaths=9 best_score=80 decisions=604 agreement=0.553 latency_p50=16.5ms model_p50=1.1ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.8 last_error=None
+
+Policy          Guard    Survived     Deaths   Mean Score   Mean Dec     Emerg    Arr      Err    Enc_ms     Head_ms   
+--------------------------------------------------------------------------------------------------------------
+stage1_lockstep6_noguarded_labeled False    0/5          40       94.0         604.4        0        0        0      0.3        0.8       
+
+{
+ "model": "stage1",
+ "endpoint": "SystemOne local",
+ "checkpoint": "../stage2g_hn_s0/epoch005.pt",
+ "candidates": "labeled",
+ "encoder_device": "cuda:0",
+ "head_device": "cuda:0",
+ "mode": "lockstep6",
+ "shield": false,
+ "course_style": "original",
+ "prompt": "labeled",
+ "duration_s": 60.0,
+ "seeds": 5,
+ "survived": 0,
+ "deaths": 40,
+ "mean_best_score": 94.0,
+ "mean_decisions": 604.4,
+ "mean_agreement_with_planner": 0.536,
+ "latency_ms_p50_median": 16.5,
+ "model_ms_p50_median": 1.1,
+ "errors": 0,
+ "answers_discarded": 0,
+ "shield_interventions": 0,
+ "emergency_saves": 0,
+ "arrival_saves": 0,
+ "encode_ms_p50_median": 0.2961438149213791,
+ "head_ms_p50_median": 0.8174560498446226,
+ "inflight": 1
+}

@@ -3,7 +3,13 @@
 Replaces the claims in `COMPLETE_REPORT.md` and `CORRECTED_REPORT.md`, which are kept unchanged for history.
 Every number below comes from a file in this repo, cited inline.
 
-> **Latest (Day 2, `official_benchmark/results/DAY2_RESULTS.md`).** The setup:
+> **Day 3 (`official_benchmark/results/DAY3_RESULTS.md`), the project's own Gemma 4 12B model.** The Day 2 recipe on our
+> 3M Gemma pairs: 3 fresh seeds, game-selected checkpoints, then hard negatives. Best Gemma model: **41 test deaths**
+> (CLM 22, Gemma Day 1 60). 0 of 18 Gemma checkpoints come within 15 deaths of CLM, while the same recipe on Qwen beats
+> it. With recipe and data fixed, the encoder is the difference: Gemma's last-layer vector learns Q&A retrieval
+> (val loss 0.985 vs Qwen ~1.00) but not Safe/Unsafe label reading.
+>
+> **Day 2 (Qwen control, `official_benchmark/results/DAY2_RESULTS.md`).** The setup:
 > - Heads trained by `train_stage1.py` on CLM's published Qwen3-8B embeddings, so they sit on CLM's own encoder.
 > - 3M Q&A pairs, then 6 epochs on the published hard negatives for those pairs.
 >

@@ -1,0 +1,86 @@
+{
+ "../stage1_gemma_3m_s0/best_replay.pt@seed100x5": {
+  "deaths": 43,
+  "survived": 0,
+  "mean_best_score": 87.4,
+  "mean_agreement_with_planner": 0.541,
+  "seeds": 5
+ },
+ "../stage1_gemma_3m_s2/best_replay.pt@seed100x5": {
+  "deaths": 47,
+  "survived": 0,
+  "mean_best_score": 99.8,
+  "mean_agreement_with_planner": 0.525,
+  "seeds": 5
+ },
+ "../stage1_gemma_3m_s1/best_replay.pt@seed100x5": {
+  "deaths": 52,
+  "survived": 0,
+  "mean_best_score": 68.0,
+  "mean_agreement_with_planner": 0.687,
+  "seeds": 5
+ },
+ "../stage1_gemma_3m_s0/epoch048.pt@seed100x5": {
+  "deaths": 47,
+  "survived": 0,
+  "mean_best_score": 74.2,
+  "mean_agreement_with_planner": 0.548,
+  "seeds": 5
+ },
+ "../stage1_gemma_3m_s0/epoch040.pt@seed100x5": {
+  "deaths": 52,
+  "survived": 0,
+  "mean_best_score": 67.4,
+  "mean_agreement_with_planner": 0.553,
+  "seeds": 5
+ },
+ "../stage1_gemma_3m_s0/epoch030.pt@seed100x5": {
+  "deaths": 52,
+  "survived": 0,
+  "mean_best_score": 67.4,
+  "mean_agreement_with_planner": 0.553,
+  "seeds": 5
+ },
+ "../stage1_gemma_3m_s1/epoch048.pt@seed100x5": {
+  "deaths": 52,
+  "survived": 0,
+  "mean_best_score": 68.6,
+  "mean_agreement_with_planner": 0.542,
+  "seeds": 5
+ },
+ "../stage1_gemma_3m_s1/epoch008.pt@seed100x5": {
+  "deaths": 54,
+  "survived": 0,
+  "mean_best_score": 64.4,
+  "mean_agreement_with_planner": 0.694,
+  "seeds": 5
+ },
+ "../stage1_gemma_3m_s1/epoch040.pt@seed100x5": {
+  "deaths": 54,
+  "survived": 0,
+  "mean_best_score": 67.8,
+  "mean_agreement_with_planner": 0.545,
+  "seeds": 5
+ },
+ "../stage1_gemma_3m_s2/epoch048.pt@seed100x5": {
+  "deaths": 48,
+  "survived": 0,
+  "mean_best_score": 101.0,
+  "mean_agreement_with_planner": 0.527,
+  "seeds": 5
+ },
+ "../stage1_gemma_3m_s2/epoch040.pt@seed100x5": {
+  "deaths": 47,
+  "survived": 0,
+  "mean_best_score": 99.8,
+  "mean_agreement_with_planner": 0.525,
+  "seeds": 5
+ },
+ "../stage1_gemma_3m_s2/epoch030.pt@seed100x5": {
+  "deaths": 51,
+  "survived": 0,
+  "mean_best_score": 76.2,
+  "mean_agreement_with_planner": 0.537,
+  "seeds": 5
+ }
+}
