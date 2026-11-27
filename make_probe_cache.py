@@ -23,8 +23,15 @@ from probe_labels import WORDINGS, states  # noqa: E402
 GEMMA = "/home/praks/.cache/huggingface/hub/models--google--gemma-4-12B/snapshots/1a2c7729392586f5ecddae8807ee2ef741eabb9a"
 
 
+def split_encoder(name):
+    """'gemma_L24' -> ('gemma', 24): the residual stream after decoder layer 24; 'gemma' -> ('gemma', None)."""
+    base, _, layer = name.partition("_L")
+    return base, int(layer) if layer else None
+
+
 def load(encoder, device):
     from transformers import AutoTokenizer
+    encoder = split_encoder(encoder)[0]
     if encoder == "gemma":
         from transformers import Gemma4UnifiedModel
         tok = AutoTokenizer.from_pretrained(GEMMA, local_files_only=True)
@@ -41,12 +48,14 @@ def load(encoder, device):
 
 
 @torch.inference_mode()
-def encode(tok, model, texts, max_length, side, device, batch=16):
+def encode(tok, model, texts, max_length, side, device, batch=16, layer=None):
+    """layer=None: final output (last_hidden_state); layer=L: hidden state after decoder layer L (1-based)."""
     tok.truncation_side = side
     out = []
     for i in range(0, len(texts), batch):
         t = tok(texts[i:i + batch], return_tensors="pt", padding=True, truncation=True, max_length=max_length).to(device)
-        h = model(**t, use_cache=False).last_hidden_state
+        o = model(**t, use_cache=False, output_hidden_states=layer is not None)
+        h = o.last_hidden_state if layer is None else o.hidden_states[layer]
         last = t["attention_mask"].sum(1) - 1
         out.append(F.normalize(h[torch.arange(len(last), device=device), last].float(), dim=-1).cpu())
     return torch.cat(out)
@@ -54,18 +63,19 @@ def encode(tok, model, texts, max_length, side, device, batch=16):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--encoder", choices=("gemma", "qwen"), required=True)
+    ap.add_argument("--encoder", required=True, help="gemma, qwen, or gemma_L<layer>")
     ap.add_argument("--device", default="cuda:1")
     ap.add_argument("--out", default=None)
     a = ap.parse_args()
     tok, model = load(a.encoder, a.device)
+    layer = split_encoder(a.encoder)[1]
     pairs = list(states())
     cache = {"encoder": a.encoder, "obstacles": [o for o, _ in pairs],
-             "states": encode(tok, model, [s for _, s in pairs], 2048, "left", a.device), "wordings": {}}
+             "states": encode(tok, model, [s for _, s in pairs], 2048, "left", a.device, layer=layer), "wordings": {}}
     for name, (safe_t, unsafe_t) in WORDINGS.items():
         cache["wordings"][name] = {
-            "safe": encode(tok, model, [safe_t.format(o=o) for o, _ in pairs], 128, "right", a.device),
-            "unsafe": encode(tok, model, [unsafe_t.format(o=o) for o, _ in pairs], 128, "right", a.device),
+            "safe": encode(tok, model, [safe_t.format(o=o) for o, _ in pairs], 128, "right", a.device, layer=layer),
+            "unsafe": encode(tok, model, [unsafe_t.format(o=o) for o, _ in pairs], 128, "right", a.device, layer=layer),
         }
     out = Path(a.out or ROOT / f"probe_cache_{a.encoder}.pt")
     torch.save(cache, out)

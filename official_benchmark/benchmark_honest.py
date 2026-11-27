@@ -35,6 +35,8 @@ _ENCODERS = {}             # encoder name -> (tokenizer, model), loaded once per
 
 
 def get_encoder(name):
+    """name: qwen, gemma, or gemma_L<layer> (same Gemma model; _encode picks the layer)."""
+    name = name.partition("_L")[0]
     if name not in _ENCODERS:
         from transformers import AutoTokenizer
         if name == "qwen":
@@ -103,7 +105,7 @@ class SystemOneBrain(LocalBrain):
         # Input width comes from the checkpoint: 3840 = Gemma 4 12B, 4096 = Qwen3-8B (heads from train_stage1.py)
         first = clm_weights["state_head.input_layer.weight"] if "clm" in checkpoint else checkpoint["state_head"]["input_layer.weight"]
         input_dim = first.shape[1]
-        self.encoder = {3840: "gemma", 4096: "qwen"}[input_dim]
+        self.encoder = checkpoint.get("encoder") or {3840: "gemma", 4096: "qwen"}[input_dim]
         self.state_head = ProjectionHead(input_dim, 1536, 512).to(device)
         self.action_head = ProjectionHead(input_dim, 1536, 512).to(device)
         
@@ -228,11 +230,13 @@ class SystemOneBackend:
             tokens = tokenizer([k[3] for k in missing], return_tensors="pt", padding=True, truncation=True,
                                max_length=max_length)
             tokens = {k: v.to(ENCODER_DEVICE) for k, v in tokens.items()}
+            layer = self.encoder_name.partition("_L")[2]  # gemma_L24: hidden state after decoder layer 24
             with torch.inference_mode():
-                output = model(**tokens, use_cache=False)
+                output = model(**tokens, use_cache=False, output_hidden_states=bool(layer))
+                hidden = output.hidden_states[int(layer)] if layer else output.last_hidden_state
                 last = tokens["attention_mask"].sum(dim=1) - 1
                 rows = torch.arange(len(missing), device=last.device)
-                vectors = F.normalize(output.last_hidden_state[rows, last].float(), p=2, dim=-1)
+                vectors = F.normalize(hidden[rows, last].float(), p=2, dim=-1)
             for k, v in zip(missing, vectors):
                 VECTOR_CACHE[k] = v.cpu()
                 VECTOR_CACHE_NEW.add(k)

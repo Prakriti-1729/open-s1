@@ -29,7 +29,7 @@ def encoder_of(path):
         return "qwen"
     ck = torch.load(path, map_location="cpu", weights_only=False)
     w = ck["clm"]["state_head.input_layer.weight"] if "clm" in ck else ck["state_head"]["input_layer.weight"]
-    return {3840: "gemma", 4096: "qwen"}[w.shape[1]]
+    return ck.get("encoder") or {3840: "gemma", 4096: "qwen"}[w.shape[1]]
 
 
 def top_epochs(run_dir, k):

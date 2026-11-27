@@ -32,7 +32,8 @@ ACTIONS = ("jump", "duck", "run")
 
 
 def build_cache(encoder, device, replay=REPLAY, out=None):
-    from make_probe_cache import encode, load
+    from make_probe_cache import encode, load, split_encoder
+    layer = split_encoder(encoder)[1]
     items = json.loads(Path(replay).read_text())["items"]
     states = sorted({r["state_text"] for r in items})
     cands = sorted({t for r in items for t in r["texts"]})
@@ -41,8 +42,8 @@ def build_cache(encoder, device, replay=REPLAY, out=None):
     tok, model = load(encoder, device)
     cache = {
         "encoder": encoder,
-        "states": encode(tok, model, states, 2048, "left", device),
-        "cands": encode(tok, model, cands, 128, "right", device),
+        "states": encode(tok, model, states, 2048, "left", device, layer=layer),
+        "cands": encode(tok, model, cands, 128, "right", device, layer=layer),
         "state_of": torch.tensor([s_idx[r["state_text"]] for r in items]),
         "cand_of": torch.tensor([[c_idx[t] for t in r["texts"]] for r in items]),
         # per item, per option position (order of r["keys"]): is it Best / Unsafe / jump-or-run
@@ -149,10 +150,10 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     sub = ap.add_subparsers(dest="cmd", required=True)
     c = sub.add_parser("cache")
-    c.add_argument("--encoder", choices=("gemma", "qwen"), required=True)
+    c.add_argument("--encoder", required=True, help="gemma, qwen, or gemma_L<layer>")
     c.add_argument("--device", default="cuda:0")
     e = sub.add_parser("eval")
-    e.add_argument("--encoder", choices=("gemma", "qwen"), required=True)
+    e.add_argument("--encoder", required=True, help="gemma, qwen, or gemma_L<layer>")
     e.add_argument("--checkpoints", nargs="+", required=True)
     e.add_argument("--device", default="cuda:0")
     e.add_argument("--out", default=None)

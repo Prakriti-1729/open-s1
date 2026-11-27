@@ -29,6 +29,7 @@ import argparse
 import hashlib
 import json
 import math
+import re
 import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -321,6 +322,10 @@ def main():
     tr, va = (~val).nonzero().squeeze(1), val.nonzero().squeeze(1)
     Sv, Av, dv = S[va], A[va], doc[va]
     dim = S.shape[1]
+    # which frozen encoder (and layer) the vectors came from: gemma, qwen, or gemma_L<layer> (stage1_cache_L<layer>)
+    layers = {m.group(1) for d in a.data for m in [re.search(r"_L(\d+)$", str(d).rstrip("/"))] if m}
+    assert len(layers) <= 1, f"--data mixes encoder layers: {a.data}"
+    encoder = a.format + (f"_L{layers.pop()}" if layers else "")
     print(f"loaded {len(S):,} pairs (train {len(tr):,}, val {len(va):,}), dim {dim}, "
           f"{len(set(docs)):,} docs [{time.time() - t0:.0f}s]", flush=True)
 
@@ -332,17 +337,19 @@ def main():
     probe = torch.load(a.probe, map_location="cpu", weights_only=True) if a.probe else None
     if probe is not None:
         assert probe["states"].shape[1] == dim, "probe cache was made with a different encoder"
+        assert probe.get("encoder", encoder) == encoder, f"probe cache is {probe.get('encoder')}, data is {encoder}"
 
     hardneg = ((GemmaHardNegatives if a.format == "gemma" else HardNegatives)(a.hardneg)
                if a.hardneg else None)
     replay = torch.load(a.replay, map_location="cpu", weights_only=False) if a.replay else None
     if replay is not None:
         assert replay["states"].shape[1] == dim, "replay cache was made with a different encoder"
+        assert replay.get("encoder", encoder) == encoder, f"replay cache is {replay.get('encoder')}, data is {encoder}"
         from replay_probe import score as replay_score
 
     lrs = parse_schedule(a.schedule)
     opt = torch.optim.AdamW(clm.parameters(), lr=lrs[0], weight_decay=0.0)
-    history = {"config": vars(a), "pairs": len(S), "epochs": []}
+    history = {"config": vars(a), "encoder": encoder, "pairs": len(S), "epochs": []}
     vl, vt = evaluate(clm, Sv, Av, dv, device)
     row = {"epoch": 0, "val_loss": vl, "val_top1_1024": vt}
     if probe is not None:
@@ -393,7 +400,7 @@ def main():
             clm.train()
         history["epochs"].append(row)
         print(compact(row), flush=True)
-        payload = {"clm": clm.state_dict(), "epoch": epoch, "validation_loss": vl, "validation_top1_1024": vt,
+        payload = {"clm": clm.state_dict(), "encoder": encoder, "epoch": epoch, "validation_loss": vl, "validation_top1_1024": vt,
                    "encoder": a.format, "input_dim": dim, "pairs": len(S), "init": a.init,
                    "hardneg": a.hardneg}
         torch.save(payload, out / "latest.pt")
