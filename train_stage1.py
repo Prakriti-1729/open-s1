@@ -401,7 +401,7 @@ def main():
         history["epochs"].append(row)
         print(compact(row), flush=True)
         payload = {"clm": clm.state_dict(), "encoder": encoder, "epoch": epoch, "validation_loss": vl, "validation_top1_1024": vt,
-                   "encoder": a.format, "input_dim": dim, "pairs": len(S), "init": a.init,
+                   "input_dim": dim, "pairs": len(S), "init": a.init,
                    "hardneg": a.hardneg}
         torch.save(payload, out / "latest.pt")
         if vl < best:

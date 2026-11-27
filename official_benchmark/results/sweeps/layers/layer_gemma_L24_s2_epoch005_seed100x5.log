@@ -1,0 +1,23 @@
+vector cache: 1702 texts from /home/praks/work/system-one/official_benchmark/vcache/sweep_layers/layer_gemma_L24_s2_epoch005.pt
+[stage1_lockstep6_noguarded_labeled seed=100] survived=False deaths=12 best_score=56 decisions=605 agreement=0.931 latency_p50=16.5ms model_p50=1.2ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.9 last_error=None
+[stage1_lockstep6_noguarded_labeled seed=101] survived=False deaths=12 best_score=51 decisions=605 agreement=0.927 latency_p50=16.5ms model_p50=1.2ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.9 last_error=None
+Loading weights:   0%|          | 0/677 [00:00<?, ?it/s]Loading weights:   0%|          | 3/677 [00:00<00:39, 16.91it/s]Loading weights:   3%|▎         | 21/677 [00:00<00:07, 85.70it/s]Loading weights:   6%|▌         | 42/677 [00:00<00:04, 127.77it/s]Loading weights:   9%|▉         | 63/677 [00:00<00:04, 146.97it/s]Loading weights:  12%|█▏        | 84/677 [00:00<00:03, 157.11it/s]Loading weights:  15%|█▌        | 104/677 [00:00<00:03, 166.32it/s]Loading weights:  18%|█▊        | 122/677 [00:00<00:03, 169.55it/s]Loading weights:  21%|██▏       | 145/677 [00:00<00:02, 184.08it/s]Loading weights:  24%|██▍       | 164/677 [00:01<00:02, 177.82it/s]Loading weights:  27%|██▋       | 186/677 [00:01<00:02, 186.53it/s]Loading weights:  30%|███       | 205/677 [00:01<00:02, 176.27it/s]Loading weights:  34%|███▎      | 228/677 [00:01<00:02, 180.56it/s]Loading weights:  36%|███▋      | 247/677 [00:01<00:02, 173.41it/s]Loading weights:  39%|███▉      | 266/677 [00:01<00:02, 176.75it/s]Loading weights:  42%|████▏     | 284/677 [00:01<00:02, 162.64it/s]Loading weights:  44%|████▍     | 301/677 [00:01<00:02, 159.45it/s]Loading weights:  47%|████▋     | 321/677 [00:01<00:02, 168.96it/s]Loading weights:  50%|█████     | 339/677 [00:02<00:02, 146.77it/s]Loading weights:  53%|█████▎    | 362/677 [00:02<00:01, 164.41it/s]Loading weights:  56%|█████▌    | 380/677 [00:02<00:01, 164.25it/s]Loading weights:  59%|█████▊    | 397/677 [00:02<00:01, 156.20it/s]Loading weights:  62%|██████▏   | 418/677 [00:02<00:01, 165.19it/s]Loading weights:  64%|██████▍   | 435/677 [00:02<00:01, 162.69it/s]Loading weights:  67%|██████▋   | 452/677 [00:02<00:01, 150.48it/s]Loading weights:  69%|██████▉   | 469/677 [00:02<00:01, 154.77it/s]Loading weights:  73%|███████▎  | 491/677 [00:03<00:01, 164.46it/s]Loading weights:  75%|███████▌  | 508/677 [00:03<00:01, 149.68it/s]Loading weights:  78%|███████▊  | 527/677 [00:03<00:00, 159.60it/s]Loading weights:  81%|████████  | 546/677 [00:03<00:00, 154.38it/s]Loading weights:  84%|████████▍ | 568/677 [00:03<00:00, 171.17it/s]Loading weights:  87%|████████▋ | 586/677 [00:03<00:00, 170.77it/s]Loading weights:  89%|████████▉ | 604/677 [00:03<00:00, 152.76it/s]Loading weights:  93%|█████████▎| 629/677 [00:03<00:00, 170.59it/s]Loading weights:  96%|█████████▌| 647/677 [00:04<00:00, 162.29it/s]Loading weights:  99%|█████████▊| 667/677 [00:04<00:00, 167.91it/s]Loading weights: 100%|██████████| 677/677 [00:04<00:00, 162.71it/s]
+vector cache: +3 new, 1705 texts saved to /home/praks/work/system-one/official_benchmark/vcache/sweep_layers/layer_gemma_L24_s2_epoch005.pt
+[stage1_lockstep6_noguarded_labeled seed=102] survived=False deaths=12 best_score=48 decisions=606 agreement=0.924 latency_p50=16.5ms model_p50=1.2ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.9 last_error=None
+Traceback (most recent call last):
+  File "/home/praks/work/system-one/official_benchmark/benchmark_honest.py", line 546, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/home/praks/work/system-one/official_benchmark/benchmark_honest.py", line 490, in main
+    save_vector_cache(args.vector_cache)
+  File "/home/praks/work/system-one/official_benchmark/benchmark_honest.py", line 69, in save_vector_cache
+    torch.save({k: v.detach().cpu() for k, v in VECTOR_CACHE.items()}, path)
+  File "/home/praks/work/envs/si-env/lib/python3.12/site-packages/torch/serialization.py", line 1003, in save
+    with _open_zipfile_writer(f) as opened_zipfile:
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/praks/work/envs/si-env/lib/python3.12/site-packages/torch/serialization.py", line 865, in _open_zipfile_writer
+    return container(name_or_buffer)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/praks/work/envs/si-env/lib/python3.12/site-packages/torch/serialization.py", line 829, in __init__
+    torch._C.PyTorchFileWriter(
+RuntimeError: Parent directory /home/praks/work/system-one/official_benchmark/vcache/sweep_layers does not exist.

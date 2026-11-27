@@ -1,0 +1,9 @@
+{
+ "../layer_gemma_L24_s2/epoch005.pt@seed100x5": {
+  "deaths": 60,
+  "survived": 0,
+  "mean_best_score": 50.8,
+  "mean_agreement_with_planner": 0.926,
+  "seeds": 5
+ }
+}

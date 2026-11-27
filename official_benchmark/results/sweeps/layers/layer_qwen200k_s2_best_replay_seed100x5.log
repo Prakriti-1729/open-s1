@@ -1,0 +1,50 @@
+vector cache: 2934 texts from /home/praks/work/system-one/official_benchmark/vcache/sweep_layers/layer_qwen200k_s2_best_replay.pt
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<01:00,  6.58it/s]Loading weights:   4%|▍         | 15/398 [00:00<00:05, 69.11it/s]Loading weights:   9%|▉         | 36/398 [00:00<00:03, 118.38it/s]Loading weights:  12%|█▏        | 49/398 [00:00<00:02, 119.05it/s]Loading weights:  18%|█▊        | 70/398 [00:00<00:02, 144.24it/s]Loading weights:  23%|██▎       | 91/398 [00:00<00:01, 160.54it/s]Loading weights:  27%|██▋       | 108/398 [00:00<00:01, 163.06it/s]Loading weights:  31%|███▏      | 125/398 [00:00<00:01, 162.00it/s]Loading weights:  37%|███▋      | 146/398 [00:01<00:01, 170.78it/s]Loading weights:  41%|████      | 164/398 [00:01<00:01, 168.58it/s]Loading weights:  45%|████▌     | 181/398 [00:01<00:01, 160.67it/s]Loading weights:  51%|█████     | 201/398 [00:01<00:01, 164.24it/s]Loading weights:  56%|█████▌    | 223/398 [00:01<00:01, 165.87it/s]Loading weights:  62%|██████▏   | 245/398 [00:01<00:00, 174.77it/s]Loading weights:  67%|██████▋   | 267/398 [00:01<00:00, 185.60it/s]Loading weights:  73%|███████▎  | 289/398 [00:01<00:00, 190.93it/s]Loading weights:  78%|███████▊  | 309/398 [00:01<00:00, 192.74it/s]Loading weights:  83%|████████▎ | 331/398 [00:02<00:00, 200.07it/s]Loading weights:  88%|████████▊ | 352/398 [00:02<00:00, 192.24it/s]Loading weights:  93%|█████████▎| 372/398 [00:02<00:00, 190.31it/s]Loading weights:  99%|█████████▊| 393/398 [00:02<00:00, 195.62it/s]Loading weights: 100%|██████████| 398/398 [00:02<00:00, 168.88it/s]
+[transformers] [1mQwen3Model LOAD REPORT[0m from: /home/praks/.cache/huggingface/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218
+Key            | Status     |  | 
+---------------+------------+--+-
+lm_head.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+vector cache: +3 new, 2937 texts saved to /home/praks/work/system-one/official_benchmark/vcache/sweep_layers/layer_qwen200k_s2_best_replay.pt
+[stage1_lockstep6_noguarded_labeled seed=100] survived=False deaths=4 best_score=246 decisions=601 agreement=0.143 latency_p50=16.5ms model_p50=1.2ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.9 last_error=None
+vector cache: +1 new, 2938 texts saved to /home/praks/work/system-one/official_benchmark/vcache/sweep_layers/layer_qwen200k_s2_best_replay.pt
+[stage1_lockstep6_noguarded_labeled seed=101] survived=False deaths=8 best_score=163 decisions=604 agreement=0.076 latency_p50=16.5ms model_p50=1.2ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.9 last_error=None
+[stage1_lockstep6_noguarded_labeled seed=102] survived=False deaths=6 best_score=117 decisions=603 agreement=0.113 latency_p50=16.5ms model_p50=1.1ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.9 last_error=None
+[stage1_lockstep6_noguarded_labeled seed=103] survived=False deaths=6 best_score=121 decisions=603 agreement=0.103 latency_p50=16.5ms model_p50=1.2ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.9 last_error=None
+[stage1_lockstep6_noguarded_labeled seed=104] survived=False deaths=6 best_score=128 decisions=602 agreement=0.116 latency_p50=16.5ms model_p50=1.2ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.9 last_error=None
+
+Policy          Guard    Survived     Deaths   Mean Score   Mean Dec     Emerg    Arr      Err    Enc_ms     Head_ms   
+--------------------------------------------------------------------------------------------------------------
+stage1_lockstep6_noguarded_labeled False    0/5          30       155.0        602.6        0        0        0      0.3        0.9       
+
+{
+ "model": "stage1",
+ "endpoint": "SystemOne local",
+ "checkpoint": "../layer_qwen200k_s2/best_replay.pt",
+ "candidates": "labeled",
+ "encoder_device": "cuda:1",
+ "head_device": "cuda:1",
+ "mode": "lockstep6",
+ "shield": false,
+ "course_style": "original",
+ "prompt": "labeled",
+ "duration_s": 60.0,
+ "seeds": 5,
+ "survived": 0,
+ "deaths": 30,
+ "mean_best_score": 155.0,
+ "mean_decisions": 602.6,
+ "mean_agreement_with_planner": 0.11,
+ "latency_ms_p50_median": 16.5,
+ "model_ms_p50_median": 1.2,
+ "errors": 0,
+ "answers_discarded": 0,
+ "shield_interventions": 0,
+ "emergency_saves": 0,
+ "arrival_saves": 0,
+ "encode_ms_p50_median": 0.3328960156068206,
+ "head_ms_p50_median": 0.8890174794942141,
+ "inflight": 1
+}

@@ -152,5 +152,26 @@
   "mean_best_score": 85.6,
   "mean_agreement_with_planner": 0.548,
   "seeds": 5
+ },
+ "../layer_gemma_L24_s0/best_replay.pt@seed0x5": {
+  "deaths": 0,
+  "survived": 5,
+  "mean_best_score": 702.0,
+  "mean_agreement_with_planner": 0.683,
+  "seeds": 5
+ },
+ "../layer_gemma_L36_s0/epoch003.pt@seed0x5": {
+  "deaths": 0,
+  "survived": 5,
+  "mean_best_score": 697.0,
+  "mean_agreement_with_planner": 0.776,
+  "seeds": 5
+ },
+ "../layer_gemma_L36_s0/best_replay.pt@seed0x5": {
+  "deaths": 0,
+  "survived": 5,
+  "mean_best_score": 697.0,
+  "mean_agreement_with_planner": 0.917,
+  "seeds": 5
  }
 }

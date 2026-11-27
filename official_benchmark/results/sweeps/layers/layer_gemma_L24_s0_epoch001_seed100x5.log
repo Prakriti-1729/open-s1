@@ -1,0 +1,45 @@
+vector cache: 1702 texts from /home/praks/work/system-one/official_benchmark/vcache/sweep_layers/layer_gemma_L24_s0_epoch001.pt
+[stage1_lockstep6_noguarded_labeled seed=100] survived=False deaths=8 best_score=106 decisions=602 agreement=0.987 latency_p50=16.5ms model_p50=1.2ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.9 last_error=None
+Loading weights:   0%|          | 0/677 [00:00<?, ?it/s]Loading weights:   0%|          | 3/677 [00:00<00:42, 16.03it/s]Loading weights:   3%|▎         | 22/677 [00:00<00:07, 83.29it/s]Loading weights:   6%|▋         | 43/677 [00:00<00:04, 126.90it/s]Loading weights:   9%|▉         | 62/677 [00:00<00:04, 142.08it/s]Loading weights:  12%|█▏        | 78/677 [00:00<00:04, 141.86it/s]Loading weights:  15%|█▌        | 103/677 [00:00<00:03, 164.82it/s]Loading weights:  18%|█▊        | 120/677 [00:00<00:03, 162.00it/s]Loading weights:  21%|██▏       | 145/677 [00:00<00:02, 186.71it/s]Loading weights:  24%|██▍       | 165/677 [00:01<00:02, 183.61it/s]Loading weights:  27%|██▋       | 186/677 [00:01<00:02, 190.86it/s]Loading weights:  32%|███▏      | 214/677 [00:01<00:02, 205.11it/s]Loading weights:  35%|███▍      | 235/677 [00:01<00:02, 206.42it/s]Loading weights:  38%|███▊      | 256/677 [00:01<00:02, 194.70it/s]Loading weights:  41%|████      | 276/677 [00:01<00:02, 190.37it/s]Loading weights:  44%|████▎     | 296/677 [00:01<00:02, 190.12it/s]Loading weights:  47%|████▋     | 316/677 [00:01<00:02, 166.90it/s]Loading weights:  49%|████▉     | 334/677 [00:02<00:02, 163.64it/s]Loading weights:  52%|█████▏    | 352/677 [00:02<00:01, 162.68it/s]Loading weights:  55%|█████▍    | 369/677 [00:02<00:02, 150.23it/s]Loading weights:  58%|█████▊    | 390/677 [00:02<00:01, 163.13it/s]Loading weights:  60%|██████    | 408/677 [00:02<00:01, 160.43it/s]Loading weights:  63%|██████▎   | 425/677 [00:02<00:01, 148.99it/s]Loading weights:  66%|██████▌   | 445/677 [00:02<00:01, 160.49it/s]Loading weights:  68%|██████▊   | 463/677 [00:02<00:01, 157.78it/s]Loading weights:  71%|███████   | 480/677 [00:02<00:01, 146.97it/s]Loading weights:  74%|███████▎  | 498/677 [00:03<00:01, 150.69it/s]Loading weights:  77%|███████▋  | 518/677 [00:03<00:00, 163.06it/s]Loading weights:  79%|███████▉  | 535/677 [00:03<00:00, 149.54it/s]Loading weights:  83%|████████▎ | 559/677 [00:03<00:00, 167.75it/s]Loading weights:  85%|████████▌ | 577/677 [00:03<00:00, 159.35it/s]Loading weights:  88%|████████▊ | 594/677 [00:03<00:00, 156.40it/s]Loading weights:  91%|█████████ | 615/677 [00:03<00:00, 163.13it/s]Loading weights:  93%|█████████▎| 632/677 [00:03<00:00, 156.35it/s]Loading weights:  96%|█████████▋| 653/677 [00:04<00:00, 168.81it/s]Loading weights:  99%|█████████▉| 671/677 [00:04<00:00, 168.39it/s]Loading weights: 100%|██████████| 677/677 [00:09<00:00, 67.92it/s] 
+vector cache: +7 new, 1709 texts saved to /home/praks/work/system-one/official_benchmark/vcache/sweep_layers/layer_gemma_L24_s0_epoch001.pt
+[stage1_lockstep6_noguarded_labeled seed=101] survived=False deaths=8 best_score=86 decisions=602 agreement=0.987 latency_p50=16.5ms model_p50=1.2ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.9 last_error=None
+vector cache: +9 new, 1718 texts saved to /home/praks/work/system-one/official_benchmark/vcache/sweep_layers/layer_gemma_L24_s0_epoch001.pt
+[stage1_lockstep6_noguarded_labeled seed=102] survived=False deaths=7 best_score=108 decisions=602 agreement=0.988 latency_p50=16.5ms model_p50=1.2ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.9 last_error=None
+vector cache: +5 new, 1723 texts saved to /home/praks/work/system-one/official_benchmark/vcache/sweep_layers/layer_gemma_L24_s0_epoch001.pt
+[stage1_lockstep6_noguarded_labeled seed=103] survived=False deaths=7 best_score=118 decisions=603 agreement=0.988 latency_p50=16.5ms model_p50=1.3ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.9 last_error=None
+vector cache: +1 new, 1724 texts saved to /home/praks/work/system-one/official_benchmark/vcache/sweep_layers/layer_gemma_L24_s0_epoch001.pt
+[stage1_lockstep6_noguarded_labeled seed=104] survived=False deaths=7 best_score=130 decisions=602 agreement=0.988 latency_p50=16.5ms model_p50=1.2ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.9 last_error=None
+
+Policy          Guard    Survived     Deaths   Mean Score   Mean Dec     Emerg    Arr      Err    Enc_ms     Head_ms   
+--------------------------------------------------------------------------------------------------------------
+stage1_lockstep6_noguarded_labeled False    0/5          37       109.6        602.2        0        0        0      0.3        0.9       
+
+{
+ "model": "stage1",
+ "endpoint": "SystemOne local",
+ "checkpoint": "../layer_gemma_L24_s0/epoch001.pt",
+ "candidates": "labeled",
+ "encoder_device": "cuda:1",
+ "head_device": "cuda:1",
+ "mode": "lockstep6",
+ "shield": false,
+ "course_style": "original",
+ "prompt": "labeled",
+ "duration_s": 60.0,
+ "seeds": 5,
+ "survived": 0,
+ "deaths": 37,
+ "mean_best_score": 109.6,
+ "mean_decisions": 602.2,
+ "mean_agreement_with_planner": 0.988,
+ "latency_ms_p50_median": 16.5,
+ "model_ms_p50_median": 1.2,
+ "errors": 0,
+ "answers_discarded": 0,
+ "shield_interventions": 0,
+ "emergency_saves": 0,
+ "arrival_saves": 0,
+ "encode_ms_p50_median": 0.3324885619804263,
+ "head_ms_p50_median": 0.8855125633999705,
+ "inflight": 1
+}

@@ -1,0 +1,45 @@
+Loading weights:   0%|          | 0/677 [00:00<?, ?it/s]Loading weights:   0%|          | 3/677 [00:00<00:50, 13.31it/s]Loading weights:   3%|▎         | 22/677 [00:00<00:08, 78.24it/s]Loading weights:   6%|▋         | 44/677 [00:00<00:05, 125.37it/s]Loading weights:   9%|▉         | 63/677 [00:00<00:04, 129.14it/s]Loading weights:  13%|█▎        | 89/677 [00:00<00:03, 154.99it/s]Loading weights:  16%|█▌        | 106/677 [00:00<00:03, 158.19it/s]Loading weights:  19%|█▉        | 131/677 [00:00<00:03, 178.52it/s]Loading weights:  22%|██▏       | 150/677 [00:01<00:03, 169.73it/s]Loading weights:  25%|██▍       | 169/677 [00:01<00:02, 173.22it/s]Loading weights:  28%|██▊       | 187/677 [00:01<00:02, 171.86it/s]Loading weights:  30%|███       | 205/677 [00:01<00:02, 171.99it/s]Loading weights:  34%|███▎      | 228/677 [00:01<00:02, 177.43it/s]Loading weights:  36%|███▋      | 246/677 [00:01<00:02, 167.13it/s]Loading weights:  39%|███▉      | 263/677 [00:01<00:02, 167.05it/s]Loading weights:  42%|████▏     | 283/677 [00:01<00:02, 169.93it/s]Loading weights:  44%|████▍     | 301/677 [00:01<00:02, 157.52it/s]Loading weights:  47%|████▋     | 318/677 [00:02<00:02, 159.40it/s]Loading weights:  50%|████▉     | 338/677 [00:02<00:02, 163.33it/s]Loading weights:  52%|█████▏    | 355/677 [00:02<00:02, 148.91it/s]Loading weights:  55%|█████▍    | 371/677 [00:02<00:02, 151.67it/s]Loading weights:  58%|█████▊    | 394/677 [00:02<00:01, 170.30it/s]Loading weights:  61%|██████    | 412/677 [00:02<00:01, 159.69it/s]Loading weights:  63%|██████▎   | 429/677 [00:02<00:01, 161.79it/s]Loading weights:  66%|██████▋   | 449/677 [00:02<00:01, 164.32it/s]Loading weights:  69%|██████▉   | 466/677 [00:03<00:01, 150.29it/s]Loading weights:  73%|███████▎  | 491/677 [00:03<00:01, 172.22it/s]Loading weights:  75%|███████▌  | 509/677 [00:03<00:01, 157.17it/s]Loading weights:  78%|███████▊  | 530/677 [00:03<00:00, 170.56it/s]Loading weights:  81%|████████  | 548/677 [00:03<00:00, 156.63it/s]Loading weights:  85%|████████▍ | 574/677 [00:03<00:00, 180.49it/s]Loading weights:  88%|████████▊ | 597/677 [00:03<00:00, 193.04it/s]Loading weights:  93%|█████████▎| 628/677 [00:03<00:00, 225.11it/s]Loading weights:  96%|█████████▋| 653/677 [00:03<00:00, 228.80it/s]Loading weights: 100%|██████████| 677/677 [00:04<00:00, 228.56it/s]Loading weights: 100%|██████████| 677/677 [00:04<00:00, 168.40it/s]
+vector cache: +465 new, 465 texts saved to /home/praks/work/system-one/official_benchmark/vcache/sweep_layers/layer_gemma_L24_s0_best_replay.pt
+[stage1_lockstep6_noguarded_labeled seed=100] survived=True deaths=0 best_score=702 decisions=600 agreement=0.688 latency_p50=66.2ms model_p50=58.3ms errors=0 emerg=0 arr=0 enc_ms=57.7 head_ms=0.5 last_error=None
+vector cache: +347 new, 812 texts saved to /home/praks/work/system-one/official_benchmark/vcache/sweep_layers/layer_gemma_L24_s0_best_replay.pt
+[stage1_lockstep6_noguarded_labeled seed=101] survived=True deaths=0 best_score=702 decisions=600 agreement=0.692 latency_p50=66.1ms model_p50=57.8ms errors=0 emerg=0 arr=0 enc_ms=57.3 head_ms=0.5 last_error=None
+vector cache: +262 new, 1074 texts saved to /home/praks/work/system-one/official_benchmark/vcache/sweep_layers/layer_gemma_L24_s0_best_replay.pt
+[stage1_lockstep6_noguarded_labeled seed=102] survived=True deaths=0 best_score=702 decisions=600 agreement=0.672 latency_p50=16.6ms model_p50=1.3ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.7 last_error=None
+vector cache: +237 new, 1311 texts saved to /home/praks/work/system-one/official_benchmark/vcache/sweep_layers/layer_gemma_L24_s0_best_replay.pt
+[stage1_lockstep6_noguarded_labeled seed=103] survived=True deaths=0 best_score=702 decisions=600 agreement=0.715 latency_p50=16.6ms model_p50=1.3ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.7 last_error=None
+vector cache: +210 new, 1521 texts saved to /home/praks/work/system-one/official_benchmark/vcache/sweep_layers/layer_gemma_L24_s0_best_replay.pt
+[stage1_lockstep6_noguarded_labeled seed=104] survived=True deaths=0 best_score=702 decisions=600 agreement=0.682 latency_p50=16.5ms model_p50=1.3ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.7 last_error=None
+
+Policy          Guard    Survived     Deaths   Mean Score   Mean Dec     Emerg    Arr      Err    Enc_ms     Head_ms   
+--------------------------------------------------------------------------------------------------------------
+stage1_lockstep6_noguarded_labeled False    5/5          0        702.0        600.0        0        0        0      0.3        0.7       
+
+{
+ "model": "stage1",
+ "endpoint": "SystemOne local",
+ "checkpoint": "../layer_gemma_L24_s0/best_replay.pt",
+ "candidates": "labeled",
+ "encoder_device": "cuda:1",
+ "head_device": "cuda:1",
+ "mode": "lockstep6",
+ "shield": false,
+ "course_style": "original",
+ "prompt": "labeled",
+ "duration_s": 60.0,
+ "seeds": 5,
+ "survived": 5,
+ "deaths": 0,
+ "mean_best_score": 702.0,
+ "mean_decisions": 600.0,
+ "mean_agreement_with_planner": 0.69,
+ "latency_ms_p50_median": 16.6,
+ "model_ms_p50_median": 1.3,
+ "errors": 0,
+ "answers_discarded": 0,
+ "shield_interventions": 0,
+ "emergency_saves": 0,
+ "arrival_saves": 0,
+ "encode_ms_p50_median": 0.2892285119742155,
+ "head_ms_p50_median": 0.6648314883932471,
+ "inflight": 1
+}

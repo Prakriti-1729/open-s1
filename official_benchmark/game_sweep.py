@@ -12,6 +12,7 @@ Use validation seeds (default 100-104) to pick checkpoints; keep seeds 0-4 for t
 """
 import argparse
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -62,7 +63,7 @@ def main():
     assert a.checkpoints, "nothing to play"
 
     vdir = HERE / "vcache"
-    work = vdir / f"sweep_{a.name}"
+    work = vdir / f"sweep_{a.name}_{os.getpid()}"  # unique: concurrent sweeps of one name must not share it
     work.mkdir(parents=True, exist_ok=True)
     jobs = []
     for i, ck in enumerate(a.checkpoints):
