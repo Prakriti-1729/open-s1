@@ -1,8 +1,15 @@
-# System One: status report (2026-11-27)
+# System One: status report (2026-11-28)
 
 Replaces the claims in `COMPLETE_REPORT.md` and `CORRECTED_REPORT.md`, which are kept unchanged for history.
 Every number below comes from a file in this repo, cited inline.
 
+> **Day 3b (2026-11-28, `official_benchmark/results/DAY3_RESULTS.md`): the Gemma 4 12B System One beats CLM.**
+> Same heads, 200K pairs, but the state/action vector is taken from Gemma's layer 36 of 48 instead of the last
+> layer. On held-out test seeds: **0 deaths, 5/5 survived in lockstep** (CLM 22, 0/5); **8 deaths in real time vs
+> CLM's 25**, run side by side on one uncontended GPU each, with 95.6% vs 87.8% agreement with the planner. Most of
+> Gemma's real-time deaths follow slow decisions, not wrong ones. Seed variance is large (layer 36: 0 / 20 / 36
+> validation deaths); the last layer's best on the same data is 33.
+>
 > **Day 3 (`official_benchmark/results/DAY3_RESULTS.md`), the project's own Gemma 4 12B model.** The Day 2 recipe on our
 > 3M Gemma pairs: 3 fresh seeds, game-selected checkpoints, then hard negatives. Best Gemma model: **41 test deaths**
 > (CLM 22, Gemma Day 1 60). 0 of 18 Gemma checkpoints come within 15 deaths of CLM, while the same recipe on Qwen beats

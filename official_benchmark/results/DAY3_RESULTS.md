@@ -45,3 +45,55 @@ in `results/sweep_gemma_hn.json`; test seeds in `results/sweep_test_seeds.json`.
 
 The cheapest test of the "last layer" explanation: encode ~200K pairs from a middle layer (and a ¾-depth layer)
 of Gemma 4 12B and train the same heads. That needs new encoding, but ~1/15 of the original 3M.
+
+# Day 3b: middle-layer Gemma encoding (2026-11-28)
+
+The test above, run. `encode_layers.py` re-encoded the first 200,704 Stage 1 pairs (same texts, order, truncation and
+pooling as `stage1_cache`) with Gemma 4 12B, taking the residual stream after decoder layer 24 (½ depth) and 36
+(¾ depth) of 48. Check: its last-layer output matches the stored vectors (cosine 0.9996 states, 0.9998 actions).
+Identical heads and schedule for every run (`run_layer_test.sh`: 200K pairs, 144 epochs, 3 seeds); Gemma last
+layer and Qwen on the same 200K pairs as controls.
+
+## Validation seeds 100-104, lockstep (deaths; CLM 23)
+
+Best checkpoint per run (by game, of `best_replay` and 2 saved epochs; `results/sweep_layers*.json`):
+
+| 200K pairs | seed 0 | seed 1 | seed 2 |
+|---|---|---|---|
+| **Gemma layer 36** | **0** (5/5; epoch 3 also 0, epoch 5: 3) | **20** | 36 |
+| Gemma layer 24 | **0** (5/5) | 60 | 44 |
+| Gemma last layer | 59 | 55 | 33 |
+| Qwen3-8B (control) | 44 | 28 | 30 |
+
+Control: the layer-36 heads fed last-layer or layer-24 vectors die 65 times, so the heads use what that layer carries.
+
+## Held-out test seeds 0-4
+
+| Model | Lockstep deaths | Survived | Real-time deaths | Survived | Agreement (RT) | Latency p50 / p95 / p99 |
+|---|---|---|---|---|---|---|
+| CLM-v0.1-8B | 22 | 0/5 | **25** | 0/5 | 87.8% | 16.2 / 26.8 / 49.8 ms |
+| **Gemma L36 s0 `best_replay.pt`** | **0** | **5/5** | **8** | 2/5 | **95.6%** | 16.4 / 70.5 / 100 ms |
+| Gemma L36 s0 epoch 3 | 0 | 5/5 | | | | |
+| Gemma L24 s0 `best_replay.pt` | 0 | 5/5 | | | | |
+
+Real time: run side by side, CLM on GPU 0 and Gemma on GPU 1, no other jobs on either GPU
+(`results/realtime/contention_day3.log`); shield off, labelled prompt, 60 s per seed. Files:
+`results/realtime/{gemma_L36_s0_best,clm_rerun}.json`, traces in `results/traces/realtime/{gemma_L36,clm_rerun}/`.
+CLM's rerun (25) agrees with its Day 2 real-time run (20).
+
+**Where the real-time deaths come from.** 24 of CLM's 25 deaths follow an Unsafe pick in the 12 decisions before.
+That's true of only 3 of Gemma's 8; the other 5 follow slow decisions (>50 ms) with no Unsafe pick. Gemma 4 12B
+encodes long states slower than Qwen3-8B (logged inference time p95 54 ms vs CLM's 0.9 ms), so its tail
+latency, not its choices, costs most of its real-time deaths. In lockstep, where latency is removed, it makes no
+fatal choice on any test seed.
+
+## What it means
+
+- **The last layer was the bottleneck.** On the same 200K pairs and heads, the ¾-depth layer gives one run that
+  never dies and one that ties CLM; the last layer's best is 33. The project's own Gemma 4 12B System One now beats
+  CLM on held-out seeds: 0 vs 22 deaths in lockstep, 8 vs 25 in real time, with higher agreement with the planner.
+- **Seed variance is large** (L36: 0 / 20 / 36), as it was for Qwen at small data. More L36 pairs and hard
+  negatives at L36 are the obvious fixes.
+- **Real time is now a latency problem.** Faster Gemma encoding (shorter state prompts, early exit at layer 36
+  — the forward already stops there in `encode_layers.py` but not in `benchmark_honest.py` — or bf16 kernels) is the
+  cheapest way to cut the remaining deaths.
