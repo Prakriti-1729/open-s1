@@ -3,6 +3,11 @@
 Replaces the claims in `COMPLETE_REPORT.md` and `CORRECTED_REPORT.md`, which are kept unchanged for history.
 Every number below comes from a file in this repo, cited inline.
 
+> **Zero-shot suite (2026-11-28, `zeroshot/RESULTS.md`).** No training on any benchmark. The T-Rex winner (Gemma L36)
+> is a specialist: near chance on Banking77/BFCL. Gemma 3M + HN (last layer) ties CLM on held-out Q&A retrieval
+> (70.8 vs 71.3 recall@1) and beats our Qwen control everywhere off-game; CLM leads on BFCL (94 vs 88, 69 vs 53) and
+> Banking77 (13.5 vs 9.1). No model is a zero-shot SWE verifier (all within ±3 of random best-of-3).
+>
 > **Day 3b (2026-11-28, `official_benchmark/results/DAY3_RESULTS.md`): the Gemma 4 12B System One beats CLM.**
 > Same heads, 200K pairs, but the state/action vector is taken from Gemma's layer 36 of 48 instead of the last
 > layer. On held-out test seeds: **0 deaths, 5/5 survived in lockstep** (CLM 22, 0/5); **8 deaths in real time vs

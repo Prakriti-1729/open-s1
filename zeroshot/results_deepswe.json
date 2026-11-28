@@ -1,0 +1,14 @@
+{
+ "clm_deepswe_finetuned": {
+  "selected": 81.58,
+  "pass@1": 73.68,
+  "oracle": 89.47,
+  "tasks": 38
+ },
+ "clm_v0.1_base_zeroshot": {
+  "selected": 71.05,
+  "pass@1": 73.68,
+  "oracle": 89.47,
+  "tasks": 38
+ }
+}

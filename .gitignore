@@ -20,3 +20,5 @@ official_benchmark/results/traces/
 .ipynb_checkpoints/
 __pycache__/
 *.pyc
+zeroshot_data/
+zeroshot/cache/
