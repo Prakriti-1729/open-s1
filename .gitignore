@@ -22,3 +22,4 @@ __pycache__/
 *.pyc
 zeroshot_data/
 zeroshot/cache/
+stage1_cache_extra_2m_L36/
