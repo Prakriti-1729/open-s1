@@ -1,0 +1,2968 @@
+{
+ "chance": {
+  "trex": 58,
+  "banking77": 1.3,
+  "bfcl": 34.12144407057198,
+  "qa": 0.050200803212851405
+ },
+ "clm": {
+  "system": "clm",
+  "encoder": "qwen",
+  "composite": 1.0,
+  "scores": {
+   "trex": 1.0,
+   "banking77": 1.0,
+   "bfcl": 1.0,
+   "qa": 1.0
+  },
+  "raw": {
+   "trex_deaths": 23.0,
+   "banking77": 12.42,
+   "bfcl": 82.625,
+   "qa": 71.34
+  }
+ },
+ "rows": [
+  {
+   "system": "clm",
+   "encoder": "qwen",
+   "composite": 1.0,
+   "scores": {
+    "trex": 1.0,
+    "banking77": 1.0,
+    "bfcl": 1.0,
+    "qa": 1.0
+   },
+   "raw": {
+    "trex_deaths": 23.0,
+    "banking77": 12.42,
+    "bfcl": 82.625,
+    "qa": 71.34
+   }
+  },
+  {
+   "system": "stage1_gemma_3m_s0/best_replay.pt",
+   "encoder": "gemma",
+   "composite": 0.7601726027629764,
+   "scores": {
+    "trex": 0.42857142857142855,
+    "banking77": 0.8902877697841726,
+    "bfcl": 0.7359987375228509,
+    "qa": 0.9858324751734534
+   },
+   "raw": {
+    "trex_deaths": 43.0,
+    "banking77": 11.2,
+    "bfcl": 69.82,
+    "qa": 70.33
+   }
+  },
+  {
+   "system": "stage2g_hn_s0/epoch001.pt",
+   "encoder": "gemma",
+   "composite": 0.7587743541568726,
+   "scores": {
+    "trex": 0.5428571428571428,
+    "banking77": 0.7482014388489208,
+    "bfcl": 0.7525954588265688,
+    "qa": 0.991443376094858
+   },
+   "raw": {
+    "trex_deaths": 39.0,
+    "banking77": 9.62,
+    "bfcl": 70.625,
+    "qa": 70.73
+   }
+  },
+  {
+   "system": "stage2g_hn_s0/epoch004.pt",
+   "encoder": "gemma",
+   "composite": 0.7554196958837422,
+   "scores": {
+    "trex": 0.5142857142857142,
+    "banking77": 0.7715827338129497,
+    "bfcl": 0.7485751350325006,
+    "qa": 0.9872352004038046
+   },
+   "raw": {
+    "trex_deaths": 40.0,
+    "banking77": 9.88,
+    "bfcl": 70.43,
+    "qa": 70.43
+   }
+  },
+  {
+   "system": "stage2g_hn_s0/epoch006.pt",
+   "encoder": "gemma",
+   "composite": 0.7543118834926652,
+   "scores": {
+    "trex": 0.5428571428571428,
+    "banking77": 0.7383093525179856,
+    "bfcl": 0.7439362998854986,
+    "qa": 0.9921447387100336
+   },
+   "raw": {
+    "trex_deaths": 39.0,
+    "banking77": 9.51,
+    "bfcl": 70.205,
+    "qa": 70.78
+   }
+  },
+  {
+   "system": "stage2g_hn_s0/epoch002.pt",
+   "encoder": "gemma",
+   "composite": 0.7537357660588303,
+   "scores": {
+    "trex": 0.4857142857142857,
+    "banking77": 0.7922661870503597,
+    "bfcl": 0.7539355667579247,
+    "qa": 0.983027024712751
+   },
+   "raw": {
+    "trex_deaths": 41.0,
+    "banking77": 10.11,
+    "bfcl": 70.69,
+    "qa": 70.13
+   }
+  },
+  {
+   "system": "stage1_qwen_3m_s2/epoch040.pt",
+   "encoder": "qwen",
+   "composite": 0.742506746091002,
+   "scores": {
+    "trex": 1.0285714285714285,
+    "banking77": 0.7302158273381295,
+    "bfcl": 0.5214783832803883,
+    "qa": 0.7183327737454903
+   },
+   "raw": {
+    "trex_deaths": 22.0,
+    "banking77": 9.42,
+    "bfcl": 59.415,
+    "qa": 51.26
+   }
+  },
+  {
+   "system": "stage1_qwen_3m_s2/epoch030.pt",
+   "encoder": "qwen",
+   "composite": 0.7389192314189117,
+   "scores": {
+    "trex": 1.1428571428571428,
+    "banking77": 0.7230215827338129,
+    "bfcl": 0.524983280947012,
+    "qa": 0.7076720619948217
+   },
+   "raw": {
+    "trex_deaths": 18.0,
+    "banking77": 9.34,
+    "bfcl": 59.585,
+    "qa": 50.5
+   }
+  },
+  {
+   "system": "stage2g_hn_s0/epoch003.pt",
+   "encoder": "gemma",
+   "composite": 0.736943902596428,
+   "scores": {
+    "trex": 0.4857142857142857,
+    "banking77": 0.7356115107913669,
+    "bfcl": 0.7399159760914304,
+    "qa": 0.9865338377886289
+   },
+   "raw": {
+    "trex_deaths": 41.0,
+    "banking77": 9.48,
+    "bfcl": 70.01,
+    "qa": 70.38
+   }
+  },
+  {
+   "system": "stage1_gemma_3m_s2/epoch048.pt",
+   "encoder": "gemma",
+   "composite": 0.7358501921698445,
+   "scores": {
+    "trex": 0.2857142857142857,
+    "banking77": 0.8902877697841726,
+    "bfcl": 0.7745526118557107,
+    "qa": 0.9928461013252091
+   },
+   "raw": {
+    "trex_deaths": 48.0,
+    "banking77": 11.2,
+    "bfcl": 71.69,
+    "qa": 70.83
+   }
+  },
+  {
+   "system": "stage1_gemma_3m_s2/best_replay.pt",
+   "encoder": "gemma",
+   "composite": 0.7293356932338355,
+   "scores": {
+    "trex": 0.3142857142857143,
+    "banking77": 0.8651079136690647,
+    "bfcl": 0.7605330211892164,
+    "qa": 0.9774161237913466
+   },
+   "raw": {
+    "trex_deaths": 47.0,
+    "banking77": 10.92,
+    "bfcl": 71.01,
+    "qa": 69.73
+   }
+  },
+  {
+   "system": "stage2g_hn_s0/epoch005.pt",
+   "encoder": "gemma",
+   "composite": 0.7293315885532725,
+   "scores": {
+    "trex": 0.5142857142857142,
+    "banking77": 0.683453237410072,
+    "bfcl": 0.72744266380727,
+    "qa": 0.9921447387100336
+   },
+   "raw": {
+    "trex_deaths": 40.0,
+    "banking77": 8.9,
+    "bfcl": 69.405,
+    "qa": 70.78
+   }
+  },
+  {
+   "system": "stage1_gemma_3m_s2/epoch040.pt",
+   "encoder": "gemma",
+   "composite": 0.7212021535206767,
+   "scores": {
+    "trex": 0.3142857142857143,
+    "banking77": 0.8345323741007195,
+    "bfcl": 0.7585744019049268,
+    "qa": 0.9774161237913466
+   },
+   "raw": {
+    "trex_deaths": 47.0,
+    "banking77": 10.58,
+    "bfcl": 70.915,
+    "qa": 69.73
+   }
+  },
+  {
+   "system": "stage1_qwen_3m_s2/best_replay.pt",
+   "encoder": "qwen",
+   "composite": 0.7198367785591342,
+   "scores": {
+    "trex": 0.9428571428571428,
+    "banking77": 0.7176258992805755,
+    "bfcl": 0.5083865596432943,
+    "qa": 0.7104775124555239
+   },
+   "raw": {
+    "trex_deaths": 25.0,
+    "banking77": 9.28,
+    "bfcl": 58.78,
+    "qa": 50.7
+   }
+  },
+  {
+   "system": "stage1_gemma_3m_s0/epoch048.pt",
+   "encoder": "gemma",
+   "composite": 0.7179713923099773,
+   "scores": {
+    "trex": 0.3142857142857143,
+    "banking77": 0.8183453237410072,
+    "bfcl": 0.7499152429638567,
+    "qa": 0.9893392882493313
+   },
+   "raw": {
+    "trex_deaths": 47.0,
+    "banking77": 10.4,
+    "bfcl": 70.495,
+    "qa": 70.58
+   }
+  },
+  {
+   "system": "stage1_gemma_3m_s0/epoch030.pt",
+   "encoder": "gemma",
+   "composite": 0.6891685088602789,
+   "scores": {
+    "trex": 0.17142857142857143,
+    "banking77": 0.8651079136690647,
+    "bfcl": 0.7399159760914304,
+    "qa": 0.9802215742520489
+   },
+   "raw": {
+    "trex_deaths": 52.0,
+    "banking77": 10.92,
+    "bfcl": 70.01,
+    "qa": 69.93
+   }
+  },
+  {
+   "system": "stage1_gemma_3m_s0/epoch040.pt",
+   "encoder": "gemma",
+   "composite": 0.6804903229519537,
+   "scores": {
+    "trex": 0.17142857142857143,
+    "banking77": 0.8318345323741008,
+    "bfcl": 0.731462987601338,
+    "qa": 0.9872352004038046
+   },
+   "raw": {
+    "trex_deaths": 52.0,
+    "banking77": 10.55,
+    "bfcl": 69.6,
+    "qa": 70.43
+   }
+  },
+  {
+   "system": "stage1_qwen_3m_replay/best_replay.pt",
+   "encoder": "qwen",
+   "composite": 0.6768532947051951,
+   "scores": {
+    "trex": 1.6285714285714286,
+    "banking77": 0.5692446043165468,
+    "bfcl": 0.428392424663885,
+    "qa": 0.7097761498403483
+   },
+   "raw": {
+    "trex_deaths": 1.0,
+    "banking77": 7.63,
+    "bfcl": 54.900000000000006,
+    "qa": 50.65
+   }
+  },
+  {
+   "system": "stage1_gemma_3m_s2/epoch030.pt",
+   "encoder": "gemma",
+   "composite": 0.6699332792548192,
+   "scores": {
+    "trex": 0.2,
+    "banking77": 0.776978417266187,
+    "bfcl": 0.72744266380727,
+    "qa": 0.9753120359458198
+   },
+   "raw": {
+    "trex_deaths": 51.0,
+    "banking77": 9.94,
+    "bfcl": 69.405,
+    "qa": 69.58
+   }
+  },
+  {
+   "system": "stage1_qwen_3m_replay/epoch048.pt",
+   "encoder": "qwen",
+   "composite": 0.6660776637124948,
+   "scores": {
+    "trex": 1.457142857142857,
+    "banking77": 0.5350719424460432,
+    "bfcl": 0.4243721008698166,
+    "qa": 0.7048666115341193
+   },
+   "raw": {
+    "trex_deaths": 7.0,
+    "banking77": 7.25,
+    "bfcl": 54.705,
+    "qa": 50.3
+   }
+  },
+  {
+   "system": "stage1_qwen_3m_replay/epoch040.pt",
+   "encoder": "qwen",
+   "composite": 0.6658498327357991,
+   "scores": {
+    "trex": 1.1714285714285715,
+    "banking77": 0.5143884892086331,
+    "bfcl": 0.4434428675852685,
+    "qa": 0.705567974149295
+   },
+   "raw": {
+    "trex_deaths": 17.0,
+    "banking77": 7.02,
+    "bfcl": 55.629999999999995,
+    "qa": 50.35
+   }
+  },
+  {
+   "system": "stage2q_hn_improve/epoch001.pt",
+   "encoder": "qwen",
+   "composite": 0.6632436297442534,
+   "scores": {
+    "trex": 1.6571428571428573,
+    "banking77": 0.5107913669064749,
+    "bfcl": 0.44292744145782403,
+    "qa": 0.6992557106127147
+   },
+   "raw": {
+    "trex_deaths": 0.0,
+    "banking77": 6.98,
+    "bfcl": 55.605000000000004,
+    "qa": 49.9
+   }
+  },
+  {
+   "system": "stage1_gemma_3m_s1/epoch048.pt",
+   "encoder": "gemma",
+   "composite": 0.6552663569875412,
+   "scores": {
+    "trex": 0.17142857142857143,
+    "banking77": 0.7724820143884893,
+    "bfcl": 0.6899196417292996,
+    "qa": 0.9872352004038046
+   },
+   "raw": {
+    "trex_deaths": 52.0,
+    "banking77": 9.89,
+    "bfcl": 67.58500000000001,
+    "qa": 70.43
+   }
+  },
+  {
+   "system": "stage2q_hn_improve/epoch002.pt",
+   "encoder": "qwen",
+   "composite": 0.6544799690096934,
+   "scores": {
+    "trex": 1.6571428571428573,
+    "banking77": 0.4694244604316547,
+    "bfcl": 0.44292744145782403,
+    "qa": 0.705567974149295
+   },
+   "raw": {
+    "trex_deaths": 0.0,
+    "banking77": 6.52,
+    "bfcl": 55.605000000000004,
+    "qa": 50.35
+   }
+  },
+  {
+   "system": "stage2q_hn_improve/epoch003.pt",
+   "encoder": "qwen",
+   "composite": 0.6504561555305008,
+   "scores": {
+    "trex": 1.6571428571428573,
+    "banking77": 0.4496402877697842,
+    "bfcl": 0.4494218106636266,
+    "qa": 0.7027625236885926
+   },
+   "raw": {
+    "trex_deaths": 0.0,
+    "banking77": 6.3,
+    "bfcl": 55.92,
+    "qa": 50.15
+   }
+  },
+  {
+   "system": "stage1_qwen_3m_s0/best_replay.pt",
+   "encoder": "qwen",
+   "composite": 0.6493707503204462,
+   "scores": {
+    "trex": 0.8857142857142857,
+    "banking77": 0.5044964028776979,
+    "bfcl": 0.5059125142315599,
+    "qa": 0.7013597984582415
+   },
+   "raw": {
+    "trex_deaths": 27.0,
+    "banking77": 6.91,
+    "bfcl": 58.66,
+    "qa": 50.05
+   }
+  },
+  {
+   "system": "stage1_qwen_3m_s2/epoch048.pt",
+   "encoder": "qwen",
+   "composite": 0.6433612057488998,
+   "scores": {
+    "trex": 0.5714285714285714,
+    "banking77": 0.7347122302158274,
+    "bfcl": 0.5300344569959695,
+    "qa": 0.7372695643552307
+   },
+   "raw": {
+    "trex_deaths": 38.0,
+    "banking77": 9.47,
+    "bfcl": 59.83,
+    "qa": 52.61
+   }
+  },
+  {
+   "system": "stage2q_hn_improve/epoch004.pt",
+   "encoder": "qwen",
+   "composite": 0.641233568194087,
+   "scores": {
+    "trex": 1.6571428571428573,
+    "banking77": 0.4406474820143885,
+    "bfcl": 0.42643380537959535,
+    "qa": 0.6978529853823636
+   },
+   "raw": {
+    "trex_deaths": 0.0,
+    "banking77": 6.2,
+    "bfcl": 54.80500000000001,
+    "qa": 49.8
+   }
+  },
+  {
+   "system": "stage1_qwen_3m_s0/epoch020.pt",
+   "encoder": "qwen",
+   "composite": 0.6386921198483779,
+   "scores": {
+    "trex": 0.9142857142857143,
+    "banking77": 0.49280575539568355,
+    "bfcl": 0.4759147136142814,
+    "qa": 0.6717622960978323
+   },
+   "raw": {
+    "trex_deaths": 26.0,
+    "banking77": 6.78,
+    "bfcl": 57.205,
+    "qa": 47.94
+   }
+  },
+  {
+   "system": "stage1_qwen_1m_s0/best_replay.pt",
+   "encoder": "qwen",
+   "composite": 0.6349034443640709,
+   "scores": {
+    "trex": 1.6285714285714286,
+    "banking77": 0.4217625899280576,
+    "bfcl": 0.47849184425150465,
+    "qa": 0.6393593432767211
+   },
+   "raw": {
+    "trex_deaths": 1.0,
+    "banking77": 5.99,
+    "bfcl": 57.33,
+    "qa": 45.63
+   }
+  },
+  {
+   "system": "stage1_qwen_3m_s0/epoch010.pt",
+   "encoder": "qwen",
+   "composite": 0.6348210719541424,
+   "scores": {
+    "trex": 1.1142857142857143,
+    "banking77": 0.4217625899280576,
+    "bfcl": 0.4774609919966154,
+    "qa": 0.6400607058918966
+   },
+   "raw": {
+    "trex_deaths": 19.0,
+    "banking77": 5.99,
+    "bfcl": 57.28,
+    "qa": 45.68
+   }
+  },
+  {
+   "system": "stage2q_hn_improve/epoch006.pt",
+   "encoder": "qwen",
+   "composite": 0.6318136994574916,
+   "scores": {
+    "trex": 1.6571428571428573,
+    "banking77": 0.406474820143885,
+    "bfcl": 0.42643380537959535,
+    "qa": 0.6943461723064858
+   },
+   "raw": {
+    "trex_deaths": 0.0,
+    "banking77": 5.82,
+    "bfcl": 54.80500000000001,
+    "qa": 49.55
+   }
+  },
+  {
+   "system": "stage1_gemma_3m_s1/epoch040.pt",
+   "encoder": "gemma",
+   "composite": 0.6293108712134247,
+   "scores": {
+    "trex": 0.11428571428571428,
+    "banking77": 0.7437050359712231,
+    "bfcl": 0.6839406986509416,
+    "qa": 0.9753120359458198
+   },
+   "raw": {
+    "trex_deaths": 54.0,
+    "banking77": 9.57,
+    "bfcl": 67.295,
+    "qa": 69.58
+   }
+  },
+  {
+   "system": "stage2q_hn_improve/epoch005.pt",
+   "encoder": "qwen",
+   "composite": 0.6253882846320435,
+   "scores": {
+    "trex": 1.6571428571428573,
+    "banking77": 0.40287769784172667,
+    "bfcl": 0.40994016930136634,
+    "qa": 0.6887352713850812
+   },
+   "raw": {
+    "trex_deaths": 0.0,
+    "banking77": 5.78,
+    "bfcl": 54.004999999999995,
+    "qa": 49.15
+   }
+  },
+  {
+   "system": "stage1_qwen_1m_s0/epoch132.pt",
+   "encoder": "qwen",
+   "composite": 0.6245662492807271,
+   "scores": {
+    "trex": 0.9714285714285714,
+    "banking77": 0.41636690647482016,
+    "bfcl": 0.47251290117314687,
+    "qa": 0.6379566180463698
+   },
+   "raw": {
+    "trex_deaths": 24.0,
+    "banking77": 5.93,
+    "bfcl": 57.040000000000006,
+    "qa": 45.53
+   }
+  },
+  {
+   "system": "stage1_qwen_1m_s1/epoch064.pt",
+   "encoder": "qwen",
+   "composite": 0.6243583218042295,
+   "scores": {
+    "trex": 0.9142857142857143,
+    "banking77": 0.47482014388489213,
+    "bfcl": 0.4590087366340971,
+    "qa": 0.6493186924122142
+   },
+   "raw": {
+    "trex_deaths": 26.0,
+    "banking77": 6.58,
+    "bfcl": 56.385000000000005,
+    "qa": 46.34
+   }
+  },
+  {
+   "system": "stage1_qwen_1m_s1/epoch048.pt",
+   "encoder": "qwen",
+   "composite": 0.6222433373993237,
+   "scores": {
+    "trex": 0.9142857142857143,
+    "banking77": 0.45683453237410077,
+    "bfcl": 0.474986946584881,
+    "qa": 0.6428661563525989
+   },
+   "raw": {
+    "trex_deaths": 26.0,
+    "banking77": 6.38,
+    "bfcl": 57.16,
+    "qa": 45.88
+   }
+  },
+  {
+   "system": "stage1_qwen_1m_s1/epoch072.pt",
+   "encoder": "qwen",
+   "composite": 0.6219025999008378,
+   "scores": {
+    "trex": 0.9142857142857143,
+    "banking77": 0.4595323741007195,
+    "bfcl": 0.4695234296339677,
+    "qa": 0.6442688815829499
+   },
+   "raw": {
+    "trex_deaths": 26.0,
+    "banking77": 6.41,
+    "bfcl": 56.894999999999996,
+    "qa": 45.98
+   }
+  },
+  {
+   "system": "stage1_qwen_1m_s1/epoch144.pt",
+   "encoder": "qwen",
+   "composite": 0.6195843947935115,
+   "scores": {
+    "trex": 0.9142857142857143,
+    "banking77": 0.4658273381294965,
+    "bfcl": 0.45746245825176307,
+    "qa": 0.6407620685070721
+   },
+   "raw": {
+    "trex_deaths": 26.0,
+    "banking77": 6.48,
+    "bfcl": 56.31,
+    "qa": 45.73
+   }
+  },
+  {
+   "system": "stage1_qwen_1m_s1/epoch060.pt",
+   "encoder": "qwen",
+   "composite": 0.6183051057945143,
+   "scores": {
+    "trex": 0.9142857142857143,
+    "banking77": 0.45233812949640295,
+    "bfcl": 0.4630290604281652,
+    "qa": 0.6435675189677744
+   },
+   "raw": {
+    "trex_deaths": 26.0,
+    "banking77": 6.33,
+    "bfcl": 56.58,
+    "qa": 45.93
+   }
+  },
+  {
+   "system": "stage1_qwen_3m/epoch030.pt",
+   "encoder": "qwen",
+   "composite": 0.6176766876696678,
+   "scores": {
+    "trex": 0.6857142857142857,
+    "banking77": 0.6366906474820145,
+    "bfcl": 0.45746245825176307,
+    "qa": 0.6908393592306079
+   },
+   "raw": {
+    "trex_deaths": 34.0,
+    "banking77": 8.38,
+    "bfcl": 56.31,
+    "qa": 49.3
+   }
+  },
+  {
+   "system": "stage1_gemma_3m_s1/best_replay.pt",
+   "encoder": "gemma",
+   "composite": 0.6034412008215528,
+   "scores": {
+    "trex": 0.17142857142857143,
+    "banking77": 0.623201438848921,
+    "bfcl": 0.6839406986509416,
+    "qa": 0.9351940943577771
+   },
+   "raw": {
+    "trex_deaths": 52.0,
+    "banking77": 8.23,
+    "bfcl": 67.295,
+    "qa": 66.72
+   }
+  },
+  {
+   "system": "stage1_qwen_1m_s0/epoch144.pt",
+   "encoder": "qwen",
+   "composite": 0.5954906604618624,
+   "scores": {
+    "trex": 0.8285714285714286,
+    "banking77": 0.439748201438849,
+    "bfcl": 0.47849184425150465,
+    "qa": 0.6351511675856675
+   },
+   "raw": {
+    "trex_deaths": 29.0,
+    "banking77": 6.19,
+    "bfcl": 57.33,
+    "qa": 45.33
+   }
+  },
+  {
+   "system": "stage1_gemma_3m_s1/epoch008.pt",
+   "encoder": "gemma",
+   "composite": 0.5951405683224359,
+   "scores": {
+    "trex": 0.11428571428571428,
+    "banking77": 0.6492805755395684,
+    "bfcl": 0.6719828124942258,
+    "qa": 0.9450131709702352
+   },
+   "raw": {
+    "trex_deaths": 54.0,
+    "banking77": 8.52,
+    "bfcl": 66.715,
+    "qa": 67.42
+   }
+  },
+  {
+   "system": "stage1_qwen_3m_s2/epoch020.pt",
+   "encoder": "qwen",
+   "composite": 0.5924325698944723,
+   "scores": {
+    "trex": 0.5142857142857142,
+    "banking77": 0.6807553956834532,
+    "bfcl": 0.4959132473591337,
+    "qa": 0.678775922249588
+   },
+   "raw": {
+    "trex_deaths": 40.0,
+    "banking77": 8.87,
+    "bfcl": 58.175,
+    "qa": 48.44
+   }
+  },
+  {
+   "system": "stage1_qwen_1m_s0/epoch120.pt",
+   "encoder": "qwen",
+   "composite": 0.5810251810351412,
+   "scores": {
+    "trex": 0.8,
+    "banking77": 0.4109712230215828,
+    "bfcl": 0.4744715204574365,
+    "qa": 0.6386579806615453
+   },
+   "raw": {
+    "trex_deaths": 30.0,
+    "banking77": 5.87,
+    "bfcl": 57.135000000000005,
+    "qa": 45.58
+   }
+  },
+  {
+   "system": "stage1_qwen_3m/epoch020.pt",
+   "encoder": "qwen",
+   "composite": 0.5724534921712426,
+   "scores": {
+    "trex": 0.6,
+    "banking77": 0.5503597122302158,
+    "bfcl": 0.46137969682034236,
+    "qa": 0.6780745596344125
+   },
+   "raw": {
+    "trex_deaths": 37.0,
+    "banking77": 7.42,
+    "bfcl": 56.5,
+    "qa": 48.39
+   }
+  },
+  {
+   "system": "stage1_qwen_10m/epoch010.pt",
+   "encoder": "qwen",
+   "composite": 0.563362892264865,
+   "scores": {
+    "trex": 0.34285714285714286,
+    "banking77": 0.6447841726618706,
+    "bfcl": 0.5003459120551578,
+    "qa": 0.7654643414852887
+   },
+   "raw": {
+    "trex_deaths": 46.0,
+    "banking77": 8.47,
+    "bfcl": 58.39,
+    "qa": 54.62
+   }
+  },
+  {
+   "system": "stage1_qwen_1m_s0/epoch096.pt",
+   "encoder": "qwen",
+   "composite": 0.5587451451452912,
+   "scores": {
+    "trex": 0.7428571428571429,
+    "banking77": 0.38758992805755405,
+    "bfcl": 0.45591617986942906,
+    "qa": 0.6486173297970385
+   },
+   "raw": {
+    "trex_deaths": 32.0,
+    "banking77": 5.61,
+    "bfcl": 56.235,
+    "qa": 46.29
+   }
+  },
+  {
+   "system": "stage1_qwen_3m_s1/epoch048.pt",
+   "encoder": "qwen",
+   "composite": 0.552702992227325,
+   "scores": {
+    "trex": 0.42857142857142855,
+    "banking77": 0.5431654676258993,
+    "bfcl": 0.5095204971236724,
+    "qa": 0.7295545755882995
+   },
+   "raw": {
+    "trex_deaths": 43.0,
+    "banking77": 7.34,
+    "bfcl": 58.834999999999994,
+    "qa": 52.06
+   }
+  },
+  {
+   "system": "stage1_qwen_10m/epoch006.pt",
+   "encoder": "qwen",
+   "composite": 0.546365897816677,
+   "scores": {
+    "trex": 0.34285714285714286,
+    "banking77": 0.6169064748201439,
+    "bfcl": 0.4863263213886635,
+    "qa": 0.7393736522007575
+   },
+   "raw": {
+    "trex_deaths": 46.0,
+    "banking77": 8.16,
+    "bfcl": 57.71000000000001,
+    "qa": 52.76
+   }
+  },
+  {
+   "system": "stage1_qwen_1m_s2/epoch096.pt",
+   "encoder": "qwen",
+   "composite": 0.5384663442375991,
+   "scores": {
+    "trex": 0.6,
+    "banking77": 0.44424460431654683,
+    "bfcl": 0.4779764181240599,
+    "qa": 0.6316443545097896
+   },
+   "raw": {
+    "trex_deaths": 37.0,
+    "banking77": 6.24,
+    "bfcl": 57.30499999999999,
+    "qa": 45.08
+   }
+  },
+  {
+   "system": "stage1_qwen_3m_replay/epoch030.pt",
+   "encoder": "qwen",
+   "composite": 0.5371653676918939,
+   "scores": {
+    "trex": 0.45714285714285713,
+    "banking77": 0.5395683453237411,
+    "bfcl": 0.46251363430072073,
+    "qa": 0.6894366340002568
+   },
+   "raw": {
+    "trex_deaths": 42.0,
+    "banking77": 7.3,
+    "bfcl": 56.55500000000001,
+    "qa": 49.2
+   }
+  },
+  {
+   "system": "stage1_qwen_10m/epoch003.pt",
+   "encoder": "qwen",
+   "composite": 0.5354109351602695,
+   "scores": {
+    "trex": 0.3142857142857143,
+    "banking77": 0.6169064748201439,
+    "bfcl": 0.5013767643100471,
+    "qa": 0.7090747872251728
+   },
+   "raw": {
+    "trex_deaths": 47.0,
+    "banking77": 8.16,
+    "bfcl": 58.44,
+    "qa": 50.6
+   }
+  },
+  {
+   "system": "stage1_qwen_10m_s2/epoch003.pt",
+   "encoder": "qwen",
+   "composite": 0.5341120947221025,
+   "scores": {
+    "trex": 0.3142857142857143,
+    "banking77": 0.5935251798561152,
+    "bfcl": 0.508901985770739,
+    "qa": 0.7197354989758414
+   },
+   "raw": {
+    "trex_deaths": 47.0,
+    "banking77": 7.9,
+    "bfcl": 58.805,
+    "qa": 51.36
+   }
+  },
+  {
+   "system": "stage1_qwen_10m/epoch007.pt",
+   "encoder": "qwen",
+   "composite": 0.5322892677610729,
+   "scores": {
+    "trex": 0.2857142857142857,
+    "banking77": 0.6088129496402879,
+    "bfcl": 0.49034664518273163,
+    "qa": 0.7442831905069864
+   },
+   "raw": {
+    "trex_deaths": 48.0,
+    "banking77": 8.07,
+    "bfcl": 57.905,
+    "qa": 53.11
+   }
+  },
+  {
+   "system": "stage1_qwen_10m/epoch009.pt",
+   "encoder": "qwen",
+   "composite": 0.5301085233929563,
+   "scores": {
+    "trex": 0.22857142857142856,
+    "banking77": 0.6456834532374102,
+    "bfcl": 0.49488239510424453,
+    "qa": 0.7512968166587422
+   },
+   "raw": {
+    "trex_deaths": 50.0,
+    "banking77": 8.48,
+    "bfcl": 58.125,
+    "qa": 53.61
+   }
+  },
+  {
+   "system": "stage1_qwen_3m_s1/epoch040.pt",
+   "encoder": "qwen",
+   "composite": 0.526920894019144,
+   "scores": {
+    "trex": 0.34285714285714286,
+    "banking77": 0.5746402877697843,
+    "bfcl": 0.4790072703789494,
+    "qa": 0.7111788750706995
+   },
+   "raw": {
+    "trex_deaths": 46.0,
+    "banking77": 7.69,
+    "bfcl": 57.355000000000004,
+    "qa": 50.75
+   }
+  },
+  {
+   "system": "stage1_qwen_3m_s1/epoch030.pt",
+   "encoder": "qwen",
+   "composite": 0.5264477061691232,
+   "scores": {
+    "trex": 0.37142857142857144,
+    "banking77": 0.5827338129496403,
+    "bfcl": 0.44746319137933693,
+    "qa": 0.7041652489189438
+   },
+   "raw": {
+    "trex_deaths": 45.0,
+    "banking77": 7.78,
+    "bfcl": 55.825,
+    "qa": 50.25
+   }
+  },
+  {
+   "system": "stage1_qwen_3m_s0/epoch048.pt",
+   "encoder": "qwen",
+   "composite": 0.5246569437584521,
+   "scores": {
+    "trex": 0.3142857142857143,
+    "banking77": 0.5449640287769785,
+    "bfcl": 0.5289005195155915,
+    "qa": 0.7104775124555239
+   },
+   "raw": {
+    "trex_deaths": 47.0,
+    "banking77": 7.36,
+    "bfcl": 59.775000000000006,
+    "qa": 50.7
+   }
+  },
+  {
+   "system": "stage1_qwen_1m_s2/epoch100.pt",
+   "encoder": "qwen",
+   "composite": 0.5223012552020948,
+   "scores": {
+    "trex": 0.5428571428571428,
+    "banking77": 0.43794964028776984,
+    "bfcl": 0.4879756849964862,
+    "qa": 0.6204225526669805
+   },
+   "raw": {
+    "trex_deaths": 39.0,
+    "banking77": 6.17,
+    "bfcl": 57.79,
+    "qa": 44.28
+   }
+  },
+  {
+   "system": "stage1_qwen_1m_s2/epoch108.pt",
+   "encoder": "qwen",
+   "composite": 0.5220545507002498,
+   "scores": {
+    "trex": 0.5428571428571428,
+    "banking77": 0.4478417266187051,
+    "bfcl": 0.4644722535850104,
+    "qa": 0.6330470797401409
+   },
+   "raw": {
+    "trex_deaths": 39.0,
+    "banking77": 6.28,
+    "bfcl": 56.650000000000006,
+    "qa": 45.18
+   }
+  },
+  {
+   "system": "stage1_qwen_10m/epoch004.pt",
+   "encoder": "qwen",
+   "composite": 0.5210009338151832,
+   "scores": {
+    "trex": 0.2571428571428571,
+    "banking77": 0.6178057553956835,
+    "bfcl": 0.4823059975945951,
+    "qa": 0.7267491251275972
+   },
+   "raw": {
+    "trex_deaths": 49.0,
+    "banking77": 8.17,
+    "bfcl": 57.515,
+    "qa": 51.86
+   }
+  },
+  {
+   "system": "stage1_qwen_10m_s1/epoch007.pt",
+   "encoder": "qwen",
+   "composite": 0.5207594045882441,
+   "scores": {
+    "trex": 0.2571428571428571,
+    "banking77": 0.5890287769784173,
+    "bfcl": 0.5129223095648072,
+    "qa": 0.7239436746668948
+   },
+   "raw": {
+    "trex_deaths": 49.0,
+    "banking77": 7.85,
+    "bfcl": 59.0,
+    "qa": 51.66
+   }
+  },
+  {
+   "system": "stage2q_hn_rescue/epoch004.pt",
+   "encoder": "qwen",
+   "composite": 0.519054773689585,
+   "scores": {
+    "trex": 0.42857142857142855,
+    "banking77": 0.466726618705036,
+    "bfcl": 0.4844707873298627,
+    "qa": 0.6964502601520125
+   },
+   "raw": {
+    "trex_deaths": 43.0,
+    "banking77": 6.49,
+    "bfcl": 57.620000000000005,
+    "qa": 49.7
+   }
+  },
+  {
+   "system": "stage1_qwen_1m_s2/epoch132.pt",
+   "encoder": "qwen",
+   "composite": 0.5175156093355188,
+   "scores": {
+    "trex": 0.5142857142857142,
+    "banking77": 0.45863309352517995,
+    "bfcl": 0.47251290117314687,
+    "qa": 0.6246307283580339
+   },
+   "raw": {
+    "trex_deaths": 40.0,
+    "banking77": 6.4,
+    "bfcl": 57.040000000000006,
+    "qa": 44.58
+   }
+  },
+  {
+   "system": "stage1_qwen_1m_s2/epoch144.pt",
+   "encoder": "qwen",
+   "composite": 0.5144030017745953,
+   "scores": {
+    "trex": 0.5142857142857142,
+    "banking77": 0.4352517985611511,
+    "bfcl": 0.47643013974172616,
+    "qa": 0.6316443545097896
+   },
+   "raw": {
+    "trex_deaths": 40.0,
+    "banking77": 6.14,
+    "bfcl": 57.230000000000004,
+    "qa": 45.08
+   }
+  },
+  {
+   "system": "stage1_qwen_10m_s1/epoch006.pt",
+   "encoder": "qwen",
+   "composite": 0.5141675636189211,
+   "scores": {
+    "trex": 0.2571428571428571,
+    "banking77": 0.558453237410072,
+    "bfcl": 0.5129223095648072,
+    "qa": 0.7281518503579484
+   },
+   "raw": {
+    "trex_deaths": 49.0,
+    "banking77": 7.51,
+    "bfcl": 59.0,
+    "qa": 51.96
+   }
+  },
+  {
+   "system": "stage2q_hn_rescue/epoch003.pt",
+   "encoder": "qwen",
+   "composite": 0.5132568998019043,
+   "scores": {
+    "trex": 0.4,
+    "banking77": 0.4901079136690648,
+    "bfcl": 0.47137896369276855,
+    "qa": 0.6915407218457835
+   },
+   "raw": {
+    "trex_deaths": 44.0,
+    "banking77": 6.75,
+    "bfcl": 56.985,
+    "qa": 49.35
+   }
+  },
+  {
+   "system": "stage1_qwen_10m/epoch005.pt",
+   "encoder": "qwen",
+   "composite": 0.5101612416886944,
+   "scores": {
+    "trex": 0.17142857142857143,
+    "banking77": 0.6366906474820145,
+    "bfcl": 0.49034664518273163,
+    "qa": 0.7421791026614598
+   },
+   "raw": {
+    "trex_deaths": 52.0,
+    "banking77": 8.38,
+    "bfcl": 57.905,
+    "qa": 52.96
+   }
+  },
+  {
+   "system": "stage1_qwen_10m_s2/epoch006.pt",
+   "encoder": "qwen",
+   "composite": 0.5097165473734054,
+   "scores": {
+    "trex": 0.17142857142857143,
+    "banking77": 0.5881294964028777,
+    "bfcl": 0.5329208433096595,
+    "qa": 0.7463872783525132
+   },
+   "raw": {
+    "trex_deaths": 52.0,
+    "banking77": 7.84,
+    "bfcl": 59.97,
+    "qa": 53.26
+   }
+  },
+  {
+   "system": "stage1_qwen_10m_s2/epoch015.pt",
+   "encoder": "qwen",
+   "composite": 0.5063155712903525,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.716726618705036,
+    "bfcl": 0.5304467978979253,
+    "qa": 0.778088868558449
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 9.27,
+    "bfcl": 59.85,
+    "qa": 55.52
+   }
+  },
+  {
+   "system": "stage1_qwen_10m_s1/epoch003.pt",
+   "encoder": "qwen",
+   "composite": 0.5026762809187113,
+   "scores": {
+    "trex": 0.3142857142857143,
+    "banking77": 0.5143884892086331,
+    "bfcl": 0.4918929235650655,
+    "qa": 0.6901379966154324
+   },
+   "raw": {
+    "trex_deaths": 47.0,
+    "banking77": 7.02,
+    "bfcl": 57.98,
+    "qa": 49.25
+   }
+  },
+  {
+   "system": "stage1_qwen_10m_s2/epoch005.pt",
+   "encoder": "qwen",
+   "composite": 0.5025532957443246,
+   "scores": {
+    "trex": 0.17142857142857143,
+    "banking77": 0.577338129496403,
+    "bfcl": 0.5283850933881467,
+    "qa": 0.7330613886641774
+   },
+   "raw": {
+    "trex_deaths": 52.0,
+    "banking77": 7.72,
+    "bfcl": 59.75,
+    "qa": 52.31
+   }
+  },
+  {
+   "system": "stage2q_hn_rescue/epoch002.pt",
+   "encoder": "qwen",
+   "composite": 0.5024856832034564,
+   "scores": {
+    "trex": 0.3142857142857143,
+    "banking77": 0.5053956834532375,
+    "bfcl": 0.49240834969251024,
+    "qa": 0.6978529853823636
+   },
+   "raw": {
+    "trex_deaths": 47.0,
+    "banking77": 6.92,
+    "bfcl": 58.005,
+    "qa": 49.8
+   }
+  },
+  {
+   "system": "stage1_qwen_3m_s1/epoch020.pt",
+   "encoder": "qwen",
+   "composite": 0.5014680893025686,
+   "scores": {
+    "trex": 0.2857142857142857,
+    "banking77": 0.598021582733813,
+    "bfcl": 0.4355053052226211,
+    "qa": 0.6866311835395544
+   },
+   "raw": {
+    "trex_deaths": 48.0,
+    "banking77": 7.95,
+    "bfcl": 55.245000000000005,
+    "qa": 49.0
+   }
+  },
+  {
+   "system": "stage1_qwen_10m_s1/epoch005.pt",
+   "encoder": "qwen",
+   "composite": 0.5007991171650069,
+   "scores": {
+    "trex": 0.2571428571428571,
+    "banking77": 0.5314748201438849,
+    "bfcl": 0.49849037799635715,
+    "qa": 0.7160884133769285
+   },
+   "raw": {
+    "trex_deaths": 49.0,
+    "banking77": 7.21,
+    "bfcl": 58.300000000000004,
+    "qa": 51.1
+   }
+  },
+  {
+   "system": "stage1_qwen_10m_s2/epoch010.pt",
+   "encoder": "qwen",
+   "composite": 0.49989658512976,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.6978417266187051,
+    "bfcl": 0.5383843602605728,
+    "qa": 0.763360253639762
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 9.06,
+    "bfcl": 60.235,
+    "qa": 54.47
+   }
+  },
+  {
+   "system": "stage1_qwen_1m_s0/epoch100.pt",
+   "encoder": "qwen",
+   "composite": 0.4993529991667952,
+   "scores": {
+    "trex": 0.4857142857142857,
+    "banking77": 0.40557553956834536,
+    "bfcl": 0.45540075374198447,
+    "qa": 0.6507214176425652
+   },
+   "raw": {
+    "trex_deaths": 41.0,
+    "banking77": 5.81,
+    "bfcl": 56.21,
+    "qa": 46.44
+   }
+  },
+  {
+   "system": "stage1_qwen_3m/epoch040.pt",
+   "encoder": "qwen",
+   "composite": 0.4958305310262627,
+   "scores": {
+    "trex": 0.17142857142857143,
+    "banking77": 0.6528776978417268,
+    "bfcl": 0.44292744145782403,
+    "qa": 0.7160884133769285
+   },
+   "raw": {
+    "trex_deaths": 52.0,
+    "banking77": 8.56,
+    "bfcl": 55.605000000000004,
+    "qa": 51.1
+   }
+  },
+  {
+   "system": "stage1_qwen_6m/epoch006.pt",
+   "encoder": "qwen",
+   "composite": 0.4955257389929264,
+   "scores": {
+    "trex": 0.3142857142857143,
+    "banking77": 0.47931654676258995,
+    "bfcl": 0.4603488445654531,
+    "qa": 0.7281518503579484
+   },
+   "raw": {
+    "trex_deaths": 47.0,
+    "banking77": 6.63,
+    "bfcl": 56.45,
+    "qa": 51.96
+   }
+  },
+  {
+   "system": "stage1_qwen_10m/epoch011.pt",
+   "encoder": "qwen",
+   "composite": 0.49313310191637205,
+   "scores": {
+    "trex": 0.05714285714285714,
+    "banking77": 0.6618705035971224,
+    "bfcl": 0.49436696897680005,
+    "qa": 0.7591520779487086
+   },
+   "raw": {
+    "trex_deaths": 56.0,
+    "banking77": 8.66,
+    "bfcl": 58.10000000000001,
+    "qa": 54.17
+   }
+  },
+  {
+   "system": "stage1_qwen_10m/epoch015.pt",
+   "encoder": "qwen",
+   "composite": 0.4930059366045081,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.6681654676258993,
+    "bfcl": 0.5208598719274549,
+    "qa": 0.782998406864678
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 8.73,
+    "bfcl": 59.385000000000005,
+    "qa": 55.87
+   }
+  },
+  {
+   "system": "stage1_qwen_10m/epoch013.pt",
+   "encoder": "qwen",
+   "composite": 0.4919005391513101,
+   "scores": {
+    "trex": 0.02857142857142857,
+    "banking77": 0.6681654676258993,
+    "bfcl": 0.49838729277086813,
+    "qa": 0.7724779676370445
+   },
+   "raw": {
+    "trex_deaths": 57.0,
+    "banking77": 8.73,
+    "bfcl": 58.295,
+    "qa": 55.12
+   }
+  },
+  {
+   "system": "stage1_qwen_10m/epoch014.pt",
+   "encoder": "qwen",
+   "composite": 0.4898844145336658,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.6717625899280576,
+    "bfcl": 0.5082834744178055,
+    "qa": 0.7794915937888002
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 8.77,
+    "bfcl": 58.775000000000006,
+    "qa": 55.62
+   }
+  },
+  {
+   "system": "stage1_qwen_10m/epoch008.pt",
+   "encoder": "qwen",
+   "composite": 0.4867140926944232,
+   "scores": {
+    "trex": 0.08571428571428572,
+    "banking77": 0.6223021582733814,
+    "bfcl": 0.486841747516108,
+    "qa": 0.7519981792739177
+   },
+   "raw": {
+    "trex_deaths": 55.0,
+    "banking77": 8.22,
+    "bfcl": 57.735,
+    "qa": 53.66
+   }
+  },
+  {
+   "system": "stage1_qwen_10m_s1/epoch004.pt",
+   "encoder": "qwen",
+   "composite": 0.4839469877736993,
+   "scores": {
+    "trex": 0.22857142857142856,
+    "banking77": 0.525179856115108,
+    "bfcl": 0.4813782305651947,
+    "qa": 0.700658435843066
+   },
+   "raw": {
+    "trex_deaths": 50.0,
+    "banking77": 7.14,
+    "bfcl": 57.47,
+    "qa": 50.0
+   }
+  },
+  {
+   "system": "stage1_qwen_3m/epoch010.pt",
+   "encoder": "qwen",
+   "composite": 0.48289290842513805,
+   "scores": {
+    "trex": 0.3142857142857143,
+    "banking77": 0.47661870503597126,
+    "bfcl": 0.46890491828103426,
+    "qa": 0.6717622960978323
+   },
+   "raw": {
+    "trex_deaths": 47.0,
+    "banking77": 6.6,
+    "bfcl": 56.865,
+    "qa": 47.94
+   }
+  },
+  {
+   "system": "stage1_qwen_6m/epoch005.pt",
+   "encoder": "qwen",
+   "composite": 0.4787253152939241,
+   "scores": {
+    "trex": 0.22857142857142856,
+    "banking77": 0.4910071942446044,
+    "bfcl": 0.47137896369276855,
+    "qa": 0.7239436746668948
+   },
+   "raw": {
+    "trex_deaths": 50.0,
+    "banking77": 6.76,
+    "bfcl": 56.985,
+    "qa": 51.66
+   }
+  },
+  {
+   "system": "stage1_qwen_10m/epoch012.pt",
+   "encoder": "qwen",
+   "composite": 0.47523369422289835,
+   "scores": {
+    "trex": -0.02857142857142857,
+    "banking77": 0.664568345323741,
+    "bfcl": 0.4758116283887926,
+    "qa": 0.7605548031790598
+   },
+   "raw": {
+    "trex_deaths": 59.0,
+    "banking77": 8.69,
+    "bfcl": 57.2,
+    "qa": 54.27
+   }
+  },
+  {
+   "system": "stage1_qwen_6m/epoch024.pt",
+   "encoder": "qwen",
+   "composite": 0.47335276518617797,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.5971223021582734,
+    "bfcl": 0.5189012526431651,
+    "qa": 0.7773875059432734
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 7.94,
+    "bfcl": 59.29,
+    "qa": 55.47
+   }
+  },
+  {
+   "system": "stage1_qwen_6m_s2/epoch024.pt",
+   "encoder": "qwen",
+   "composite": 0.4702169492286844,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.631294964028777,
+    "bfcl": 0.4679771512516337,
+    "qa": 0.7815956816343269
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 8.32,
+    "bfcl": 56.81999999999999,
+    "qa": 55.77
+   }
+  },
+  {
+   "system": "stage1_qwen_3m_replay/epoch020.pt",
+   "encoder": "qwen",
+   "composite": 0.4683885913792056,
+   "scores": {
+    "trex": 0.22857142857142856,
+    "banking77": 0.47841726618705044,
+    "bfcl": 0.48849111112393084,
+    "qa": 0.6780745596344125
+   },
+   "raw": {
+    "trex_deaths": 50.0,
+    "banking77": 6.62,
+    "bfcl": 57.815,
+    "qa": 48.39
+   }
+  },
+  {
+   "system": "stage1_qwen_6m_s2/epoch020.pt",
+   "encoder": "qwen",
+   "composite": 0.46126112718484097,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.6151079136690648,
+    "bfcl": 0.4644722535850104,
+    "qa": 0.7654643414852887
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 8.14,
+    "bfcl": 56.650000000000006,
+    "qa": 54.62
+   }
+  },
+  {
+   "system": "stage1_qwen_10m_s1/epoch015.pt",
+   "encoder": "qwen",
+   "composite": 0.4591693210215567,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.5818345323741008,
+    "bfcl": 0.4879756849964862,
+    "qa": 0.7668670667156399
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 7.77,
+    "bfcl": 57.79,
+    "qa": 54.72
+   }
+  },
+  {
+   "system": "stage2q_hn_rescue/epoch006.pt",
+   "encoder": "qwen",
+   "composite": 0.4590958141221849,
+   "scores": {
+    "trex": 0.2,
+    "banking77": 0.4559352517985612,
+    "bfcl": 0.48189365669263934,
+    "qa": 0.6985543479975392
+   },
+   "raw": {
+    "trex_deaths": 51.0,
+    "banking77": 6.37,
+    "bfcl": 57.495,
+    "qa": 49.85
+   }
+  },
+  {
+   "system": "stage1_qwen_6m_s1/epoch023.pt",
+   "encoder": "qwen",
+   "composite": 0.4590062872506039,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.5215827338129496,
+    "bfcl": 0.5552903372407573,
+    "qa": 0.7591520779487086
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 7.1,
+    "bfcl": 61.055,
+    "qa": 54.17
+   }
+  },
+  {
+   "system": "stage1_qwen_6m_s2/epoch023.pt",
+   "encoder": "qwen",
+   "composite": 0.4588866927781237,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.6142086330935254,
+    "bfcl": 0.45797788437920756,
+    "qa": 0.763360253639762
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 8.13,
+    "bfcl": 56.334999999999994,
+    "qa": 54.47
+   }
+  },
+  {
+   "system": "stage1_qwen_3m/latest.pt",
+   "encoder": "qwen",
+   "composite": 0.4567168548895926,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.6330935251798562,
+    "bfcl": 0.48189365669263934,
+    "qa": 0.711880237685875
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 8.34,
+    "bfcl": 57.495,
+    "qa": 50.8
+   }
+  },
+  {
+   "system": "stage1_qwen_6m_s1/epoch019.pt",
+   "encoder": "qwen",
+   "composite": 0.45479123966751295,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.5341726618705037,
+    "bfcl": 0.549826820289844,
+    "qa": 0.7351654765097041
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 7.24,
+    "bfcl": 60.79,
+    "qa": 52.46
+   }
+  },
+  {
+   "system": "stage1_qwen_6m_s2/epoch021.pt",
+   "encoder": "qwen",
+   "composite": 0.4547429172880491,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.6088129496402879,
+    "bfcl": 0.45591617986942906,
+    "qa": 0.7542425396424796
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 8.07,
+    "bfcl": 56.235,
+    "qa": 53.82
+   }
+  },
+  {
+   "system": "stage1_qwen_6m_s1/epoch020.pt",
+   "encoder": "qwen",
+   "composite": 0.451889861048379,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.5107913669064749,
+    "bfcl": 0.5552903372407573,
+    "qa": 0.7414777400462841
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 6.98,
+    "bfcl": 61.055,
+    "qa": 52.91
+   }
+  },
+  {
+   "system": "stage1_qwen_3m_s2/epoch010.pt",
+   "encoder": "qwen",
+   "composite": 0.4502153949126453,
+   "scores": {
+    "trex": -0.02857142857142857,
+    "banking77": 0.6663669064748203,
+    "bfcl": 0.4774609919966154,
+    "qa": 0.6570336811791454
+   },
+   "raw": {
+    "trex_deaths": 59.0,
+    "banking77": 8.71,
+    "bfcl": 57.28,
+    "qa": 46.89
+   }
+  },
+  {
+   "system": "stage1_qwen_6m_s1/epoch024.pt",
+   "encoder": "qwen",
+   "composite": 0.4487317832000536,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.4982014388489209,
+    "bfcl": 0.5573520417505359,
+    "qa": 0.7393736522007575
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 6.84,
+    "bfcl": 61.155,
+    "qa": 52.76
+   }
+  },
+  {
+   "system": "stage1_qwen_6m_s2/epoch015.pt",
+   "encoder": "qwen",
+   "composite": 0.4485015435300176,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.5638489208633094,
+    "bfcl": 0.4759147136142814,
+    "qa": 0.7542425396424796
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 7.57,
+    "bfcl": 57.205,
+    "qa": 53.82
+   }
+  },
+  {
+   "system": "stage1_qwen_3m_s2/epoch008.pt",
+   "encoder": "qwen",
+   "composite": 0.4470265127262581,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.6519784172661872,
+    "bfcl": 0.47137896369276855,
+    "qa": 0.6647486699460766
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 8.55,
+    "bfcl": 56.985,
+    "qa": 47.44
+   }
+  },
+  {
+   "system": "stage1_qwen_6m_s2/epoch016.pt",
+   "encoder": "qwen",
+   "composite": 0.4442723036382409,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.5746402877697843,
+    "bfcl": 0.4539575605851394,
+    "qa": 0.7484913661980398
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 7.69,
+    "bfcl": 56.14,
+    "qa": 53.41
+   }
+  },
+  {
+   "system": "stage2q_hn_rescue/epoch005.pt",
+   "encoder": "qwen",
+   "composite": 0.4374766375404727,
+   "scores": {
+    "trex": 0.08571428571428572,
+    "banking77": 0.47482014388489213,
+    "bfcl": 0.4964286734865785,
+    "qa": 0.6929434470761346
+   },
+   "raw": {
+    "trex_deaths": 55.0,
+    "banking77": 6.58,
+    "bfcl": 58.2,
+    "qa": 49.45
+   }
+  },
+  {
+   "system": "stage2q_hn_rescue/epoch001.pt",
+   "encoder": "qwen",
+   "composite": 0.4304397874290036,
+   "scores": {
+    "trex": 0.02857142857142857,
+    "banking77": 0.5134892086330936,
+    "bfcl": 0.49447005420228884,
+    "qa": 0.6852284583092033
+   },
+   "raw": {
+    "trex_deaths": 57.0,
+    "banking77": 7.01,
+    "bfcl": 58.105000000000004,
+    "qa": 48.9
+   }
+  },
+  {
+   "system": "stage1_gemma_L36_3m_s2/epoch048.pt",
+   "encoder": "gemma_L36",
+   "composite": 0.42655716025919027,
+   "scores": {
+    "trex": -0.2,
+    "banking77": 0.41636690647482016,
+    "bfcl": 0.3061333472340142,
+    "qa": 0.9837283873279268
+   },
+   "raw": {
+    "trex_deaths": 65.0,
+    "banking77": 5.93,
+    "bfcl": 48.97,
+    "qa": 70.18
+   }
+  },
+  {
+   "system": "stage1_qwen_10m/epoch002.pt",
+   "encoder": "qwen",
+   "composite": 0.4247254017938104,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.5602517985611511,
+    "bfcl": 0.4612766115948535,
+    "qa": 0.677373197019237
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 7.53,
+    "bfcl": 56.495000000000005,
+    "qa": 48.34
+   }
+  },
+  {
+   "system": "stage1_qwen_3m_s1/epoch008.pt",
+   "encoder": "qwen",
+   "composite": 0.4244879635301252,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.5719424460431656,
+    "bfcl": 0.49787186664342337,
+    "qa": 0.6281375414339118
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 7.66,
+    "bfcl": 58.269999999999996,
+    "qa": 44.83
+   }
+  },
+  {
+   "system": "stage1_qwen_3m_s1/epoch010.pt",
+   "encoder": "qwen",
+   "composite": 0.4231694904938254,
+   "scores": {
+    "trex": -0.02857142857142857,
+    "banking77": 0.5746402877697843,
+    "bfcl": 0.4694203444084789,
+    "qa": 0.6486173297970385
+   },
+   "raw": {
+    "trex_deaths": 59.0,
+    "banking77": 7.69,
+    "bfcl": 56.89,
+    "qa": 46.29
+   }
+  },
+  {
+   "system": "stage1_qwen_6m_s1/epoch009.pt",
+   "encoder": "qwen",
+   "composite": 0.4220219100341964,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.48291366906474825,
+    "bfcl": 0.49539782123168913,
+    "qa": 0.7097761498403483
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 6.67,
+    "bfcl": 58.15,
+    "qa": 50.65
+   }
+  },
+  {
+   "system": "stage1_gemma_L36_3m_s1/epoch048.pt",
+   "encoder": "gemma_L36",
+   "composite": 0.4150854183035875,
+   "scores": {
+    "trex": -0.2,
+    "banking77": 0.3381294964028777,
+    "bfcl": 0.33427561379249204,
+    "qa": 0.9879365630189801
+   },
+   "raw": {
+    "trex_deaths": 65.0,
+    "banking77": 5.06,
+    "bfcl": 50.335,
+    "qa": 70.48
+   }
+  },
+  {
+   "system": "stage1_gemma_L36_3m_s2/best_replay.pt",
+   "encoder": "gemma_L36",
+   "composite": 0.3975086636513493,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.3057553956834533,
+    "bfcl": 0.33716200010618197,
+    "qa": 0.9471172588157618
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 4.7,
+    "bfcl": 50.474999999999994,
+    "qa": 67.57
+   }
+  },
+  {
+   "system": "stage1_gemma_L36_3m_s2/epoch030.pt",
+   "encoder": "gemma_L36",
+   "composite": 0.3959603882707352,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.29676258992805754,
+    "bfcl": 0.34767669310605287,
+    "qa": 0.9394022700488305
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 4.6,
+    "bfcl": 50.985,
+    "qa": 67.02
+   }
+  },
+  {
+   "system": "stage1_gemma_L36_3m_s0/epoch040.pt",
+   "encoder": "gemma_L36",
+   "composite": 0.39571182474806316,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.34262589928057563,
+    "bfcl": 0.291701415665564,
+    "qa": 0.948519984046113
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 5.11,
+    "bfcl": 48.269999999999996,
+    "qa": 67.67
+   }
+  },
+  {
+   "system": "stage1_qwen_3m/epoch008.pt",
+   "encoder": "qwen",
+   "composite": 0.39545440822492883,
+   "scores": {
+    "trex": -0.02857142857142857,
+    "banking77": 0.47392086330935257,
+    "bfcl": 0.4543699014870952,
+    "qa": 0.6535268681032675
+   },
+   "raw": {
+    "trex_deaths": 59.0,
+    "banking77": 6.57,
+    "bfcl": 56.160000000000004,
+    "qa": 46.64
+   }
+  },
+  {
+   "system": "stage1_gemma_L36_3m_s0/epoch048.pt",
+   "encoder": "gemma_L36",
+   "composite": 0.3954291249100742,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.34532374100719426,
+    "bfcl": 0.2766509727441805,
+    "qa": 0.9597417858889221
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 5.14,
+    "bfcl": 47.540000000000006,
+    "qa": 68.47
+   }
+  },
+  {
+   "system": "layer_gemma_last_s1/epoch120.pt",
+   "encoder": "gemma",
+   "composite": 0.3839056975778178,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.27068345323741005,
+    "bfcl": 0.561475450770093,
+    "qa": 0.7034638863037682
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 4.31,
+    "bfcl": 61.355,
+    "qa": 50.2
+   }
+  },
+  {
+   "system": "stage1_qwen_3m_s1/epoch005.pt",
+   "encoder": "qwen",
+   "composite": 0.3831145679923528,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.5053956834532375,
+    "bfcl": 0.5073557073884051,
+    "qa": 0.5197068811277685
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 6.92,
+    "bfcl": 58.730000000000004,
+    "qa": 37.1
+   }
+  },
+  {
+   "system": "stage1_qwen_6m/epoch002.pt",
+   "encoder": "qwen",
+   "composite": 0.3743579366118969,
+   "scores": {
+    "trex": 0.05714285714285714,
+    "banking77": 0.3947841726618706,
+    "bfcl": 0.5518885247996227,
+    "qa": 0.49361619184323724
+   },
+   "raw": {
+    "trex_deaths": 56.0,
+    "banking77": 5.69,
+    "bfcl": 60.89,
+    "qa": 35.24
+   }
+  },
+  {
+   "system": "stage1_qwen_3m_s2/epoch005.pt",
+   "encoder": "qwen",
+   "composite": 0.3729707083312125,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.45683453237410077,
+    "bfcl": 0.4498341515655822,
+    "qa": 0.5852141493851669
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 6.38,
+    "bfcl": 55.94,
+    "qa": 41.77
+   }
+  },
+  {
+   "system": "stage1_qwen_3m/epoch005.pt",
+   "encoder": "qwen",
+   "composite": 0.3686872357082621,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.4244604316546763,
+    "bfcl": 0.4573593730262741,
+    "qa": 0.5929291381520981
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 6.02,
+    "bfcl": 56.305,
+    "qa": 42.32
+   }
+  },
+  {
+   "system": "stage1_gemma_L36_3m_s1/epoch020.pt",
+   "encoder": "gemma_L36",
+   "composite": 0.3664592261105412,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.25089928057553956,
+    "bfcl": 0.2797435295088482,
+    "qa": 0.9351940943577771
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 4.09,
+    "bfcl": 47.69,
+    "qa": 66.72
+   }
+  },
+  {
+   "system": "layer_gemma_last_s2/epoch120.pt",
+   "encoder": "gemma",
+   "composite": 0.3596964870907198,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.2886690647482015,
+    "bfcl": 0.4578747991537187,
+    "qa": 0.692242084460959
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 4.51,
+    "bfcl": 56.33,
+    "qa": 49.4
+   }
+  },
+  {
+   "system": "stage1_gemma_L36_3m_s2/epoch020.pt",
+   "encoder": "gemma_L36",
+   "composite": 0.35788439035526143,
+   "scores": {
+    "trex": -0.2,
+    "banking77": 0.22302158273381292,
+    "bfcl": 0.2987112109988113,
+    "qa": 0.9098047676884214
+   },
+   "raw": {
+    "trex_deaths": 65.0,
+    "banking77": 3.78,
+    "bfcl": 48.61,
+    "qa": 64.91
+   }
+  },
+  {
+   "system": "stage1_gemma_L36_3m_s1/epoch010.pt",
+   "encoder": "gemma_L36",
+   "composite": 0.34540749680248095,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.21492805755395683,
+    "bfcl": 0.26180670027377445,
+    "qa": 0.9048952293821925
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 3.69,
+    "bfcl": 46.82,
+    "qa": 64.56
+   }
+  },
+  {
+   "system": "layer_gemma_last_s2/epoch100.pt",
+   "encoder": "gemma",
+   "composite": 0.340665729609927,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.2670863309352518,
+    "bfcl": 0.4259183792521506,
+    "qa": 0.6696582082523056
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 4.27,
+    "bfcl": 54.78,
+    "qa": 47.79
+   }
+  },
+  {
+   "system": "layer_gemma_L36_s0/best_replay.pt",
+   "encoder": "gemma_L36",
+   "composite": 0.33729415768623733,
+   "scores": {
+    "trex": 1.6571428571428573,
+    "banking77": 0.0017985611510791385,
+    "bfcl": 0.2170677124115791,
+    "qa": 0.13031035718229117
+   },
+   "raw": {
+    "trex_deaths": 0.0,
+    "banking77": 1.32,
+    "bfcl": 44.650000000000006,
+    "qa": 9.34
+   }
+  },
+  {
+   "system": "layer_qwen200k_s1/epoch036.pt",
+   "encoder": "qwen",
+   "composite": 0.331325243483044,
+   "scores": {
+    "trex": 0.8571428571428571,
+    "banking77": 0.14028776978417265,
+    "bfcl": 0.2124288772645771,
+    "qa": 0.11544146974056904
+   },
+   "raw": {
+    "trex_deaths": 28.0,
+    "banking77": 2.86,
+    "bfcl": 44.425,
+    "qa": 8.28
+   }
+  },
+  {
+   "system": "stage1_qwen_10m/epoch001.pt",
+   "encoder": "qwen",
+   "composite": 0.32427632586969957,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.3767985611510792,
+    "bfcl": 0.4548853276145398,
+    "qa": 0.46542141471317916
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 5.49,
+    "bfcl": 56.185,
+    "qa": 33.23
+   }
+  },
+  {
+   "system": "stage1_qwen_10m_s2/epoch001.pt",
+   "encoder": "qwen",
+   "composite": 0.3143949269561971,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.32553956834532377,
+    "bfcl": 0.46241054907523177,
+    "qa": 0.4696295904042327
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 4.92,
+    "bfcl": 56.550000000000004,
+    "qa": 33.53
+   }
+  },
+  {
+   "system": "stage1_qwen_3m_s1/epoch003.pt",
+   "encoder": "qwen",
+   "composite": 0.2741097941664959,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.19514388489208634,
+    "bfcl": 0.48581089526121873,
+    "qa": 0.41548439651267854
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 3.47,
+    "bfcl": 57.685,
+    "qa": 29.67
+   }
+  },
+  {
+   "system": "layer_gemma_L36_s1/epoch001.pt",
+   "encoder": "gemma_L36",
+   "composite": 0.267392604870358,
+   "scores": {
+    "trex": 1.0571428571428572,
+    "banking77": 0.015287769784172657,
+    "bfcl": -0.034563323006898385,
+    "qa": 0.05428264969725921
+   },
+   "raw": {
+    "trex_deaths": 21.0,
+    "banking77": 1.47,
+    "bfcl": 32.445,
+    "qa": 3.92
+   }
+  },
+  {
+   "system": "layer_gemma_L36_s0/epoch005.pt",
+   "encoder": "gemma_L36",
+   "composite": 0.26641334552881696,
+   "scores": {
+    "trex": 1.5714285714285714,
+    "banking77": 0.007194244604316533,
+    "bfcl": 0.003475125198516646,
+    "qa": 0.054984012312434785
+   },
+   "raw": {
+    "trex_deaths": 3.0,
+    "banking77": 1.38,
+    "bfcl": 34.29,
+    "qa": 3.97
+   }
+  },
+  {
+   "system": "layer_gemma_L36_s1/best_replay.pt",
+   "encoder": "gemma_L36",
+   "composite": 0.2662007722312232,
+   "scores": {
+    "trex": 1.0857142857142856,
+    "banking77": -0.011690647482014399,
+    "bfcl": -0.06796293606531155,
+    "qa": 0.0648030889248928
+   },
+   "raw": {
+    "trex_deaths": 20.0,
+    "banking77": 1.17,
+    "bfcl": 30.825000000000003,
+    "qa": 4.67
+   }
+  },
+  {
+   "system": "layer_gemma_L24_s0/best_replay.pt",
+   "encoder": "gemma_L24",
+   "composite": 0.2646183814701274,
+   "scores": {
+    "trex": 1.6571428571428573,
+    "banking77": 0.006294964028776984,
+    "bfcl": -0.03827439112449985,
+    "qa": 0.052178561851732495
+   },
+   "raw": {
+    "trex_deaths": 0.0,
+    "banking77": 1.37,
+    "bfcl": 32.265,
+    "qa": 3.77
+   }
+  },
+  {
+   "system": "layer_gemma_L36_s0/epoch003.pt",
+   "encoder": "gemma_L36",
+   "composite": 0.26392134373190257,
+   "scores": {
+    "trex": 1.6571428571428573,
+    "banking77": -0.032374100719424474,
+    "bfcl": -0.07394187914366954,
+    "qa": 0.05568537492761035
+   },
+   "raw": {
+    "trex_deaths": 0.0,
+    "banking77": 0.94,
+    "bfcl": 30.535,
+    "qa": 4.02
+   }
+  },
+  {
+   "system": "stage1_qwen_3m/epoch003.pt",
+   "encoder": "qwen",
+   "composite": 0.25035442633131777,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.1825539568345324,
+    "bfcl": 0.41179570336016713,
+    "qa": 0.40706804513057165
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 3.33,
+    "bfcl": 54.095,
+    "qa": 29.07
+   }
+  },
+  {
+   "system": "layer_qwen200k_s2/best_replay.pt",
+   "encoder": "qwen",
+   "composite": 0.21304464046293314,
+   "scores": {
+    "trex": 0.8,
+    "banking77": -0.007194244604316554,
+    "bfcl": -0.20867426885770066,
+    "qa": 0.052178561851732495
+   },
+   "raw": {
+    "trex_deaths": 30.0,
+    "banking77": 1.22,
+    "bfcl": 24.0,
+    "qa": 3.77
+   }
+  },
+  {
+   "system": "layer_qwen200k_s0/epoch020.pt",
+   "encoder": "qwen",
+   "composite": 0.19634814982540913,
+   "scores": {
+    "trex": 0.4,
+    "banking77": 0.09712230215827337,
+    "bfcl": 0.20088333200981692,
+    "qa": 0.0873869651335462
+   },
+   "raw": {
+    "trex_deaths": 44.0,
+    "banking77": 2.38,
+    "bfcl": 43.864999999999995,
+    "qa": 6.28
+   }
+  },
+  {
+   "system": "layer_gemma_last_s2/best_replay.pt",
+   "encoder": "gemma",
+   "composite": 0.19152719653656114,
+   "scores": {
+    "trex": 0.7142857142857143,
+    "banking77": 0.0053956834532374156,
+    "bfcl": -0.05837601009484117,
+    "qa": 0.04642738840729281
+   },
+   "raw": {
+    "trex_deaths": 33.0,
+    "banking77": 1.36,
+    "bfcl": 31.29,
+    "qa": 3.36
+   }
+  },
+  {
+   "system": "layer_gemma_L36_s2/best_replay.pt",
+   "encoder": "gemma_L36",
+   "composite": 0.18136077288032457,
+   "scores": {
+    "trex": 0.6285714285714286,
+    "banking77": 0.03417266187050359,
+    "bfcl": -0.08074550402593893,
+    "qa": 0.06269900107936607
+   },
+   "raw": {
+    "trex_deaths": 36.0,
+    "banking77": 1.68,
+    "bfcl": 30.205,
+    "qa": 4.52
+   }
+  },
+  {
+   "system": "layer_qwen200k_s1/epoch012.pt",
+   "encoder": "qwen",
+   "composite": 0.1783881602768414,
+   "scores": {
+    "trex": 0.6571428571428571,
+    "banking77": 0.013489208633093518,
+    "bfcl": -0.11249575347652926,
+    "qa": 0.042920575331414954
+   },
+   "raw": {
+    "trex_deaths": 35.0,
+    "banking77": 1.45,
+    "bfcl": 28.665,
+    "qa": 3.11
+   }
+  },
+  {
+   "system": "layer_gemma_last_s0/best_replay.pt",
+   "encoder": "gemma",
+   "composite": 0.17585966531478914,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.11870503597122303,
+    "bfcl": 0.3340694433415142,
+    "qa": 0.25066418194641926
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 2.62,
+    "bfcl": 50.325,
+    "qa": 17.92
+   }
+  },
+  {
+   "system": "layer_gemma_L24_s0/epoch001.pt",
+   "encoder": "gemma_L24",
+   "composite": 0.15087599908963695,
+   "scores": {
+    "trex": 0.6,
+    "banking77": -0.0341726618705036,
+    "bfcl": -0.06198399298695365,
+    "qa": 0.0035039963585478348
+   },
+   "raw": {
+    "trex_deaths": 37.0,
+    "banking77": 0.92,
+    "bfcl": 31.115000000000002,
+    "qa": 0.3
+   }
+  },
+  {
+   "system": "stage1_gemma_L36_3m_s2/epoch001.pt",
+   "encoder": "gemma_L36",
+   "composite": 0.1366990772448359,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.08003597122302158,
+    "bfcl": 0.3189159151946416,
+    "qa": 0.14784442256168046
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 2.19,
+    "bfcl": 49.59,
+    "qa": 10.59
+   }
+  },
+  {
+   "system": "stage1_gemma_L36_3m_s1/epoch001.pt",
+   "encoder": "gemma_L36",
+   "composite": 0.13599499470179077,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.10971223021582735,
+    "bfcl": 0.18851310495114548,
+    "qa": 0.24575464364019023
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 2.52,
+    "bfcl": 43.265,
+    "qa": 17.57
+   }
+  },
+  {
+   "system": "layer_gemma_L24_s2/best_replay.pt",
+   "encoder": "gemma_L24",
+   "composite": 0.11869637112052711,
+   "scores": {
+    "trex": 0.4,
+    "banking77": 0.013489208633093518,
+    "bfcl": -0.04074843653623411,
+    "qa": 0.06129627584901493
+   },
+   "raw": {
+    "trex_deaths": 44.0,
+    "banking77": 1.45,
+    "bfcl": 32.145,
+    "qa": 4.42
+   }
+  },
+  {
+   "system": "layer_qwen200k_s0/best_replay.pt",
+   "encoder": "qwen",
+   "composite": 0.11072581895590296,
+   "scores": {
+    "trex": 0.4,
+    "banking77": 0.006294964028776984,
+    "bfcl": -0.1706358206522856,
+    "qa": 0.036608311794834814
+   },
+   "raw": {
+    "trex_deaths": 44.0,
+    "banking77": 1.37,
+    "bfcl": 25.845,
+    "qa": 2.66
+   }
+  },
+  {
+   "system": "layer_gemma_L36_s2/epoch005.pt",
+   "encoder": "gemma_L36",
+   "composite": 0.10193185895513712,
+   "scores": {
+    "trex": 0.34285714285714286,
+    "banking77": 0.05575539568345323,
+    "bfcl": -0.05816983964386335,
+    "qa": 0.009114897279952407
+   },
+   "raw": {
+    "trex_deaths": 46.0,
+    "banking77": 1.92,
+    "bfcl": 31.299999999999997,
+    "qa": 0.7
+   }
+  },
+  {
+   "system": "layer_gemma_L36_s2/epoch008.pt",
+   "encoder": "gemma_L36",
+   "composite": 0.06568458922826224,
+   "scores": {
+    "trex": 0.17142857142857143,
+    "banking77": 0.02338129496402878,
+    "bfcl": 0.0017226763652048237,
+    "qa": 0.06620581415524393
+   },
+   "raw": {
+    "trex_deaths": 52.0,
+    "banking77": 1.56,
+    "bfcl": 34.205,
+    "qa": 4.77
+   }
+  },
+  {
+   "system": "stage1_gemma_L36_3m_s0/epoch001.pt",
+   "encoder": "gemma_L36",
+   "composite": 0.05365430988614826,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.03327338129496402,
+    "bfcl": 0.06800647635458669,
+    "qa": 0.11333738189504235
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 1.67,
+    "bfcl": 37.42,
+    "qa": 8.13
+   }
+  },
+  {
+   "system": "layer_qwen200k_s0/epoch001.pt",
+   "encoder": "qwen",
+   "composite": 0.04470234561228206,
+   "scores": {
+    "trex": -0.2,
+    "banking77": 0.05575539568345323,
+    "bfcl": 0.12305398676567503,
+    "qa": -2.816717330022333e-06
+   },
+   "raw": {
+    "trex_deaths": 65.0,
+    "banking77": 1.92,
+    "bfcl": 40.089999999999996,
+    "qa": 0.05
+   }
+  },
+  {
+   "system": "layer_gemma_last_s0/epoch003.pt",
+   "encoder": "gemma",
+   "composite": 0.03873066037397222,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.03417266187050359,
+    "bfcl": 0.008113960345518511,
+    "qa": 0.11263601927986677
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 1.68,
+    "bfcl": 34.515,
+    "qa": 8.08
+   }
+  },
+  {
+   "system": "stage1_qwen_3m_s1/epoch001.pt",
+   "encoder": "qwen",
+   "composite": 0.036820818425873744,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.06564748201438847,
+    "bfcl": -0.06693208381042232,
+    "qa": 0.08163579168910651
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 2.03,
+    "bfcl": 30.875,
+    "qa": 5.87
+   }
+  },
+  {
+   "system": "layer_gemma_last_s1/best_replay.pt",
+   "encoder": "gemma",
+   "composite": 0.029524280577565985,
+   "scores": {
+    "trex": 0.08571428571428572,
+    "banking77": 0.006294964028776984,
+    "bfcl": -0.10198106047665839,
+    "qa": 0.02608787256720124
+   },
+   "raw": {
+    "trex_deaths": 55.0,
+    "banking77": 1.37,
+    "bfcl": 29.175,
+    "qa": 1.91
+   }
+  },
+  {
+   "system": "stage1_qwen_1m_s2/best_replay.pt",
+   "encoder": "qwen",
+   "composite": 0.02750713213092115,
+   "scores": {
+    "trex": 0.05714285714285714,
+    "banking77": 0.019784172661870502,
+    "bfcl": -0.19506701909316193,
+    "qa": 0.033101498718956957
+   },
+   "raw": {
+    "trex_deaths": 56.0,
+    "banking77": 1.52,
+    "bfcl": 24.66,
+    "qa": 2.41
+   }
+  },
+  {
+   "system": "stage1_qwen_3m/epoch001.pt",
+   "encoder": "qwen",
+   "composite": 0.024770839882369992,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.031474820143884884,
+    "bfcl": -0.035491090036298786,
+    "qa": 0.06760853938559508
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 1.65,
+    "bfcl": 32.4,
+    "qa": 4.87
+   }
+  },
+  {
+   "system": "layer_gemma_last_s1/epoch003.pt",
+   "encoder": "gemma",
+   "composite": 0.024476851090294943,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": -0.019784172661870502,
+    "bfcl": -0.00642105644842054,
+    "qa": 0.09790740436117977
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 1.08,
+    "bfcl": 33.81,
+    "qa": 7.03
+   }
+  },
+  {
+   "system": "layer_qwen200k_s2/epoch012.pt",
+   "encoder": "qwen",
+   "composite": 0.02424481792098831,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.031474820143884884,
+    "bfcl": -0.10043478209432447,
+    "qa": 0.06550445154006836
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 1.65,
+    "bfcl": 29.25,
+    "qa": 4.72
+   }
+  },
+  {
+   "system": "layer_gemma_L24_s1/epoch008.pt",
+   "encoder": "gemma_L24",
+   "composite": 0.0222622663622137,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.036870503597122295,
+    "bfcl": -0.1263091736920458,
+    "qa": 0.052178561851732495
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 1.71,
+    "bfcl": 27.995,
+    "qa": 3.77
+   }
+  },
+  {
+   "system": "layer_gemma_L24_s2/epoch001.pt",
+   "encoder": "gemma_L24",
+   "composite": 0.021660462871876486,
+   "scores": {
+    "trex": -0.2,
+    "banking77": -0.008992805755395692,
+    "bfcl": 0.0859433055896604,
+    "qa": 0.0006985458978455493
+   },
+   "raw": {
+    "trex_deaths": 65.0,
+    "banking77": 1.2,
+    "bfcl": 38.29,
+    "qa": 0.1
+   }
+  },
+  {
+   "system": "layer_gemma_L36_s1/epoch005.pt",
+   "encoder": "gemma_L36",
+   "composite": 0.016004290999339046,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.016187050359712227,
+    "bfcl": -0.029512146957940886,
+    "qa": 0.04783011363764395
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 1.48,
+    "bfcl": 32.69,
+    "qa": 3.46
+   }
+  },
+  {
+   "system": "layer_gemma_L24_s0/epoch008.pt",
+   "encoder": "gemma_L24",
+   "composite": 0.014250884461400116,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.016187050359712227,
+    "bfcl": -0.06177782253597583,
+    "qa": 0.04081648748588824
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 1.48,
+    "bfcl": 31.125,
+    "qa": 2.96
+   }
+  },
+  {
+   "system": "layer_gemma_last_s0/epoch001.pt",
+   "encoder": "gemma",
+   "composite": 0.013921343731902588,
+   "scores": {
+    "trex": -0.02857142857142857,
+    "banking77": -0.004496402877697846,
+    "bfcl": -0.05043844773219348,
+    "qa": 0.05568537492761035
+   },
+   "raw": {
+    "trex_deaths": 59.0,
+    "banking77": 1.25,
+    "bfcl": 31.675000000000004,
+    "qa": 4.02
+   }
+  },
+  {
+   "system": "layer_gemma_L24_s1/best_replay.pt",
+   "encoder": "gemma_L24",
+   "composite": 0.013570662424314803,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": -0.004496402877697846,
+    "bfcl": -0.07167400418291309,
+    "qa": 0.05428264969725921
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 1.25,
+    "bfcl": 30.645,
+    "qa": 3.92
+   }
+  },
+  {
+   "system": "layer_gemma_L24_s2/epoch005.pt",
+   "encoder": "gemma_L24",
+   "composite": 0.01143150644802931,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": -0.0026978417266187078,
+    "bfcl": -0.028068953801095864,
+    "qa": 0.04572602579211724
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 1.27,
+    "bfcl": 32.76,
+    "qa": 3.31
+   }
+  },
+  {
+   "system": "layer_qwen200k_s1/best_replay.pt",
+   "encoder": "qwen",
+   "composite": 0.010001879034157272,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": 0.0026978417266187078,
+    "bfcl": -0.1401225939075624,
+    "qa": 0.03730967441001038
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 1.33,
+    "bfcl": 27.325,
+    "qa": 2.71
+   }
+  },
+  {
+   "system": "layer_gemma_L24_s1/epoch005.pt",
+   "encoder": "gemma_L24",
+   "composite": 0.009023328636534865,
+   "scores": {
+    "trex": -0.2,
+    "banking77": 0.026978417266187056,
+    "bfcl": -0.09373424243754405,
+    "qa": 0.009114897279952407
+   },
+   "raw": {
+    "trex_deaths": 65.0,
+    "banking77": 1.6,
+    "bfcl": 29.575,
+    "qa": 0.7
+   }
+  },
+  {
+   "system": "layer_qwen200k_s2/epoch008.pt",
+   "encoder": "qwen",
+   "composite": 0.0072233307569758804,
+   "scores": {
+    "trex": -0.05714285714285714,
+    "banking77": -0.003597122302158277,
+    "bfcl": -0.19362382593631697,
+    "qa": 0.028893323027903522
+   },
+   "raw": {
+    "trex_deaths": 60.0,
+    "banking77": 1.26,
+    "bfcl": 24.729999999999997,
+    "qa": 2.11
+   }
+  }
+ ]
+}

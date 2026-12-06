@@ -1,0 +1,39 @@
+[always_run_lockstep6_noguarded_labeled seed=0] survived=False deaths=12 best_score=46 decisions=605 agreement=0.922 latency_p50=16.5ms model_p50=0ms errors=0 emerg=0 arr=0 enc_ms=0.0 head_ms=0.0 last_error=None
+[always_run_lockstep6_noguarded_labeled seed=1] survived=False deaths=12 best_score=46 decisions=605 agreement=0.921 latency_p50=16.5ms model_p50=0ms errors=0 emerg=0 arr=0 enc_ms=0.0 head_ms=0.0 last_error=None
+[always_run_lockstep6_noguarded_labeled seed=2] survived=False deaths=12 best_score=46 decisions=605 agreement=0.921 latency_p50=16.5ms model_p50=0ms errors=0 emerg=0 arr=0 enc_ms=0.0 head_ms=0.0 last_error=None
+[always_run_lockstep6_noguarded_labeled seed=3] survived=False deaths=12 best_score=46 decisions=605 agreement=0.922 latency_p50=16.5ms model_p50=0ms errors=0 emerg=0 arr=0 enc_ms=0.0 head_ms=0.0 last_error=None
+[always_run_lockstep6_noguarded_labeled seed=4] survived=False deaths=12 best_score=46 decisions=605 agreement=0.922 latency_p50=16.5ms model_p50=0ms errors=0 emerg=0 arr=0 enc_ms=0.0 head_ms=0.0 last_error=None
+
+Policy          Guard    Survived     Deaths   Mean Score   Mean Dec     Emerg    Arr      Err    Enc_ms     Head_ms   
+--------------------------------------------------------------------------------------------------------------
+always_run_lockstep6_noguarded_labeled False    0/5          60       46.0         605.0        0        0        0      0.0        0.0       
+
+{
+ "model": "always_run",
+ "endpoint": "SystemOne local",
+ "checkpoint": null,
+ "candidates": "labeled",
+ "encoder_device": "cuda:1",
+ "head_device": "cuda:0",
+ "mode": "lockstep6",
+ "shield": false,
+ "course_style": "original",
+ "prompt": "labeled",
+ "duration_s": 60.0,
+ "seeds": 5,
+ "survived": 0,
+ "deaths": 60,
+ "mean_best_score": 46.0,
+ "mean_decisions": 605.0,
+ "mean_agreement_with_planner": 0.922,
+ "latency_ms_p50_median": 16.5,
+ "model_ms_p50_median": 0,
+ "errors": 0,
+ "answers_discarded": 0,
+ "shield_interventions": 0,
+ "emergency_saves": 0,
+ "arrival_saves": 0,
+ "encode_ms_p50_median": 0,
+ "head_ms_p50_median": 0,
+ "inflight": 1
+}

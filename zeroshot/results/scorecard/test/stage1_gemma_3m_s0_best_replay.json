@@ -1,0 +1,36 @@
+{
+ "system": "stage1_gemma_3m_s0/best_replay.pt",
+ "encoder": "gemma",
+ "banking77": 10.19,
+ "bfcl": 71.195,
+ "bfcl_detail": {
+  "multiple": {
+   "accuracy": 89.22,
+   "n": 102,
+   "chance": 38.73
+  },
+  "live_multiple": {
+   "accuracy": 53.17,
+   "n": 536,
+   "chance": 30.27
+  }
+ },
+ "qa": 68.95,
+ "qa_detail": {
+  "pool_recall@1": 68.95,
+  "pool_recall@5": 89.06,
+  "pool_mrr": 0.7825,
+  "pool_size": 1984,
+  "same_doc_accuracy": 84.68,
+  "same_doc_n": 1984,
+  "same_doc_chance": 12.5
+ },
+ "swe": {
+  "bo3_selected": 67.0,
+  "pass@1": 66.67,
+  "oracle": 73.0,
+  "tasks": 100,
+  "auroc_resolved": 0.4783,
+  "trajectories": 296
+ }
+}

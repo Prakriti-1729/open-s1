@@ -42,6 +42,30 @@ trajectories.
 - **No single checkpoint does everything yet.** Layer 36 gives T-Rex label reading; 3M pairs give general retrieval.
   Combining them (3M pairs at layer 36) is the obvious next run, but that's new encoding and training.
 
+## Scorecard (2026-12-06): one number per checkpoint, chosen on dev, reported on test
+
+`scorecard.py` turns the suite into the project's selection metric: four families (T-Rex, Banking77, BFCL, Q&A), each
+scored as the fraction of CLM's lift over chance on the same items (1.0 = CLM, 0 = chance). The composite is the mean
+of the four, each clipped to [0, 1], so beating CLM on one family can't cover for chance on another. Checkpoints are
+chosen on the dev split only (T-Rex seeds 100-104, Banking77 train, the dev half of BFCL, the old Q&A pool); the test
+split (seeds 0-4, Banking77 test, the BFCL test half, a fresh 1,984-pair Q&A pool with no shared documents) is
+only for reporting the picks. SWE is reported but left out: nothing beats random there. Tables: `SCORECARD_dev.md`
+(173 systems), `SCORECARD_test.md`.
+
+| test split | composite | T-Rex | Banking77 | BFCL | Q&A |
+|---|---|---|---|---|---|
+| CLM-v0.1-8B | 1.00 | 22 deaths | 13.5 | 80.4 | 68.0 |
+| Gemma dev pick `stage1_gemma_3m_s0/best_replay.pt` | **0.72** | 0.37 (46) | 0.73 (10.2) | 0.80 (71.2) | 1.01 (69.0) |
+| Gemma 3M + HN `stage2g_hn_s0/epoch006.pt` (earlier report) | 0.73 | 0.50 (41) | 0.64 (9.1) | 0.79 (70.9) | 1.03 (69.9) |
+| Qwen control dev pick `stage1_qwen_3m_s2/epoch040.pt` | 0.74 | 1.11 (18) | 0.62 (8.8) | 0.59 (61.7) | 0.73 (50.0) |
+| Gemma L36 200K `layer_gemma_L36_s0/best_replay.pt` | 0.32 | 1.58 (0) | 0.03 (1.7) | 0.12 (40.1) | 0.12 (8.5) |
+
+- As a CLM alternative, the best Gemma heads reach about 0.72-0.76 of CLM. They match it on Q&A retrieval (on the fresh
+  pool they edge it out: 69-70 vs 68.0) and trail on T-Rex, Banking77 and BFCL.
+- The T-Rex-winning L36 model ranks 131st of 173 on dev. On this scorecard, "Gemma beats CLM" is a T-Rex-only result.
+- On dev, the top dozen Gemma checkpoints (3M last layer, with or without HN) sit within 0.04 of each other. That's
+  inside T-Rex's 5-seed noise, so there's no meaningful winner among them yet.
+
 ## Protocol details
 
 - State max 2048 tokens (left-truncated), action max 128 (Banking77, Q&A), 256 (BFCL), 512 (SWE), right-truncated.

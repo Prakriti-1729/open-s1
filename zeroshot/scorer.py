@@ -8,7 +8,8 @@
 
 Pooling is the training recipe: last real token, L2-normalised, then the head. For Gemma _L<n> checkpoints the
 forward pass stops after decoder layer n (encode_layers.LayerTap). Encoder vectors are cached on disk per
-(max_length, side, text) in zeroshot/cache/<encoder>.pt, so re-running a benchmark only runs the heads.
+(max_length, side, text) in zeroshot/cache/<encoder>.pt, so re-running a benchmark only runs the heads; the encoder
+itself is loaded on the first cache miss. `sys1.load_heads(ckpt)` swaps in another checkpoint on the same encoder.
 """
 import json
 import sys
@@ -45,7 +46,19 @@ class _NoTap:
 
 class System:
     def __init__(self, which, device):
-        self.device, self.name = device, which
+        self.device = device
+        self.load_heads(which)
+        self.tok = self.model = self.tap = None  # loaded on the first cache miss
+        self.key = self.layer if self.layer else "last"
+        self.cache_path = CACHE / f"{self.encoder}.pt"
+        self.cache = torch.load(self.cache_path, weights_only=False) if self.cache_path.exists() else {}
+        self.new = 0
+
+    def load_heads(self, which):
+        """Load the state/action heads of `which` ("clm" or a checkpoint). Swapping heads keeps the encoder and
+        its vector cache, so it must not change the encoder."""
+        before = getattr(self, "encoder", None)
+        self.name = which
         if which == "clm":
             ref = json.loads((ROOT / "official_benchmark/qwen_reference.json").read_text())
             ck = torch.load(ref["head_path"], map_location="cpu", weights_only=True)
@@ -57,7 +70,7 @@ class System:
             for k in ("state_head", "action_head"):
                 h = official.make_head(**kw)
                 h.load_state_dict(ck[k])
-                self.heads.append(h.eval().to(device))
+                self.heads.append(h.eval().to(self.device))
             self.logit_scale = float(torch.as_tensor(ck["logit_scale"]).float().exp().clamp(max=100))
             self.encoder, self.layer = "qwen", None
         else:
@@ -68,20 +81,21 @@ class System:
             for k in ("state_head.", "action_head."):
                 h = ProjectionHead(d)
                 h.load_state_dict({n[len(k):]: v for n, v in w.items() if n.startswith(k)})
-                self.heads.append(h.eval().to(device))
+                self.heads.append(h.eval().to(self.device))
             self.logit_scale = float(w["logit_scale"].float().exp().clamp(max=100))
             self.encoder = ck.get("encoder") or {3840: "gemma", 4096: "qwen"}[d]
             self.layer = int(self.encoder.partition("_L")[2]) if "_L" in self.encoder else None
-        self.tok, self.model = load(self.encoder, device)
+        assert before in (None, self.encoder), f"{which}: encoder {self.encoder}, this System encodes {before}"
+
+    def _load_encoder(self):
+        self.tok, self.model = load(self.encoder, self.device)
         self.tap = LayerTap(self.model, [self.layer]) if self.layer else _NoTap()
-        self.key = self.layer if self.layer else "last"
-        self.cache_path = CACHE / f"{self.encoder}.pt"
-        self.cache = torch.load(self.cache_path, weights_only=False) if self.cache_path.exists() else {}
-        self.new = 0
 
     def _vectors(self, texts, max_length, side):
         keys = [(max_length, side, t) for t in texts]
         miss = list(dict.fromkeys(k for k in keys if k not in self.cache))
+        if miss and self.model is None:
+            self._load_encoder()
         for i in range(0, len(miss), 4096):  # bounded RAM per call; save as we go
             part = miss[i:i + 4096]
             v = encode(self.tok, self.model, self.tap, [k[2] for k in part], max_length, side, self.device)[self.key]

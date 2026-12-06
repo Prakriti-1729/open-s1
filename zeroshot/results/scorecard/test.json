@@ -1,0 +1,220 @@
+{
+ "chance": {
+  "trex": {
+   "0": 60
+  },
+  "banking77": 1.3,
+  "bfcl": 34.4986395879449,
+  "qa": 0.05040322580645161
+ },
+ "clm": {
+  "system": "clm",
+  "encoder": "qwen",
+  "composite": 1.0,
+  "scores": {
+   "trex": 1.0,
+   "banking77": 1.0,
+   "bfcl": 1.0,
+   "qa": 1.0
+  },
+  "raw": {
+   "trex_deaths": 22.0,
+   "trex_seeds": 5,
+   "banking77": 13.47,
+   "bfcl": 80.43,
+   "qa": 68.04
+  },
+  "swe": {
+   "bo3_selected": 65.0,
+   "pass@1": 66.67,
+   "oracle": 73.0,
+   "tasks": 100,
+   "auroc_resolved": 0.3664,
+   "trajectories": 296
+  }
+ },
+ "rows": [
+  {
+   "system": "clm",
+   "encoder": "qwen",
+   "composite": 1.0,
+   "scores": {
+    "trex": 1.0,
+    "banking77": 1.0,
+    "bfcl": 1.0,
+    "qa": 1.0
+   },
+   "raw": {
+    "trex_deaths": 22.0,
+    "trex_seeds": 5,
+    "banking77": 13.47,
+    "bfcl": 80.43,
+    "qa": 68.04
+   },
+   "swe": {
+    "bo3_selected": 65.0,
+    "pass@1": 66.67,
+    "oracle": 73.0,
+    "tasks": 100,
+    "auroc_resolved": 0.3664,
+    "trajectories": 296
+   }
+  },
+  {
+   "system": "stage1_qwen_3m_s2/epoch040.pt",
+   "encoder": "qwen",
+   "composite": 0.7359483758242675,
+   "scores": {
+    "trex": 1.105263157894737,
+    "banking77": 0.61873459326212,
+    "bfcl": 0.5911290274983665,
+    "qa": 0.7339298825365835
+   },
+   "raw": {
+    "trex_deaths": 18.0,
+    "trex_seeds": 5,
+    "banking77": 8.83,
+    "bfcl": 61.650000000000006,
+    "qa": 49.95
+   },
+   "swe": {
+    "bo3_selected": 67.0,
+    "pass@1": 66.67,
+    "oracle": 73.0,
+    "tasks": 100,
+    "auroc_resolved": 0.4078,
+    "trajectories": 296
+   }
+  },
+  {
+   "system": "stage2g_hn_s0/epoch006.pt",
+   "encoder": "gemma",
+   "composite": 0.7332354161779316,
+   "scores": {
+    "trex": 0.5,
+    "banking77": 0.6400986031224322,
+    "bfcl": 0.7928430615892945,
+    "qa": 1.026768801204169
+   },
+   "raw": {
+    "trex_deaths": 41.0,
+    "trex_seeds": 5,
+    "banking77": 9.09,
+    "bfcl": 70.91499999999999,
+    "qa": 69.86
+   },
+   "swe": {
+    "bo3_selected": 68.0,
+    "pass@1": 66.67,
+    "oracle": 73.0,
+    "tasks": 100,
+    "auroc_resolved": 0.4747,
+    "trajectories": 296
+   }
+  },
+  {
+   "system": "stage1_gemma_3m_s0/best_replay.pt",
+   "encoder": "gemma",
+   "composite": 0.7244612414360788,
+   "scores": {
+    "trex": 0.3684210526315789,
+    "banking77": 0.7304847986852916,
+    "bfcl": 0.7989391144274446,
+    "qa": 1.0133844006020845
+   },
+   "raw": {
+    "trex_deaths": 46.0,
+    "trex_seeds": 5,
+    "banking77": 10.19,
+    "bfcl": 71.195,
+    "qa": 68.95
+   },
+   "swe": {
+    "bo3_selected": 67.0,
+    "pass@1": 66.67,
+    "oracle": 73.0,
+    "tasks": 100,
+    "auroc_resolved": 0.4783,
+    "trajectories": 296
+   }
+  },
+  {
+   "system": "stage2q_hn_improve/epoch006.pt",
+   "encoder": "qwen",
+   "composite": 0.6684931933779434,
+   "scores": {
+    "trex": 1.5789473684210527,
+    "banking77": 0.40016433853738703,
+    "bfcl": 0.5464972120761966,
+    "qa": 0.7273112228981901
+   },
+   "raw": {
+    "trex_deaths": 0.0,
+    "trex_seeds": 5,
+    "banking77": 6.17,
+    "bfcl": 59.6,
+    "qa": 49.5
+   },
+   "swe": {
+    "bo3_selected": 63.0,
+    "pass@1": 66.67,
+    "oracle": 73.0,
+    "tasks": 100,
+    "auroc_resolved": 0.4626,
+    "trajectories": 296
+   }
+  },
+  {
+   "system": "layer_gemma_L36_s0/best_replay.pt",
+   "encoder": "gemma_L36",
+   "composite": 0.31951273782471773,
+   "scores": {
+    "trex": 1.5789473684210527,
+    "banking77": 0.032046014790468355,
+    "bfcl": 0.12216839130639696,
+    "qa": 0.12383654520200552
+   },
+   "raw": {
+    "trex_deaths": 0.0,
+    "trex_seeds": 5,
+    "banking77": 1.69,
+    "bfcl": 40.11,
+    "qa": 8.47
+   },
+   "swe": {
+    "bo3_selected": 67.0,
+    "pass@1": 66.67,
+    "oracle": 73.0,
+    "tasks": 100,
+    "auroc_resolved": 0.4506,
+    "trajectories": 296
+   }
+  },
+  {
+   "system": "stage1_gemma_L36_3m_s1/epoch048.pt",
+   "encoder": "gemma_L36",
+   "composite": null,
+   "scores": {
+    "trex": null,
+    "banking77": 0.31224322103533275,
+    "bfcl": 0.37776717816311556,
+    "qa": 1.0097073674696437
+   },
+   "raw": {
+    "trex_deaths": null,
+    "trex_seeds": null,
+    "banking77": 5.1,
+    "bfcl": 51.849999999999994,
+    "qa": 68.7
+   },
+   "swe": {
+    "bo3_selected": 68.0,
+    "pass@1": 66.67,
+    "oracle": 73.0,
+    "tasks": 100,
+    "auroc_resolved": 0.4252,
+    "trajectories": 296
+   }
+  }
+ ]
+}

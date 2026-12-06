@@ -173,5 +173,12 @@
   "mean_best_score": 697.0,
   "mean_agreement_with_planner": 0.917,
   "seeds": 5
+ },
+ "../stage1_qwen_3m_s2/epoch040.pt@seed0x5": {
+  "deaths": 18,
+  "survived": 0,
+  "mean_best_score": 237.8,
+  "mean_agreement_with_planner": 0.334,
+  "seeds": 5
  }
 }

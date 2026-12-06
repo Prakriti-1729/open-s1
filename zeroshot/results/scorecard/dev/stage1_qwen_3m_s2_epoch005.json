@@ -1,0 +1,28 @@
+{
+ "system": "stage1_qwen_3m_s2/epoch005.pt",
+ "encoder": "qwen",
+ "banking77": 6.38,
+ "bfcl": 55.94,
+ "bfcl_detail": {
+  "multiple": {
+   "accuracy": 70.41,
+   "n": 98,
+   "chance": 38.1
+  },
+  "live_multiple": {
+   "accuracy": 41.47,
+   "n": 516,
+   "chance": 30.15
+  }
+ },
+ "qa": 41.77,
+ "qa_detail": {
+  "pool_recall@1": 41.77,
+  "pool_recall@5": 72.19,
+  "pool_mrr": 0.5566,
+  "pool_size": 1992,
+  "same_doc_accuracy": 81.53,
+  "same_doc_n": 1992,
+  "same_doc_chance": 12.5
+ }
+}

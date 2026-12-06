@@ -1,0 +1,36 @@
+{
+ "system": "stage1_gemma_L36_3m_s1/epoch048.pt",
+ "encoder": "gemma_L36",
+ "banking77": 5.1,
+ "bfcl": 51.849999999999994,
+ "bfcl_detail": {
+  "multiple": {
+   "accuracy": 68.63,
+   "n": 102,
+   "chance": 38.73
+  },
+  "live_multiple": {
+   "accuracy": 35.07,
+   "n": 536,
+   "chance": 30.27
+  }
+ },
+ "qa": 68.7,
+ "qa_detail": {
+  "pool_recall@1": 68.7,
+  "pool_recall@5": 88.51,
+  "pool_mrr": 0.7759,
+  "pool_size": 1984,
+  "same_doc_accuracy": 89.01,
+  "same_doc_n": 1984,
+  "same_doc_chance": 12.5
+ },
+ "swe": {
+  "bo3_selected": 68.0,
+  "pass@1": 66.67,
+  "oracle": 73.0,
+  "tasks": 100,
+  "auroc_resolved": 0.4252,
+  "trajectories": 296
+ }
+}

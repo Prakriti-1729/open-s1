@@ -1,0 +1,28 @@
+{
+ "system": "stage1_gemma_3m_s0/epoch048.pt",
+ "encoder": "gemma",
+ "banking77": 10.4,
+ "bfcl": 70.495,
+ "bfcl_detail": {
+  "multiple": {
+   "accuracy": 86.73,
+   "n": 98,
+   "chance": 38.1
+  },
+  "live_multiple": {
+   "accuracy": 54.26,
+   "n": 516,
+   "chance": 30.15
+  }
+ },
+ "qa": 70.58,
+ "qa_detail": {
+  "pool_recall@1": 70.58,
+  "pool_recall@5": 90.36,
+  "pool_mrr": 0.7939,
+  "pool_size": 1992,
+  "same_doc_accuracy": 84.69,
+  "same_doc_n": 1992,
+  "same_doc_chance": 12.5
+ }
+}

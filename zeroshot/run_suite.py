@@ -21,6 +21,7 @@ Benchmarks (inputs, candidates and truncation identical for both systems):
 """
 import argparse
 import ast
+import hashlib
 import json
 import math
 import sys
@@ -48,9 +49,15 @@ def choice_accuracy(sys1, states, cand_lists, golds, smax=2048, amax=128):
     return hits / len(states)
 
 
-def banking77(sys1):
+def bfcl_half(item_id):
+    """BFCL has no dev split: items are split in two halves by a hash of their id (scorecard.py)."""
+    return "dev" if hashlib.blake2b(item_id.encode(), digest_size=4).digest()[0] % 2 == 0 else "test"
+
+
+def banking77(sys1, split="test"):
+    """split: test (3,080, CLM's published number) or dev (the 10,003-row train split; we never train on it)."""
     import pyarrow.parquet as pq
-    t = pq.read_table(DATA / "banking77/data/test-00000-of-00001.parquet")
+    t = pq.read_table(DATA / f"banking77/data/{'train' if split == 'dev' else 'test'}-00000-of-00001.parquet")
     names = json.loads(t.schema.metadata[b"huggingface"])["info"]["features"]["label"]["names"]
     names = [n.replace("_", " ") for n in names]
     d = t.to_pydict()
@@ -58,14 +65,15 @@ def banking77(sys1):
     return {"test_accuracy": round(100 * acc, 2), "n": len(d["text"]), "chance": round(100 / 77, 2)}
 
 
-def bfcl(sys1):
+def bfcl(sys1, split="all"):
+    """split: all, or the dev / test half of the items (bfcl_half)."""
     out = {}
-    for split in ("multiple", "live_multiple"):
-        qs = [json.loads(l) for l in open(DATA / f"bfcl/BFCL_v3_{split}.json")]
-        ans = {a["id"]: a for a in map(json.loads, open(DATA / f"bfcl/possible_answer/BFCL_v3_{split}.json"))}
+    for sub in ("multiple", "live_multiple"):
+        qs = [json.loads(l) for l in open(DATA / f"bfcl/BFCL_v3_{sub}.json")]
+        ans = {a["id"]: a for a in map(json.loads, open(DATA / f"bfcl/possible_answer/BFCL_v3_{sub}.json"))}
         states, cands, golds = [], [], []
         for q in qs:
-            if q["id"] not in ans:
+            if q["id"] not in ans or (split != "all" and bfcl_half(q["id"]) != split):
                 continue
             names = [f["name"] for f in q["function"]]
             gold = list(ans[q["id"]]["ground_truth"][0])[0]
@@ -76,15 +84,24 @@ def bfcl(sys1):
             cands.append([f"{f['name']}: {f.get('description', '')}" for f in q["function"]])
             golds.append(names.index(gold))
         acc = choice_accuracy(sys1, states, cands, golds, amax=256)
-        out[split] = {"accuracy": round(100 * acc, 2), "n": len(states),
+        out[sub] = {"accuracy": round(100 * acc, 2), "n": len(states),
                       "chance": round(100 * sum(1 / len(c) for c in cands) / len(cands), 2)}
     return out
 
 
-def qa(sys1):
-    from encode_layers import stream_pairs
-    from train_stage1 import is_validation
-    pairs = [p for p in stream_pairs(200_704) if is_validation(p[0])]
+def qa(sys1, split="dev"):
+    """split dev: validation-split pairs among stream positions 0-200,703 (also the training runs' val set);
+    test: validation-split pairs among positions 200,704-401,407 (zeroshot_data/qa_test_pool.json), never used."""
+    if split == "test":
+        pairs = [tuple(p) for p in json.loads((DATA / "qa_test_pool.json").read_text())["pairs"]]
+    elif (DATA / "qa_dev_pool.json").exists():
+        pairs = [tuple(p) for p in json.loads((DATA / "qa_dev_pool.json").read_text())["pairs"]]
+    else:
+        from encode_layers import stream_pairs
+        from train_stage1 import is_validation
+        pairs = [p for p in stream_pairs(200_704) if is_validation(p[0])]
+        (DATA / "qa_dev_pool.json").write_text(json.dumps(
+            {"source": "stream positions 0-200703, is_validation docs", "pairs": pairs}))
     zs = sys1.states([p[1] for p in pairs], 2048)
     za = sys1.actions([p[2] for p in pairs], 128)
     sim = zs @ za.T

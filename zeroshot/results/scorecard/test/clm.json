@@ -1,0 +1,36 @@
+{
+ "system": "clm",
+ "encoder": "qwen",
+ "banking77": 13.47,
+ "bfcl": 80.43,
+ "bfcl_detail": {
+  "multiple": {
+   "accuracy": 93.14,
+   "n": 102,
+   "chance": 38.73
+  },
+  "live_multiple": {
+   "accuracy": 67.72,
+   "n": 536,
+   "chance": 30.27
+  }
+ },
+ "qa": 68.04,
+ "qa_detail": {
+  "pool_recall@1": 68.04,
+  "pool_recall@5": 87.95,
+  "pool_mrr": 0.771,
+  "pool_size": 1984,
+  "same_doc_accuracy": 86.29,
+  "same_doc_n": 1984,
+  "same_doc_chance": 12.5
+ },
+ "swe": {
+  "bo3_selected": 65.0,
+  "pass@1": 66.67,
+  "oracle": 73.0,
+  "tasks": 100,
+  "auroc_resolved": 0.3664,
+  "trajectories": 296
+ }
+}
