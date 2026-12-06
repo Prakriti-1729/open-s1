@@ -1,3 +1,4 @@
 session	start	end	gpus	wall_s	gpu_h	chunks_before	chunks_after	note
 0	2026-11-27 13:50:46	2026-11-27 17:33:25	2	13360	6.17	0	98	first 200K pairs via encode_layers.py (L24+L36 in one pass); GPU0 8863 s + GPU1 13360 s
 1	2026-11-28 11:11:02	2026-11-28 16:16:06	2	18304	10.17	98	963	encode_l36_3m.py 4 shards; paused by user
+3	2026-12-04 06:29:28	2026-12-04 09:28:29	2	10741	5.97	963	1466	finished

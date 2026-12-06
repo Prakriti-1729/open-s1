@@ -1,0 +1,9 @@
+{
+ "../layer_gemma_L36_s0/best_replay.pt@seed100x5": {
+  "deaths": 0,
+  "survived": 5,
+  "mean_best_score": 697.0,
+  "mean_agreement_with_planner": 0.928,
+  "seeds": 5
+ }
+}

@@ -1,14 +1,26 @@
-# System One: status report (2026-11-28)
+# System One: status report (2026-12-06)
 
 Replaces the claims in `COMPLETE_REPORT.md` and `CORRECTED_REPORT.md`, which are kept unchanged for history.
 Every number below comes from a file in this repo, cited inline.
+
+> **Where the project stands (2026-12-06).** The goal is a general Gemma 4 12B alternative to CLM, judged by the
+> scorecard (`zeroshot/scorecard.py`, `zeroshot/RESULTS.md`). Four families (T-Rex, Banking77, BFCL, held-out Q&A),
+> each scored as the fraction of CLM's lift over chance. Checkpoints are chosen on a dev split and reported on a
+> separate test split. **On test, the best Gemma heads reach 0.72-0.73 of CLM** (`stage2g_hn_s0/epoch006.pt`,
+> `stage1_gemma_3m_s0/best_replay.pt`; 3M pairs, last layer). They match CLM on held-out Q&A (69-70 vs 68.0
+> recall@1 on a fresh pool) and trail on T-Rex (41-46 vs 22 deaths), Banking77 (9-10 vs 13.5) and BFCL (71 vs 80).
+> The layer-36 model behind the Day 3b T-Rex result scores 0.32: it beats CLM at T-Rex and is near chance on the rest.
+>
+> **Day 4 (`official_benchmark/results/DAY4_RESULTS.md`).** 3M pairs at layer 36 (22.3 GPU-hours of encoding) fail
+> at T-Rex in all 3 seeds (60-65 validation deaths, random policy 58) but recover Q&A retrieval (70.5). So T-Rex
+> label reading comes from many passes over few pairs, as Day 2 found on Qwen, not from more data.
 
 > **Zero-shot suite (2026-11-28, `zeroshot/RESULTS.md`).** No training on any benchmark. The T-Rex winner (Gemma L36)
 > is a specialist: near chance on Banking77/BFCL. Gemma 3M + HN (last layer) ties CLM on held-out Q&A retrieval
 > (70.8 vs 71.3 recall@1) and beats our Qwen control everywhere off-game; CLM leads on BFCL (94 vs 88, 69 vs 53) and
 > Banking77 (13.5 vs 9.1). No model is a zero-shot SWE verifier (all within ±3 of random best-of-3).
 >
-> **Day 3b (2026-11-28, `official_benchmark/results/DAY3_RESULTS.md`): the Gemma 4 12B System One beats CLM.**
+> **Day 3b (2026-11-28, `official_benchmark/results/DAY3_RESULTS.md`): Gemma layer 36 beats CLM at T-Rex (only; see the scorecard above).**
 > Same heads, 200K pairs, but the state/action vector is taken from Gemma's layer 36 of 48 instead of the last
 > layer. On held-out test seeds: **0 deaths, 5/5 survived in lockstep** (CLM 22, 0/5); **8 deaths in real time vs
 > CLM's 25**, run side by side on one uncontended GPU each, with 95.6% vs 87.8% agreement with the planner. Most of

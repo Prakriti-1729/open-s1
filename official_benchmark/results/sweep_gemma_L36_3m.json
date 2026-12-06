@@ -1,0 +1,86 @@
+{
+ "../stage1_gemma_L36_3m_s0/epoch001.pt@seed100x5": {
+  "deaths": 60,
+  "survived": 0,
+  "mean_best_score": 51.4,
+  "mean_agreement_with_planner": 0.571,
+  "seeds": 5
+ },
+ "../stage1_gemma_L36_3m_s0/epoch048.pt@seed100x5": {
+  "deaths": 60,
+  "survived": 0,
+  "mean_best_score": 46.0,
+  "mean_agreement_with_planner": 0.554,
+  "seeds": 5
+ },
+ "../stage1_gemma_L36_3m_s0/epoch040.pt@seed100x5": {
+  "deaths": 60,
+  "survived": 0,
+  "mean_best_score": 46.0,
+  "mean_agreement_with_planner": 0.565,
+  "seeds": 5
+ },
+ "../stage1_gemma_L36_3m_s1/epoch001.pt@seed100x5": {
+  "deaths": 60,
+  "survived": 0,
+  "mean_best_score": 46.0,
+  "mean_agreement_with_planner": 0.554,
+  "seeds": 5
+ },
+ "../stage1_gemma_L36_3m_s1/epoch010.pt@seed100x5": {
+  "deaths": 60,
+  "survived": 0,
+  "mean_best_score": 46.0,
+  "mean_agreement_with_planner": 0.554,
+  "seeds": 5
+ },
+ "../stage1_gemma_L36_3m_s1/epoch020.pt@seed100x5": {
+  "deaths": 60,
+  "survived": 0,
+  "mean_best_score": 46.4,
+  "mean_agreement_with_planner": 0.556,
+  "seeds": 5
+ },
+ "../stage1_gemma_L36_3m_s1/epoch048.pt@seed100x5": {
+  "deaths": 65,
+  "survived": 0,
+  "mean_best_score": 46.4,
+  "mean_agreement_with_planner": 0.003,
+  "seeds": 5
+ },
+ "../stage1_gemma_L36_3m_s2/best_replay.pt@seed100x5": {
+  "deaths": 60,
+  "survived": 0,
+  "mean_best_score": 46.0,
+  "mean_agreement_with_planner": 0.554,
+  "seeds": 5
+ },
+ "../stage1_gemma_L36_3m_s2/epoch030.pt@seed100x5": {
+  "deaths": 60,
+  "survived": 0,
+  "mean_best_score": 46.0,
+  "mean_agreement_with_planner": 0.554,
+  "seeds": 5
+ },
+ "../stage1_gemma_L36_3m_s2/epoch001.pt@seed100x5": {
+  "deaths": 60,
+  "survived": 0,
+  "mean_best_score": 46.4,
+  "mean_agreement_with_planner": 0.018,
+  "seeds": 5
+ },
+ "../stage1_gemma_L36_3m_s2/epoch020.pt@seed100x5": {
+  "deaths": 65,
+  "survived": 0,
+  "mean_best_score": 46.0,
+  "mean_agreement_with_planner": 0.0,
+  "seeds": 5
+ },
+ "../stage1_gemma_L36_3m_s2/epoch048.pt@seed100x5": {
+  "deaths": 65,
+  "survived": 0,
+  "mean_best_score": 46.0,
+  "mean_agreement_with_planner": 0.0,
+  "seeds": 5
+ }
+}
