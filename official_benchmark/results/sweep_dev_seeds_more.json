@@ -1,0 +1,401 @@
+{
+ "clm@seed105x5": {
+  "deaths": 25,
+  "survived": 0,
+  "mean_best_score": 188.2,
+  "mean_agreement_with_planner": 0.883,
+  "seeds": 5
+ },
+ "../stage1_gemma_3m_s0/best_replay.pt@seed105x5": {
+  "deaths": 43,
+  "survived": 0,
+  "mean_best_score": 92.0,
+  "mean_agreement_with_planner": 0.538,
+  "seeds": 5
+ },
+ "../stage2g_hn_s0/epoch001.pt@seed105x5": {
+  "deaths": 41,
+  "survived": 0,
+  "mean_best_score": 98.8,
+  "mean_agreement_with_planner": 0.552,
+  "seeds": 5
+ },
+ "../stage2g_hn_s0/epoch004.pt@seed105x5": {
+  "deaths": 41,
+  "survived": 0,
+  "mean_best_score": 98.8,
+  "mean_agreement_with_planner": 0.538,
+  "seeds": 5
+ },
+ "../stage2g_hn_s0/epoch006.pt@seed105x5": {
+  "deaths": 41,
+  "survived": 0,
+  "mean_best_score": 98.8,
+  "mean_agreement_with_planner": 0.552,
+  "seeds": 5
+ },
+ "../stage2g_hn_s0/epoch002.pt@seed105x5": {
+  "deaths": 42,
+  "survived": 0,
+  "mean_best_score": 95.2,
+  "mean_agreement_with_planner": 0.535,
+  "seeds": 5
+ },
+ "../stage2g_hn_s0/epoch003.pt@seed105x5": {
+  "deaths": 42,
+  "survived": 0,
+  "mean_best_score": 95.2,
+  "mean_agreement_with_planner": 0.535,
+  "seeds": 5
+ },
+ "../stage1_gemma_3m_s2/epoch048.pt@seed105x5": {
+  "deaths": 47,
+  "survived": 0,
+  "mean_best_score": 88.0,
+  "mean_agreement_with_planner": 0.524,
+  "seeds": 5
+ },
+ "../stage1_gemma_3m_s2/best_replay.pt@seed105x5": {
+  "deaths": 47,
+  "survived": 0,
+  "mean_best_score": 88.0,
+  "mean_agreement_with_planner": 0.523,
+  "seeds": 5
+ },
+ "../stage2g_hn_s0/epoch005.pt@seed105x5": {
+  "deaths": 41,
+  "survived": 0,
+  "mean_best_score": 98.8,
+  "mean_agreement_with_planner": 0.536,
+  "seeds": 5
+ },
+ "../stage1_gemma_3m_s2/epoch040.pt@seed105x5": {
+  "deaths": 47,
+  "survived": 0,
+  "mean_best_score": 88.0,
+  "mean_agreement_with_planner": 0.522,
+  "seeds": 5
+ },
+ "../stage1_gemma_3m_s0/epoch048.pt@seed105x5": {
+  "deaths": 48,
+  "survived": 0,
+  "mean_best_score": 78.2,
+  "mean_agreement_with_planner": 0.542,
+  "seeds": 5
+ },
+ "../stage1_gemma_3m_s0/epoch030.pt@seed105x5": {
+  "deaths": 56,
+  "survived": 0,
+  "mean_best_score": 61.0,
+  "mean_agreement_with_planner": 0.559,
+  "seeds": 5
+ },
+ "../stage1_qwen_3m_s2/epoch040.pt@seed105x5": {
+  "deaths": 19,
+  "survived": 0,
+  "mean_best_score": 218.0,
+  "mean_agreement_with_planner": 0.326,
+  "seeds": 5
+ },
+ "../stage1_qwen_3m_s2/epoch030.pt@seed105x5": {
+  "deaths": 21,
+  "survived": 0,
+  "mean_best_score": 210.8,
+  "mean_agreement_with_planner": 0.394,
+  "seeds": 5
+ },
+ "../stage1_qwen_3m_s2/best_replay.pt@seed105x5": {
+  "deaths": 21,
+  "survived": 0,
+  "mean_best_score": 210.8,
+  "mean_agreement_with_planner": 0.366,
+  "seeds": 5
+ },
+ "../stage1_qwen_3m_s2/epoch040.pt@seed110x5": {
+  "deaths": 13,
+  "survived": 0,
+  "mean_best_score": 339.6,
+  "mean_agreement_with_planner": 0.354,
+  "seeds": 5
+ },
+ "../stage1_qwen_3m_s2/epoch030.pt@seed110x5": {
+  "deaths": 13,
+  "survived": 0,
+  "mean_best_score": 261.8,
+  "mean_agreement_with_planner": 0.416,
+  "seeds": 5
+ },
+ "../stage1_qwen_3m_s2/best_replay.pt@seed110x5": {
+  "deaths": 14,
+  "survived": 0,
+  "mean_best_score": 307.0,
+  "mean_agreement_with_planner": 0.389,
+  "seeds": 5
+ },
+ "clm@seed115x5": {
+  "deaths": 25,
+  "survived": 0,
+  "mean_best_score": 220.2,
+  "mean_agreement_with_planner": 0.884,
+  "seeds": 5
+ },
+ "../stage1_gemma_3m_s0/best_replay.pt@seed115x5": {
+  "deaths": 46,
+  "survived": 0,
+  "mean_best_score": 84.6,
+  "mean_agreement_with_planner": 0.547,
+  "seeds": 5
+ },
+ "../stage2g_hn_s0/epoch001.pt@seed115x5": {
+  "deaths": 40,
+  "survived": 0,
+  "mean_best_score": 106.4,
+  "mean_agreement_with_planner": 0.552,
+  "seeds": 5
+ },
+ "../stage2g_hn_s0/epoch004.pt@seed115x5": {
+  "deaths": 42,
+  "survived": 0,
+  "mean_best_score": 94.6,
+  "mean_agreement_with_planner": 0.544,
+  "seeds": 5
+ },
+ "../stage2g_hn_s0/epoch006.pt@seed115x5": {
+  "deaths": 40,
+  "survived": 0,
+  "mean_best_score": 106.4,
+  "mean_agreement_with_planner": 0.552,
+  "seeds": 5
+ },
+ "../stage2g_hn_s0/epoch002.pt@seed115x5": {
+  "deaths": 42,
+  "survived": 0,
+  "mean_best_score": 90.6,
+  "mean_agreement_with_planner": 0.542,
+  "seeds": 5
+ },
+ "../stage2g_hn_s0/epoch003.pt@seed115x5": {
+  "deaths": 44,
+  "survived": 0,
+  "mean_best_score": 85.6,
+  "mean_agreement_with_planner": 0.542,
+  "seeds": 5
+ },
+ "../stage1_gemma_3m_s2/epoch048.pt@seed115x5": {
+  "deaths": 51,
+  "survived": 0,
+  "mean_best_score": 75.6,
+  "mean_agreement_with_planner": 0.535,
+  "seeds": 5
+ },
+ "../stage1_gemma_3m_s2/best_replay.pt@seed115x5": {
+  "deaths": 51,
+  "survived": 0,
+  "mean_best_score": 75.4,
+  "mean_agreement_with_planner": 0.534,
+  "seeds": 5
+ },
+ "../stage2g_hn_s0/epoch005.pt@seed115x5": {
+  "deaths": 42,
+  "survived": 0,
+  "mean_best_score": 94.6,
+  "mean_agreement_with_planner": 0.543,
+  "seeds": 5
+ },
+ "../stage1_gemma_3m_s2/epoch040.pt@seed115x5": {
+  "deaths": 51,
+  "survived": 0,
+  "mean_best_score": 75.4,
+  "mean_agreement_with_planner": 0.534,
+  "seeds": 5
+ },
+ "../stage1_gemma_3m_s0/epoch048.pt@seed115x5": {
+  "deaths": 49,
+  "survived": 0,
+  "mean_best_score": 81.8,
+  "mean_agreement_with_planner": 0.546,
+  "seeds": 5
+ },
+ "../stage1_gemma_3m_s0/epoch030.pt@seed115x5": {
+  "deaths": 53,
+  "survived": 0,
+  "mean_best_score": 63.6,
+  "mean_agreement_with_planner": 0.563,
+  "seeds": 5
+ },
+ "../stage1_qwen_3m_s2/epoch040.pt@seed115x5": {
+  "deaths": 15,
+  "survived": 0,
+  "mean_best_score": 230.8,
+  "mean_agreement_with_planner": 0.346,
+  "seeds": 5
+ },
+ "../stage1_qwen_3m_s2/epoch030.pt@seed115x5": {
+  "deaths": 15,
+  "survived": 0,
+  "mean_best_score": 212.8,
+  "mean_agreement_with_planner": 0.426,
+  "seeds": 5
+ },
+ "../stage1_qwen_3m_s2/best_replay.pt@seed115x5": {
+  "deaths": 16,
+  "survived": 0,
+  "mean_best_score": 230.8,
+  "mean_agreement_with_planner": 0.387,
+  "seeds": 5
+ },
+ "clm@seed110x5": {
+  "deaths": 18,
+  "survived": 0,
+  "mean_best_score": 236.6,
+  "mean_agreement_with_planner": 0.887,
+  "seeds": 5
+ },
+ "../stage1_gemma_3m_s0/best_replay.pt@seed110x5": {
+  "deaths": 44,
+  "survived": 0,
+  "mean_best_score": 82.2,
+  "mean_agreement_with_planner": 0.549,
+  "seeds": 5
+ },
+ "../stage2g_hn_s0/epoch001.pt@seed110x5": {
+  "deaths": 36,
+  "survived": 0,
+  "mean_best_score": 110.2,
+  "mean_agreement_with_planner": 0.553,
+  "seeds": 5
+ },
+ "../stage2g_hn_s0/epoch004.pt@seed110x5": {
+  "deaths": 36,
+  "survived": 0,
+  "mean_best_score": 110.2,
+  "mean_agreement_with_planner": 0.532,
+  "seeds": 5
+ },
+ "../stage2g_hn_s0/epoch006.pt@seed110x5": {
+  "deaths": 36,
+  "survived": 0,
+  "mean_best_score": 110.2,
+  "mean_agreement_with_planner": 0.553,
+  "seeds": 5
+ },
+ "../stage2g_hn_s0/epoch002.pt@seed110x5": {
+  "deaths": 36,
+  "survived": 0,
+  "mean_best_score": 110.6,
+  "mean_agreement_with_planner": 0.527,
+  "seeds": 5
+ },
+ "../stage2g_hn_s0/epoch003.pt@seed110x5": {
+  "deaths": 37,
+  "survived": 0,
+  "mean_best_score": 106.6,
+  "mean_agreement_with_planner": 0.529,
+  "seeds": 5
+ },
+ "../stage1_gemma_3m_s2/epoch048.pt@seed110x5": {
+  "deaths": 50,
+  "survived": 0,
+  "mean_best_score": 78.8,
+  "mean_agreement_with_planner": 0.534,
+  "seeds": 5
+ },
+ "../stage1_gemma_3m_s2/best_replay.pt@seed110x5": {
+  "deaths": 50,
+  "survived": 0,
+  "mean_best_score": 78.8,
+  "mean_agreement_with_planner": 0.532,
+  "seeds": 5
+ },
+ "../stage2g_hn_s0/epoch005.pt@seed110x5": {
+  "deaths": 36,
+  "survived": 0,
+  "mean_best_score": 110.2,
+  "mean_agreement_with_planner": 0.532,
+  "seeds": 5
+ },
+ "../stage1_gemma_3m_s2/epoch040.pt@seed110x5": {
+  "deaths": 50,
+  "survived": 0,
+  "mean_best_score": 78.8,
+  "mean_agreement_with_planner": 0.532,
+  "seeds": 5
+ },
+ "../stage1_gemma_3m_s0/epoch048.pt@seed110x5": {
+  "deaths": 48,
+  "survived": 0,
+  "mean_best_score": 77.4,
+  "mean_agreement_with_planner": 0.551,
+  "seeds": 5
+ },
+ "../stage1_gemma_3m_s0/epoch030.pt@seed110x5": {
+  "deaths": 56,
+  "survived": 0,
+  "mean_best_score": 60.0,
+  "mean_agreement_with_planner": 0.562,
+  "seeds": 5
+ },
+ "../stage2g_hn_s2/epoch002.pt@seed105x5": {
+  "deaths": 47,
+  "survived": 0,
+  "mean_best_score": 88.0,
+  "mean_agreement_with_planner": 0.522,
+  "seeds": 5
+ },
+ "../stage2g_hn_s2/epoch001.pt@seed105x5": {
+  "deaths": 48,
+  "survived": 0,
+  "mean_best_score": 84.0,
+  "mean_agreement_with_planner": 0.529,
+  "seeds": 5
+ },
+ "../stage2g_hn_s2/epoch006.pt@seed105x5": {
+  "deaths": 47,
+  "survived": 0,
+  "mean_best_score": 83.8,
+  "mean_agreement_with_planner": 0.529,
+  "seeds": 5
+ },
+ "../stage2g_hn_s2/epoch002.pt@seed110x5": {
+  "deaths": 50,
+  "survived": 0,
+  "mean_best_score": 78.8,
+  "mean_agreement_with_planner": 0.532,
+  "seeds": 5
+ },
+ "../stage2g_hn_s2/epoch001.pt@seed110x5": {
+  "deaths": 50,
+  "survived": 0,
+  "mean_best_score": 75.8,
+  "mean_agreement_with_planner": 0.536,
+  "seeds": 5
+ },
+ "../stage2g_hn_s2/epoch006.pt@seed110x5": {
+  "deaths": 48,
+  "survived": 0,
+  "mean_best_score": 78.8,
+  "mean_agreement_with_planner": 0.533,
+  "seeds": 5
+ },
+ "../stage2g_hn_s2/epoch002.pt@seed115x5": {
+  "deaths": 51,
+  "survived": 0,
+  "mean_best_score": 75.4,
+  "mean_agreement_with_planner": 0.534,
+  "seeds": 5
+ },
+ "../stage2g_hn_s2/epoch001.pt@seed115x5": {
+  "deaths": 51,
+  "survived": 0,
+  "mean_best_score": 75.4,
+  "mean_agreement_with_planner": 0.533,
+  "seeds": 5
+ },
+ "../stage2g_hn_s2/epoch006.pt@seed115x5": {
+  "deaths": 51,
+  "survived": 0,
+  "mean_best_score": 80.2,
+  "mean_agreement_with_planner": 0.536,
+  "seeds": 5
+ }
+}

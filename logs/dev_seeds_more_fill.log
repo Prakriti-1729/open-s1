@@ -1,0 +1,2 @@
+../stage1_gemma_3m_s0/epoch030.pt                       {"deaths": 56, "survived": 0, "mean_best_score": 60.0, "mean_agreement_with_planner": 0.562, "seeds": 5}
+vector cache gemma: 765 -> 765 texts

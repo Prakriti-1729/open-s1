@@ -1,6 +1,11 @@
 {
  "chance": {
-  "trex": 58,
+  "trex": {
+   "100": 58,
+   "105": 55,
+   "110": 56,
+   "115": 56
+  },
   "banking77": 1.3,
   "bfcl": 34.12144407057198,
   "qa": 0.050200803212851405
@@ -16,7 +21,8 @@
    "qa": 1.0
   },
   "raw": {
-   "trex_deaths": 23.0,
+   "trex_deaths": 22.75,
+   "trex_seeds": 20,
    "banking77": 12.42,
    "bfcl": 82.625,
    "qa": 71.34
@@ -34,58 +40,62 @@
     "qa": 1.0
    },
    "raw": {
-    "trex_deaths": 23.0,
+    "trex_deaths": 22.75,
+    "trex_seeds": 20,
     "banking77": 12.42,
     "bfcl": 82.625,
     "qa": 71.34
    }
   },
   {
-   "system": "stage1_gemma_3m_s0/best_replay.pt",
-   "encoder": "gemma",
-   "composite": 0.7601726027629764,
-   "scores": {
-    "trex": 0.42857142857142855,
-    "banking77": 0.8902877697841726,
-    "bfcl": 0.7359987375228509,
-    "qa": 0.9858324751734534
-   },
-   "raw": {
-    "trex_deaths": 43.0,
-    "banking77": 11.2,
-    "bfcl": 69.82,
-    "qa": 70.33
-   }
-  },
-  {
    "system": "stage2g_hn_s0/epoch001.pt",
    "encoder": "gemma",
-   "composite": 0.7587743541568726,
+   "composite": 0.7513081078960593,
    "scores": {
-    "trex": 0.5428571428571428,
+    "trex": 0.5129921578138895,
     "banking77": 0.7482014388489208,
     "bfcl": 0.7525954588265688,
     "qa": 0.991443376094858
    },
    "raw": {
     "trex_deaths": 39.0,
+    "trex_seeds": 20,
     "banking77": 9.62,
     "bfcl": 70.625,
     "qa": 70.73
    }
   },
   {
+   "system": "stage2g_hn_s0/epoch002.pt",
+   "encoder": "gemma",
+   "composite": 0.7508682141144533,
+   "scores": {
+    "trex": 0.4742440779367774,
+    "banking77": 0.7922661870503597,
+    "bfcl": 0.7539355667579247,
+    "qa": 0.983027024712751
+   },
+   "raw": {
+    "trex_deaths": 40.25,
+    "trex_seeds": 20,
+    "banking77": 10.11,
+    "bfcl": 70.69,
+    "qa": 70.13
+   }
+  },
+  {
    "system": "stage2g_hn_s0/epoch004.pt",
    "encoder": "gemma",
-   "composite": 0.7554196958837422,
+   "composite": 0.7492783344155557,
    "scores": {
-    "trex": 0.5142857142857142,
+    "trex": 0.4897202684129679,
     "banking77": 0.7715827338129497,
     "bfcl": 0.7485751350325006,
     "qa": 0.9872352004038046
    },
    "raw": {
-    "trex_deaths": 40.0,
+    "trex_deaths": 39.75,
+    "trex_seeds": 20,
     "banking77": 9.88,
     "bfcl": 70.43,
     "qa": 70.43
@@ -94,35 +104,37 @@
   {
    "system": "stage2g_hn_s0/epoch006.pt",
    "encoder": "gemma",
-   "composite": 0.7543118834926652,
+   "composite": 0.7468456372318518,
    "scores": {
-    "trex": 0.5428571428571428,
+    "trex": 0.5129921578138895,
     "banking77": 0.7383093525179856,
     "bfcl": 0.7439362998854986,
     "qa": 0.9921447387100336
    },
    "raw": {
     "trex_deaths": 39.0,
+    "trex_seeds": 20,
     "banking77": 9.51,
     "bfcl": 70.205,
     "qa": 70.78
    }
   },
   {
-   "system": "stage2g_hn_s0/epoch002.pt",
+   "system": "stage1_gemma_3m_s0/best_replay.pt",
    "encoder": "gemma",
-   "composite": 0.7537357660588303,
+   "composite": 0.7447135923336773,
    "scores": {
-    "trex": 0.4857142857142857,
-    "banking77": 0.7922661870503597,
-    "bfcl": 0.7539355667579247,
-    "qa": 0.983027024712751
+    "trex": 0.36673538685423235,
+    "banking77": 0.8902877697841726,
+    "bfcl": 0.7359987375228509,
+    "qa": 0.9858324751734534
    },
    "raw": {
-    "trex_deaths": 41.0,
-    "banking77": 10.11,
-    "bfcl": 70.69,
-    "qa": 70.13
+    "trex_deaths": 44.0,
+    "trex_seeds": 20,
+    "banking77": 11.2,
+    "bfcl": 69.82,
+    "qa": 70.33
    }
   },
   {
@@ -130,13 +142,14 @@
    "encoder": "qwen",
    "composite": 0.742506746091002,
    "scores": {
-    "trex": 1.0285714285714285,
+    "trex": 1.170682755275285,
     "banking77": 0.7302158273381295,
     "bfcl": 0.5214783832803883,
     "qa": 0.7183327737454903
    },
    "raw": {
-    "trex_deaths": 22.0,
+    "trex_deaths": 17.25,
+    "trex_seeds": 20,
     "banking77": 9.42,
     "bfcl": 59.415,
     "qa": 51.26
@@ -147,152 +160,269 @@
    "encoder": "qwen",
    "composite": 0.7389192314189117,
    "scores": {
-    "trex": 1.1428571428571428,
+    "trex": 1.1825875171800468,
     "banking77": 0.7230215827338129,
     "bfcl": 0.524983280947012,
     "qa": 0.7076720619948217
    },
    "raw": {
-    "trex_deaths": 18.0,
+    "trex_deaths": 16.75,
+    "trex_seeds": 20,
     "banking77": 9.34,
     "bfcl": 59.585,
     "qa": 50.5
    }
   },
   {
-   "system": "stage2g_hn_s0/epoch003.pt",
-   "encoder": "gemma",
-   "composite": 0.736943902596428,
-   "scores": {
-    "trex": 0.4857142857142857,
-    "banking77": 0.7356115107913669,
-    "bfcl": 0.7399159760914304,
-    "qa": 0.9865338377886289
-   },
-   "raw": {
-    "trex_deaths": 41.0,
-    "banking77": 9.48,
-    "bfcl": 70.01,
-    "qa": 70.38
-   }
-  },
-  {
-   "system": "stage1_gemma_3m_s2/epoch048.pt",
-   "encoder": "gemma",
-   "composite": 0.7358501921698445,
-   "scores": {
-    "trex": 0.2857142857142857,
-    "banking77": 0.8902877697841726,
-    "bfcl": 0.7745526118557107,
-    "qa": 0.9928461013252091
-   },
-   "raw": {
-    "trex_deaths": 48.0,
-    "banking77": 11.2,
-    "bfcl": 71.69,
-    "qa": 70.83
-   }
-  },
-  {
-   "system": "stage1_gemma_3m_s2/best_replay.pt",
-   "encoder": "gemma",
-   "composite": 0.7293356932338355,
-   "scores": {
-    "trex": 0.3142857142857143,
-    "banking77": 0.8651079136690647,
-    "bfcl": 0.7605330211892164,
-    "qa": 0.9774161237913466
-   },
-   "raw": {
-    "trex_deaths": 47.0,
-    "banking77": 10.92,
-    "bfcl": 71.01,
-    "qa": 69.73
-   }
-  },
-  {
-   "system": "stage2g_hn_s0/epoch005.pt",
-   "encoder": "gemma",
-   "composite": 0.7293315885532725,
-   "scores": {
-    "trex": 0.5142857142857142,
-    "banking77": 0.683453237410072,
-    "bfcl": 0.72744266380727,
-    "qa": 0.9921447387100336
-   },
-   "raw": {
-    "trex_deaths": 40.0,
-    "banking77": 8.9,
-    "bfcl": 69.405,
-    "qa": 70.78
-   }
-  },
-  {
-   "system": "stage1_gemma_3m_s2/epoch040.pt",
-   "encoder": "gemma",
-   "composite": 0.7212021535206767,
-   "scores": {
-    "trex": 0.3142857142857143,
-    "banking77": 0.8345323741007195,
-    "bfcl": 0.7585744019049268,
-    "qa": 0.9774161237913466
-   },
-   "raw": {
-    "trex_deaths": 47.0,
-    "banking77": 10.58,
-    "bfcl": 70.915,
-    "qa": 69.73
-   }
-  },
-  {
    "system": "stage1_qwen_3m_s2/best_replay.pt",
    "encoder": "qwen",
-   "composite": 0.7198367785591342,
+   "composite": 0.7341224928448484,
    "scores": {
-    "trex": 0.9428571428571428,
+    "trex": 1.1179440536825935,
     "banking77": 0.7176258992805755,
     "bfcl": 0.5083865596432943,
     "qa": 0.7104775124555239
    },
    "raw": {
-    "trex_deaths": 25.0,
+    "trex_deaths": 19.0,
+    "trex_seeds": 20,
     "banking77": 9.28,
     "bfcl": 58.78,
     "qa": 50.7
    }
   },
   {
-   "system": "stage1_gemma_3m_s0/epoch048.pt",
+   "system": "stage2g_hn_s2/best_replay.pt",
    "encoder": "gemma",
-   "composite": 0.7179713923099773,
+   "composite": 0.7319194920913327,
    "scores": {
     "trex": 0.3142857142857143,
+    "banking77": 0.8624100719424461,
+    "bfcl": 0.7679551574244193,
+    "qa": 0.983027024712751
+   },
+   "raw": {
+    "trex_deaths": 47.0,
+    "trex_seeds": 5,
+    "banking77": 10.89,
+    "bfcl": 71.37,
+    "qa": 70.13
+   }
+  },
+  {
+   "system": "stage2g_hn_s2/epoch003.pt",
+   "encoder": "gemma",
+   "composite": 0.7298208854590278,
+   "scores": {
+    "trex": 0.3142857142857143,
+    "banking77": 0.8516187050359711,
+    "bfcl": 0.7605330211892164,
+    "qa": 0.9928461013252091
+   },
+   "raw": {
+    "trex_deaths": 47.0,
+    "trex_seeds": 5,
+    "banking77": 10.77,
+    "bfcl": 71.01,
+    "qa": 70.83
+   }
+  },
+  {
+   "system": "stage2g_hn_s2/epoch004.pt",
+   "encoder": "gemma",
+   "composite": 0.7294371125999587,
+   "scores": {
+    "trex": 0.3142857142857143,
+    "banking77": 0.8570143884892086,
+    "bfcl": 0.7599145098362828,
+    "qa": 0.9865338377886289
+   },
+   "raw": {
+    "trex_deaths": 47.0,
+    "trex_seeds": 5,
+    "banking77": 10.83,
+    "bfcl": 70.98,
+    "qa": 70.38
+   }
+  },
+  {
+   "system": "stage2g_hn_s0/epoch003.pt",
+   "encoder": "gemma",
+   "composite": 0.7283993557454296,
+   "scores": {
+    "trex": 0.45153609831029184,
+    "banking77": 0.7356115107913669,
+    "bfcl": 0.7399159760914304,
+    "qa": 0.9865338377886289
+   },
+   "raw": {
+    "trex_deaths": 41.0,
+    "trex_seeds": 20,
+    "banking77": 9.48,
+    "bfcl": 70.01,
+    "qa": 70.38
+   }
+  },
+  {
+   "system": "stage2g_hn_s0/epoch005.pt",
+   "encoder": "gemma",
+   "composite": 0.7231902270850858,
+   "scores": {
+    "trex": 0.4897202684129679,
+    "banking77": 0.683453237410072,
+    "bfcl": 0.72744266380727,
+    "qa": 0.9921447387100336
+   },
+   "raw": {
+    "trex_deaths": 39.75,
+    "trex_seeds": 20,
+    "banking77": 8.9,
+    "bfcl": 69.405,
+    "qa": 70.78
+   }
+  },
+  {
+   "system": "stage2g_hn_s2/epoch005.pt",
+   "encoder": "gemma",
+   "composite": 0.7206502150961076,
+   "scores": {
+    "trex": 0.2857142857142857,
+    "banking77": 0.8426258992805755,
+    "bfcl": 0.7705322880616426,
+    "qa": 0.9837283873279268
+   },
+   "raw": {
+    "trex_deaths": 48.0,
+    "trex_seeds": 5,
+    "banking77": 10.67,
+    "bfcl": 71.495,
+    "qa": 70.18
+   }
+  },
+  {
+   "system": "stage2g_hn_s2/epoch002.pt",
+   "encoder": "gemma",
+   "composite": 0.7200690196568943,
+   "scores": {
+    "trex": 0.22503436009378283,
+    "banking77": 0.8848920863309353,
+    "bfcl": 0.772593992571421,
+    "qa": 0.9977556396314382
+   },
+   "raw": {
+    "trex_deaths": 48.75,
+    "trex_seeds": 20,
+    "banking77": 11.14,
+    "bfcl": 71.595,
+    "qa": 71.18
+   }
+  },
+  {
+   "system": "stage1_gemma_3m_s2/epoch048.pt",
+   "encoder": "gemma",
+   "composite": 0.7188944964790045,
+   "scores": {
+    "trex": 0.2178915029509257,
+    "banking77": 0.8902877697841726,
+    "bfcl": 0.7745526118557107,
+    "qa": 0.9928461013252091
+   },
+   "raw": {
+    "trex_deaths": 49.0,
+    "trex_seeds": 20,
+    "banking77": 11.2,
+    "bfcl": 71.69,
+    "qa": 70.83
+   }
+  },
+  {
+   "system": "stage2g_hn_s2/epoch006.pt",
+   "encoder": "gemma",
+   "composite": 0.7128961272275604,
+   "scores": {
+    "trex": 0.23819225483062495,
+    "banking77": 0.8624100719424461,
+    "bfcl": 0.7679551574244193,
+    "qa": 0.983027024712751
+   },
+   "raw": {
+    "trex_deaths": 48.25,
+    "trex_seeds": 20,
+    "banking77": 10.89,
+    "bfcl": 71.37,
+    "qa": 70.13
+   }
+  },
+  {
+   "system": "stage2g_hn_s2/epoch001.pt",
+   "encoder": "gemma",
+   "composite": 0.7096544734171158,
+   "scores": {
+    "trex": 0.2167010267604495,
+    "banking77": 0.8776978417266188,
+    "bfcl": 0.7625947256989949,
+    "qa": 0.9816242994824
+   },
+   "raw": {
+    "trex_deaths": 49.0,
+    "trex_seeds": 20,
+    "banking77": 11.06,
+    "bfcl": 71.11,
+    "qa": 70.03
+   }
+  },
+  {
+   "system": "stage1_gemma_3m_s2/best_replay.pt",
+   "encoder": "gemma",
+   "composite": 0.7070228546858526,
+   "scores": {
+    "trex": 0.22503436009378283,
+    "banking77": 0.8651079136690647,
+    "bfcl": 0.7605330211892164,
+    "qa": 0.9774161237913466
+   },
+   "raw": {
+    "trex_deaths": 48.75,
+    "trex_seeds": 20,
+    "banking77": 10.92,
+    "bfcl": 71.01,
+    "qa": 69.73
+   }
+  },
+  {
+   "system": "stage1_gemma_3m_s0/epoch048.pt",
+   "encoder": "gemma",
+   "composite": 0.7008969521773878,
+   "scores": {
+    "trex": 0.24598795375535612,
     "banking77": 0.8183453237410072,
     "bfcl": 0.7499152429638567,
     "qa": 0.9893392882493313
    },
    "raw": {
-    "trex_deaths": 47.0,
+    "trex_deaths": 48.0,
+    "trex_seeds": 20,
     "banking77": 10.4,
     "bfcl": 70.495,
     "qa": 70.58
    }
   },
   {
-   "system": "stage1_gemma_3m_s0/epoch030.pt",
+   "system": "stage1_gemma_3m_s2/epoch040.pt",
    "encoder": "gemma",
-   "composite": 0.6891685088602789,
+   "composite": 0.6988893149726939,
    "scores": {
-    "trex": 0.17142857142857143,
-    "banking77": 0.8651079136690647,
-    "bfcl": 0.7399159760914304,
-    "qa": 0.9802215742520489
+    "trex": 0.22503436009378283,
+    "banking77": 0.8345323741007195,
+    "bfcl": 0.7585744019049268,
+    "qa": 0.9774161237913466
    },
    "raw": {
-    "trex_deaths": 52.0,
-    "banking77": 10.92,
-    "bfcl": 70.01,
-    "qa": 69.93
+    "trex_deaths": 48.75,
+    "trex_seeds": 20,
+    "banking77": 10.58,
+    "bfcl": 70.915,
+    "qa": 69.73
    }
   },
   {
@@ -307,6 +437,7 @@
    },
    "raw": {
     "trex_deaths": 52.0,
+    "trex_seeds": 5,
     "banking77": 10.55,
     "bfcl": 69.6,
     "qa": 70.43
@@ -324,6 +455,7 @@
    },
    "raw": {
     "trex_deaths": 1.0,
+    "trex_seeds": 5,
     "banking77": 7.63,
     "bfcl": 54.900000000000006,
     "qa": 50.65
@@ -341,6 +473,7 @@
    },
    "raw": {
     "trex_deaths": 51.0,
+    "trex_seeds": 5,
     "banking77": 9.94,
     "bfcl": 69.405,
     "qa": 69.58
@@ -358,6 +491,7 @@
    },
    "raw": {
     "trex_deaths": 7.0,
+    "trex_seeds": 5,
     "banking77": 7.25,
     "bfcl": 54.705,
     "qa": 50.3
@@ -375,6 +509,7 @@
    },
    "raw": {
     "trex_deaths": 17.0,
+    "trex_seeds": 5,
     "banking77": 7.02,
     "bfcl": 55.629999999999995,
     "qa": 50.35
@@ -392,9 +527,28 @@
    },
    "raw": {
     "trex_deaths": 0.0,
+    "trex_seeds": 5,
     "banking77": 6.98,
     "bfcl": 55.605000000000004,
     "qa": 49.9
+   }
+  },
+  {
+   "system": "stage1_gemma_3m_s0/epoch030.pt",
+   "encoder": "gemma",
+   "composite": 0.6609907054808626,
+   "scores": {
+    "trex": 0.0587173579109063,
+    "banking77": 0.8651079136690647,
+    "bfcl": 0.7399159760914304,
+    "qa": 0.9802215742520489
+   },
+   "raw": {
+    "trex_deaths": 54.25,
+    "trex_seeds": 20,
+    "banking77": 10.92,
+    "bfcl": 70.01,
+    "qa": 69.93
    }
   },
   {
@@ -409,6 +563,7 @@
    },
    "raw": {
     "trex_deaths": 52.0,
+    "trex_seeds": 5,
     "banking77": 9.89,
     "bfcl": 67.58500000000001,
     "qa": 70.43
@@ -426,6 +581,7 @@
    },
    "raw": {
     "trex_deaths": 0.0,
+    "trex_seeds": 5,
     "banking77": 6.52,
     "bfcl": 55.605000000000004,
     "qa": 50.35
@@ -443,6 +599,7 @@
    },
    "raw": {
     "trex_deaths": 0.0,
+    "trex_seeds": 5,
     "banking77": 6.3,
     "bfcl": 55.92,
     "qa": 50.15
@@ -460,6 +617,7 @@
    },
    "raw": {
     "trex_deaths": 27.0,
+    "trex_seeds": 5,
     "banking77": 6.91,
     "bfcl": 58.66,
     "qa": 50.05
@@ -477,6 +635,7 @@
    },
    "raw": {
     "trex_deaths": 38.0,
+    "trex_seeds": 5,
     "banking77": 9.47,
     "bfcl": 59.83,
     "qa": 52.61
@@ -494,6 +653,7 @@
    },
    "raw": {
     "trex_deaths": 0.0,
+    "trex_seeds": 5,
     "banking77": 6.2,
     "bfcl": 54.80500000000001,
     "qa": 49.8
@@ -511,6 +671,7 @@
    },
    "raw": {
     "trex_deaths": 26.0,
+    "trex_seeds": 5,
     "banking77": 6.78,
     "bfcl": 57.205,
     "qa": 47.94
@@ -528,6 +689,7 @@
    },
    "raw": {
     "trex_deaths": 1.0,
+    "trex_seeds": 5,
     "banking77": 5.99,
     "bfcl": 57.33,
     "qa": 45.63
@@ -545,6 +707,7 @@
    },
    "raw": {
     "trex_deaths": 19.0,
+    "trex_seeds": 5,
     "banking77": 5.99,
     "bfcl": 57.28,
     "qa": 45.68
@@ -562,6 +725,7 @@
    },
    "raw": {
     "trex_deaths": 0.0,
+    "trex_seeds": 5,
     "banking77": 5.82,
     "bfcl": 54.80500000000001,
     "qa": 49.55
@@ -579,6 +743,7 @@
    },
    "raw": {
     "trex_deaths": 54.0,
+    "trex_seeds": 5,
     "banking77": 9.57,
     "bfcl": 67.295,
     "qa": 69.58
@@ -596,6 +761,7 @@
    },
    "raw": {
     "trex_deaths": 0.0,
+    "trex_seeds": 5,
     "banking77": 5.78,
     "bfcl": 54.004999999999995,
     "qa": 49.15
@@ -613,6 +779,7 @@
    },
    "raw": {
     "trex_deaths": 24.0,
+    "trex_seeds": 5,
     "banking77": 5.93,
     "bfcl": 57.040000000000006,
     "qa": 45.53
@@ -630,6 +797,7 @@
    },
    "raw": {
     "trex_deaths": 26.0,
+    "trex_seeds": 5,
     "banking77": 6.58,
     "bfcl": 56.385000000000005,
     "qa": 46.34
@@ -647,6 +815,7 @@
    },
    "raw": {
     "trex_deaths": 26.0,
+    "trex_seeds": 5,
     "banking77": 6.38,
     "bfcl": 57.16,
     "qa": 45.88
@@ -664,6 +833,7 @@
    },
    "raw": {
     "trex_deaths": 26.0,
+    "trex_seeds": 5,
     "banking77": 6.41,
     "bfcl": 56.894999999999996,
     "qa": 45.98
@@ -681,6 +851,7 @@
    },
    "raw": {
     "trex_deaths": 26.0,
+    "trex_seeds": 5,
     "banking77": 6.48,
     "bfcl": 56.31,
     "qa": 45.73
@@ -698,6 +869,7 @@
    },
    "raw": {
     "trex_deaths": 26.0,
+    "trex_seeds": 5,
     "banking77": 6.33,
     "bfcl": 56.58,
     "qa": 45.93
@@ -715,6 +887,7 @@
    },
    "raw": {
     "trex_deaths": 34.0,
+    "trex_seeds": 5,
     "banking77": 8.38,
     "bfcl": 56.31,
     "qa": 49.3
@@ -732,9 +905,46 @@
    },
    "raw": {
     "trex_deaths": 52.0,
+    "trex_seeds": 5,
     "banking77": 8.23,
     "bfcl": 67.295,
     "qa": 66.72
+   }
+  },
+  {
+   "system": "stage2g_hn_s1/best_replay.pt",
+   "encoder": "gemma",
+   "composite": 0.5975051271106187,
+   "scores": {
+    "trex": 0.2,
+    "banking77": 0.5701438848920863,
+    "bfcl": 0.6853838918077865,
+    "qa": 0.9344927317426016
+   },
+   "raw": {
+    "trex_deaths": 51.0,
+    "trex_seeds": 5,
+    "banking77": 7.64,
+    "bfcl": 67.365,
+    "qa": 66.67
+   }
+  },
+  {
+   "system": "stage2g_hn_s1/epoch001.pt",
+   "encoder": "gemma",
+   "composite": 0.5975051271106187,
+   "scores": {
+    "trex": 0.2,
+    "banking77": 0.5701438848920863,
+    "bfcl": 0.6853838918077865,
+    "qa": 0.9344927317426016
+   },
+   "raw": {
+    "trex_deaths": 51.0,
+    "trex_seeds": 5,
+    "banking77": 7.64,
+    "bfcl": 67.365,
+    "qa": 66.67
    }
   },
   {
@@ -749,6 +959,7 @@
    },
    "raw": {
     "trex_deaths": 29.0,
+    "trex_seeds": 5,
     "banking77": 6.19,
     "bfcl": 57.33,
     "qa": 45.33
@@ -766,6 +977,7 @@
    },
    "raw": {
     "trex_deaths": 54.0,
+    "trex_seeds": 5,
     "banking77": 8.52,
     "bfcl": 66.715,
     "qa": 67.42
@@ -783,9 +995,64 @@
    },
    "raw": {
     "trex_deaths": 40.0,
+    "trex_seeds": 5,
     "banking77": 8.87,
     "bfcl": 58.175,
     "qa": 48.44
+   }
+  },
+  {
+   "system": "stage2g_hn_s1/epoch003.pt",
+   "encoder": "gemma",
+   "composite": 0.5880421187803996,
+   "scores": {
+    "trex": 0.17142857142857143,
+    "banking77": 0.5638489208633094,
+    "bfcl": 0.6753846249353603,
+    "qa": 0.9415063578943573
+   },
+   "raw": {
+    "trex_deaths": 52.0,
+    "trex_seeds": 5,
+    "banking77": 7.57,
+    "bfcl": 66.88,
+    "qa": 67.17
+   }
+  },
+  {
+   "system": "stage2g_hn_s1/epoch004.pt",
+   "encoder": "gemma",
+   "composite": 0.5860344352905432,
+   "scores": {
+    "trex": 0.14285714285714285,
+    "banking77": 0.5800359712230216,
+    "bfcl": 0.6734260056510707,
+    "qa": 0.9478186214309375
+   },
+   "raw": {
+    "trex_deaths": 53.0,
+    "trex_seeds": 5,
+    "banking77": 7.75,
+    "bfcl": 66.785,
+    "qa": 67.62
+   }
+  },
+  {
+   "system": "stage2g_hn_s1/epoch005.pt",
+   "encoder": "gemma",
+   "composite": 0.5843891089011155,
+   "scores": {
+    "trex": 0.11428571428571428,
+    "banking77": 0.5971223021582734,
+    "bfcl": 0.6839406986509416,
+    "qa": 0.9422077205095328
+   },
+   "raw": {
+    "trex_deaths": 54.0,
+    "trex_seeds": 5,
+    "banking77": 7.94,
+    "bfcl": 67.295,
+    "qa": 67.22
    }
   },
   {
@@ -800,9 +1067,46 @@
    },
    "raw": {
     "trex_deaths": 30.0,
+    "trex_seeds": 5,
     "banking77": 5.87,
     "bfcl": 57.135000000000005,
     "qa": 45.58
+   }
+  },
+  {
+   "system": "stage2g_hn_s1/epoch002.pt",
+   "encoder": "gemma",
+   "composite": 0.5771875440516899,
+   "scores": {
+    "trex": 0.11428571428571428,
+    "banking77": 0.5737410071942446,
+    "bfcl": 0.6834252725234968,
+    "qa": 0.937298182203304
+   },
+   "raw": {
+    "trex_deaths": 54.0,
+    "trex_seeds": 5,
+    "banking77": 7.68,
+    "bfcl": 67.27,
+    "qa": 66.87
+   }
+  },
+  {
+   "system": "stage2g_hn_s1/epoch006.pt",
+   "encoder": "gemma",
+   "composite": 0.5745665628509966,
+   "scores": {
+    "trex": 0.11428571428571428,
+    "banking77": 0.5611510791366907,
+    "bfcl": 0.6799203748568732,
+    "qa": 0.9429090831247083
+   },
+   "raw": {
+    "trex_deaths": 54.0,
+    "trex_seeds": 5,
+    "banking77": 7.54,
+    "bfcl": 67.1,
+    "qa": 67.27
    }
   },
   {
@@ -817,6 +1121,7 @@
    },
    "raw": {
     "trex_deaths": 37.0,
+    "trex_seeds": 5,
     "banking77": 7.42,
     "bfcl": 56.5,
     "qa": 48.39
@@ -834,6 +1139,7 @@
    },
    "raw": {
     "trex_deaths": 46.0,
+    "trex_seeds": 5,
     "banking77": 8.47,
     "bfcl": 58.39,
     "qa": 54.62
@@ -851,6 +1157,7 @@
    },
    "raw": {
     "trex_deaths": 32.0,
+    "trex_seeds": 5,
     "banking77": 5.61,
     "bfcl": 56.235,
     "qa": 46.29
@@ -868,6 +1175,7 @@
    },
    "raw": {
     "trex_deaths": 43.0,
+    "trex_seeds": 5,
     "banking77": 7.34,
     "bfcl": 58.834999999999994,
     "qa": 52.06
@@ -885,6 +1193,7 @@
    },
    "raw": {
     "trex_deaths": 46.0,
+    "trex_seeds": 5,
     "banking77": 8.16,
     "bfcl": 57.71000000000001,
     "qa": 52.76
@@ -902,6 +1211,7 @@
    },
    "raw": {
     "trex_deaths": 37.0,
+    "trex_seeds": 5,
     "banking77": 6.24,
     "bfcl": 57.30499999999999,
     "qa": 45.08
@@ -919,6 +1229,7 @@
    },
    "raw": {
     "trex_deaths": 42.0,
+    "trex_seeds": 5,
     "banking77": 7.3,
     "bfcl": 56.55500000000001,
     "qa": 49.2
@@ -936,6 +1247,7 @@
    },
    "raw": {
     "trex_deaths": 47.0,
+    "trex_seeds": 5,
     "banking77": 8.16,
     "bfcl": 58.44,
     "qa": 50.6
@@ -953,6 +1265,7 @@
    },
    "raw": {
     "trex_deaths": 47.0,
+    "trex_seeds": 5,
     "banking77": 7.9,
     "bfcl": 58.805,
     "qa": 51.36
@@ -970,6 +1283,7 @@
    },
    "raw": {
     "trex_deaths": 48.0,
+    "trex_seeds": 5,
     "banking77": 8.07,
     "bfcl": 57.905,
     "qa": 53.11
@@ -987,6 +1301,7 @@
    },
    "raw": {
     "trex_deaths": 50.0,
+    "trex_seeds": 5,
     "banking77": 8.48,
     "bfcl": 58.125,
     "qa": 53.61
@@ -1004,6 +1319,7 @@
    },
    "raw": {
     "trex_deaths": 46.0,
+    "trex_seeds": 5,
     "banking77": 7.69,
     "bfcl": 57.355000000000004,
     "qa": 50.75
@@ -1021,6 +1337,7 @@
    },
    "raw": {
     "trex_deaths": 45.0,
+    "trex_seeds": 5,
     "banking77": 7.78,
     "bfcl": 55.825,
     "qa": 50.25
@@ -1038,6 +1355,7 @@
    },
    "raw": {
     "trex_deaths": 47.0,
+    "trex_seeds": 5,
     "banking77": 7.36,
     "bfcl": 59.775000000000006,
     "qa": 50.7
@@ -1055,6 +1373,7 @@
    },
    "raw": {
     "trex_deaths": 39.0,
+    "trex_seeds": 5,
     "banking77": 6.17,
     "bfcl": 57.79,
     "qa": 44.28
@@ -1072,6 +1391,7 @@
    },
    "raw": {
     "trex_deaths": 39.0,
+    "trex_seeds": 5,
     "banking77": 6.28,
     "bfcl": 56.650000000000006,
     "qa": 45.18
@@ -1089,6 +1409,7 @@
    },
    "raw": {
     "trex_deaths": 49.0,
+    "trex_seeds": 5,
     "banking77": 8.17,
     "bfcl": 57.515,
     "qa": 51.86
@@ -1106,6 +1427,7 @@
    },
    "raw": {
     "trex_deaths": 49.0,
+    "trex_seeds": 5,
     "banking77": 7.85,
     "bfcl": 59.0,
     "qa": 51.66
@@ -1123,6 +1445,7 @@
    },
    "raw": {
     "trex_deaths": 43.0,
+    "trex_seeds": 5,
     "banking77": 6.49,
     "bfcl": 57.620000000000005,
     "qa": 49.7
@@ -1140,6 +1463,7 @@
    },
    "raw": {
     "trex_deaths": 40.0,
+    "trex_seeds": 5,
     "banking77": 6.4,
     "bfcl": 57.040000000000006,
     "qa": 44.58
@@ -1157,6 +1481,7 @@
    },
    "raw": {
     "trex_deaths": 40.0,
+    "trex_seeds": 5,
     "banking77": 6.14,
     "bfcl": 57.230000000000004,
     "qa": 45.08
@@ -1174,6 +1499,7 @@
    },
    "raw": {
     "trex_deaths": 49.0,
+    "trex_seeds": 5,
     "banking77": 7.51,
     "bfcl": 59.0,
     "qa": 51.96
@@ -1191,6 +1517,7 @@
    },
    "raw": {
     "trex_deaths": 44.0,
+    "trex_seeds": 5,
     "banking77": 6.75,
     "bfcl": 56.985,
     "qa": 49.35
@@ -1208,6 +1535,7 @@
    },
    "raw": {
     "trex_deaths": 52.0,
+    "trex_seeds": 5,
     "banking77": 8.38,
     "bfcl": 57.905,
     "qa": 52.96
@@ -1225,6 +1553,7 @@
    },
    "raw": {
     "trex_deaths": 52.0,
+    "trex_seeds": 5,
     "banking77": 7.84,
     "bfcl": 59.97,
     "qa": 53.26
@@ -1242,6 +1571,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 9.27,
     "bfcl": 59.85,
     "qa": 55.52
@@ -1259,6 +1589,7 @@
    },
    "raw": {
     "trex_deaths": 47.0,
+    "trex_seeds": 5,
     "banking77": 7.02,
     "bfcl": 57.98,
     "qa": 49.25
@@ -1276,6 +1607,7 @@
    },
    "raw": {
     "trex_deaths": 52.0,
+    "trex_seeds": 5,
     "banking77": 7.72,
     "bfcl": 59.75,
     "qa": 52.31
@@ -1293,6 +1625,7 @@
    },
    "raw": {
     "trex_deaths": 47.0,
+    "trex_seeds": 5,
     "banking77": 6.92,
     "bfcl": 58.005,
     "qa": 49.8
@@ -1310,6 +1643,7 @@
    },
    "raw": {
     "trex_deaths": 48.0,
+    "trex_seeds": 5,
     "banking77": 7.95,
     "bfcl": 55.245000000000005,
     "qa": 49.0
@@ -1327,6 +1661,7 @@
    },
    "raw": {
     "trex_deaths": 49.0,
+    "trex_seeds": 5,
     "banking77": 7.21,
     "bfcl": 58.300000000000004,
     "qa": 51.1
@@ -1344,6 +1679,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 9.06,
     "bfcl": 60.235,
     "qa": 54.47
@@ -1361,6 +1697,7 @@
    },
    "raw": {
     "trex_deaths": 41.0,
+    "trex_seeds": 5,
     "banking77": 5.81,
     "bfcl": 56.21,
     "qa": 46.44
@@ -1378,6 +1715,7 @@
    },
    "raw": {
     "trex_deaths": 52.0,
+    "trex_seeds": 5,
     "banking77": 8.56,
     "bfcl": 55.605000000000004,
     "qa": 51.1
@@ -1395,6 +1733,7 @@
    },
    "raw": {
     "trex_deaths": 47.0,
+    "trex_seeds": 5,
     "banking77": 6.63,
     "bfcl": 56.45,
     "qa": 51.96
@@ -1412,6 +1751,7 @@
    },
    "raw": {
     "trex_deaths": 56.0,
+    "trex_seeds": 5,
     "banking77": 8.66,
     "bfcl": 58.10000000000001,
     "qa": 54.17
@@ -1429,6 +1769,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 8.73,
     "bfcl": 59.385000000000005,
     "qa": 55.87
@@ -1446,6 +1787,7 @@
    },
    "raw": {
     "trex_deaths": 57.0,
+    "trex_seeds": 5,
     "banking77": 8.73,
     "bfcl": 58.295,
     "qa": 55.12
@@ -1463,6 +1805,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 8.77,
     "bfcl": 58.775000000000006,
     "qa": 55.62
@@ -1480,6 +1823,7 @@
    },
    "raw": {
     "trex_deaths": 55.0,
+    "trex_seeds": 5,
     "banking77": 8.22,
     "bfcl": 57.735,
     "qa": 53.66
@@ -1497,6 +1841,7 @@
    },
    "raw": {
     "trex_deaths": 50.0,
+    "trex_seeds": 5,
     "banking77": 7.14,
     "bfcl": 57.47,
     "qa": 50.0
@@ -1514,6 +1859,7 @@
    },
    "raw": {
     "trex_deaths": 47.0,
+    "trex_seeds": 5,
     "banking77": 6.6,
     "bfcl": 56.865,
     "qa": 47.94
@@ -1531,6 +1877,7 @@
    },
    "raw": {
     "trex_deaths": 50.0,
+    "trex_seeds": 5,
     "banking77": 6.76,
     "bfcl": 56.985,
     "qa": 51.66
@@ -1548,6 +1895,7 @@
    },
    "raw": {
     "trex_deaths": 59.0,
+    "trex_seeds": 5,
     "banking77": 8.69,
     "bfcl": 57.2,
     "qa": 54.27
@@ -1565,6 +1913,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 7.94,
     "bfcl": 59.29,
     "qa": 55.47
@@ -1582,6 +1931,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 8.32,
     "bfcl": 56.81999999999999,
     "qa": 55.77
@@ -1599,6 +1949,7 @@
    },
    "raw": {
     "trex_deaths": 50.0,
+    "trex_seeds": 5,
     "banking77": 6.62,
     "bfcl": 57.815,
     "qa": 48.39
@@ -1616,6 +1967,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 8.14,
     "bfcl": 56.650000000000006,
     "qa": 54.62
@@ -1633,6 +1985,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 7.77,
     "bfcl": 57.79,
     "qa": 54.72
@@ -1650,6 +2003,7 @@
    },
    "raw": {
     "trex_deaths": 51.0,
+    "trex_seeds": 5,
     "banking77": 6.37,
     "bfcl": 57.495,
     "qa": 49.85
@@ -1667,6 +2021,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 7.1,
     "bfcl": 61.055,
     "qa": 54.17
@@ -1684,6 +2039,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 8.13,
     "bfcl": 56.334999999999994,
     "qa": 54.47
@@ -1701,6 +2057,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 8.34,
     "bfcl": 57.495,
     "qa": 50.8
@@ -1718,6 +2075,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 7.24,
     "bfcl": 60.79,
     "qa": 52.46
@@ -1735,6 +2093,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 8.07,
     "bfcl": 56.235,
     "qa": 53.82
@@ -1752,6 +2111,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 6.98,
     "bfcl": 61.055,
     "qa": 52.91
@@ -1769,6 +2129,7 @@
    },
    "raw": {
     "trex_deaths": 59.0,
+    "trex_seeds": 5,
     "banking77": 8.71,
     "bfcl": 57.28,
     "qa": 46.89
@@ -1786,6 +2147,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 6.84,
     "bfcl": 61.155,
     "qa": 52.76
@@ -1803,6 +2165,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 7.57,
     "bfcl": 57.205,
     "qa": 53.82
@@ -1820,6 +2183,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 8.55,
     "bfcl": 56.985,
     "qa": 47.44
@@ -1837,6 +2201,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 7.69,
     "bfcl": 56.14,
     "qa": 53.41
@@ -1854,6 +2219,7 @@
    },
    "raw": {
     "trex_deaths": 55.0,
+    "trex_seeds": 5,
     "banking77": 6.58,
     "bfcl": 58.2,
     "qa": 49.45
@@ -1871,6 +2237,7 @@
    },
    "raw": {
     "trex_deaths": 57.0,
+    "trex_seeds": 5,
     "banking77": 7.01,
     "bfcl": 58.105000000000004,
     "qa": 48.9
@@ -1888,6 +2255,7 @@
    },
    "raw": {
     "trex_deaths": 65.0,
+    "trex_seeds": 5,
     "banking77": 5.93,
     "bfcl": 48.97,
     "qa": 70.18
@@ -1905,6 +2273,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 7.53,
     "bfcl": 56.495000000000005,
     "qa": 48.34
@@ -1922,6 +2291,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 7.66,
     "bfcl": 58.269999999999996,
     "qa": 44.83
@@ -1939,6 +2309,7 @@
    },
    "raw": {
     "trex_deaths": 59.0,
+    "trex_seeds": 5,
     "banking77": 7.69,
     "bfcl": 56.89,
     "qa": 46.29
@@ -1956,6 +2327,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 6.67,
     "bfcl": 58.15,
     "qa": 50.65
@@ -1973,6 +2345,7 @@
    },
    "raw": {
     "trex_deaths": 65.0,
+    "trex_seeds": 5,
     "banking77": 5.06,
     "bfcl": 50.335,
     "qa": 70.48
@@ -1990,6 +2363,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 4.7,
     "bfcl": 50.474999999999994,
     "qa": 67.57
@@ -2007,6 +2381,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 4.6,
     "bfcl": 50.985,
     "qa": 67.02
@@ -2024,6 +2399,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 5.11,
     "bfcl": 48.269999999999996,
     "qa": 67.67
@@ -2041,6 +2417,7 @@
    },
    "raw": {
     "trex_deaths": 59.0,
+    "trex_seeds": 5,
     "banking77": 6.57,
     "bfcl": 56.160000000000004,
     "qa": 46.64
@@ -2058,6 +2435,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 5.14,
     "bfcl": 47.540000000000006,
     "qa": 68.47
@@ -2075,6 +2453,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 4.31,
     "bfcl": 61.355,
     "qa": 50.2
@@ -2092,6 +2471,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 6.92,
     "bfcl": 58.730000000000004,
     "qa": 37.1
@@ -2109,6 +2489,7 @@
    },
    "raw": {
     "trex_deaths": 56.0,
+    "trex_seeds": 5,
     "banking77": 5.69,
     "bfcl": 60.89,
     "qa": 35.24
@@ -2126,6 +2507,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 6.38,
     "bfcl": 55.94,
     "qa": 41.77
@@ -2143,6 +2525,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 6.02,
     "bfcl": 56.305,
     "qa": 42.32
@@ -2160,6 +2543,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 4.09,
     "bfcl": 47.69,
     "qa": 66.72
@@ -2177,6 +2561,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 4.51,
     "bfcl": 56.33,
     "qa": 49.4
@@ -2194,6 +2579,7 @@
    },
    "raw": {
     "trex_deaths": 65.0,
+    "trex_seeds": 5,
     "banking77": 3.78,
     "bfcl": 48.61,
     "qa": 64.91
@@ -2211,6 +2597,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 3.69,
     "bfcl": 46.82,
     "qa": 64.56
@@ -2228,6 +2615,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 4.27,
     "bfcl": 54.78,
     "qa": 47.79
@@ -2245,6 +2633,7 @@
    },
    "raw": {
     "trex_deaths": 0.0,
+    "trex_seeds": 5,
     "banking77": 1.32,
     "bfcl": 44.650000000000006,
     "qa": 9.34
@@ -2262,6 +2651,7 @@
    },
    "raw": {
     "trex_deaths": 28.0,
+    "trex_seeds": 5,
     "banking77": 2.86,
     "bfcl": 44.425,
     "qa": 8.28
@@ -2279,6 +2669,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 5.49,
     "bfcl": 56.185,
     "qa": 33.23
@@ -2296,6 +2687,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 4.92,
     "bfcl": 56.550000000000004,
     "qa": 33.53
@@ -2313,6 +2705,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 3.47,
     "bfcl": 57.685,
     "qa": 29.67
@@ -2330,6 +2723,7 @@
    },
    "raw": {
     "trex_deaths": 21.0,
+    "trex_seeds": 5,
     "banking77": 1.47,
     "bfcl": 32.445,
     "qa": 3.92
@@ -2347,6 +2741,7 @@
    },
    "raw": {
     "trex_deaths": 3.0,
+    "trex_seeds": 5,
     "banking77": 1.38,
     "bfcl": 34.29,
     "qa": 3.97
@@ -2364,6 +2759,7 @@
    },
    "raw": {
     "trex_deaths": 20.0,
+    "trex_seeds": 5,
     "banking77": 1.17,
     "bfcl": 30.825000000000003,
     "qa": 4.67
@@ -2381,6 +2777,7 @@
    },
    "raw": {
     "trex_deaths": 0.0,
+    "trex_seeds": 5,
     "banking77": 1.37,
     "bfcl": 32.265,
     "qa": 3.77
@@ -2398,6 +2795,7 @@
    },
    "raw": {
     "trex_deaths": 0.0,
+    "trex_seeds": 5,
     "banking77": 0.94,
     "bfcl": 30.535,
     "qa": 4.02
@@ -2415,6 +2813,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 3.33,
     "bfcl": 54.095,
     "qa": 29.07
@@ -2432,6 +2831,7 @@
    },
    "raw": {
     "trex_deaths": 30.0,
+    "trex_seeds": 5,
     "banking77": 1.22,
     "bfcl": 24.0,
     "qa": 3.77
@@ -2449,6 +2849,7 @@
    },
    "raw": {
     "trex_deaths": 44.0,
+    "trex_seeds": 5,
     "banking77": 2.38,
     "bfcl": 43.864999999999995,
     "qa": 6.28
@@ -2466,6 +2867,7 @@
    },
    "raw": {
     "trex_deaths": 33.0,
+    "trex_seeds": 5,
     "banking77": 1.36,
     "bfcl": 31.29,
     "qa": 3.36
@@ -2483,6 +2885,7 @@
    },
    "raw": {
     "trex_deaths": 36.0,
+    "trex_seeds": 5,
     "banking77": 1.68,
     "bfcl": 30.205,
     "qa": 4.52
@@ -2500,6 +2903,7 @@
    },
    "raw": {
     "trex_deaths": 35.0,
+    "trex_seeds": 5,
     "banking77": 1.45,
     "bfcl": 28.665,
     "qa": 3.11
@@ -2517,6 +2921,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 2.62,
     "bfcl": 50.325,
     "qa": 17.92
@@ -2534,6 +2939,7 @@
    },
    "raw": {
     "trex_deaths": 37.0,
+    "trex_seeds": 5,
     "banking77": 0.92,
     "bfcl": 31.115000000000002,
     "qa": 0.3
@@ -2551,6 +2957,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 2.19,
     "bfcl": 49.59,
     "qa": 10.59
@@ -2568,6 +2975,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 2.52,
     "bfcl": 43.265,
     "qa": 17.57
@@ -2585,6 +2993,7 @@
    },
    "raw": {
     "trex_deaths": 44.0,
+    "trex_seeds": 5,
     "banking77": 1.45,
     "bfcl": 32.145,
     "qa": 4.42
@@ -2602,6 +3011,7 @@
    },
    "raw": {
     "trex_deaths": 44.0,
+    "trex_seeds": 5,
     "banking77": 1.37,
     "bfcl": 25.845,
     "qa": 2.66
@@ -2619,6 +3029,7 @@
    },
    "raw": {
     "trex_deaths": 46.0,
+    "trex_seeds": 5,
     "banking77": 1.92,
     "bfcl": 31.299999999999997,
     "qa": 0.7
@@ -2636,6 +3047,7 @@
    },
    "raw": {
     "trex_deaths": 52.0,
+    "trex_seeds": 5,
     "banking77": 1.56,
     "bfcl": 34.205,
     "qa": 4.77
@@ -2653,6 +3065,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 1.67,
     "bfcl": 37.42,
     "qa": 8.13
@@ -2670,6 +3083,7 @@
    },
    "raw": {
     "trex_deaths": 65.0,
+    "trex_seeds": 5,
     "banking77": 1.92,
     "bfcl": 40.089999999999996,
     "qa": 0.05
@@ -2687,6 +3101,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 1.68,
     "bfcl": 34.515,
     "qa": 8.08
@@ -2704,6 +3119,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 2.03,
     "bfcl": 30.875,
     "qa": 5.87
@@ -2721,6 +3137,7 @@
    },
    "raw": {
     "trex_deaths": 55.0,
+    "trex_seeds": 5,
     "banking77": 1.37,
     "bfcl": 29.175,
     "qa": 1.91
@@ -2738,6 +3155,7 @@
    },
    "raw": {
     "trex_deaths": 56.0,
+    "trex_seeds": 5,
     "banking77": 1.52,
     "bfcl": 24.66,
     "qa": 2.41
@@ -2755,6 +3173,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 1.65,
     "bfcl": 32.4,
     "qa": 4.87
@@ -2772,6 +3191,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 1.08,
     "bfcl": 33.81,
     "qa": 7.03
@@ -2789,6 +3209,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 1.65,
     "bfcl": 29.25,
     "qa": 4.72
@@ -2806,6 +3227,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 1.71,
     "bfcl": 27.995,
     "qa": 3.77
@@ -2823,6 +3245,7 @@
    },
    "raw": {
     "trex_deaths": 65.0,
+    "trex_seeds": 5,
     "banking77": 1.2,
     "bfcl": 38.29,
     "qa": 0.1
@@ -2840,6 +3263,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 1.48,
     "bfcl": 32.69,
     "qa": 3.46
@@ -2857,6 +3281,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 1.48,
     "bfcl": 31.125,
     "qa": 2.96
@@ -2874,6 +3299,7 @@
    },
    "raw": {
     "trex_deaths": 59.0,
+    "trex_seeds": 5,
     "banking77": 1.25,
     "bfcl": 31.675000000000004,
     "qa": 4.02
@@ -2891,6 +3317,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 1.25,
     "bfcl": 30.645,
     "qa": 3.92
@@ -2908,6 +3335,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 1.27,
     "bfcl": 32.76,
     "qa": 3.31
@@ -2925,6 +3353,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 1.33,
     "bfcl": 27.325,
     "qa": 2.71
@@ -2942,6 +3371,7 @@
    },
    "raw": {
     "trex_deaths": 65.0,
+    "trex_seeds": 5,
     "banking77": 1.6,
     "bfcl": 29.575,
     "qa": 0.7
@@ -2959,6 +3389,7 @@
    },
    "raw": {
     "trex_deaths": 60.0,
+    "trex_seeds": 5,
     "banking77": 1.26,
     "bfcl": 24.729999999999997,
     "qa": 2.11

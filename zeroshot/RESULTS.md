@@ -65,6 +65,9 @@ only for reporting the picks. SWE is reported but left out: nothing beats random
 - The T-Rex-winning L36 model ranks 131st of 173 on dev. On this scorecard, "Gemma beats CLM" is a T-Rex-only result.
 - On dev, the top dozen Gemma checkpoints (3M last layer, with or without HN) sit within 0.04 of each other. That's
   inside T-Rex's 5-seed noise, so there's no meaningful winner among them yet.
+- Update (Day 5, `official_benchmark/results/DAY5_RESULTS.md`): the dev shortlist now has 20 T-Rex seeds (blocks
+  100, 105, 110, 115). The dev pick becomes `stage2g_hn_s0/epoch001.pt` (0.751), tied with its epochs 2/4/6 and with
+  `stage1_gemma_3m_s0/best_replay.pt` (0.745). Hard negatives on Gemma seeds 1 and 2 didn't help.
 
 ## Protocol details
 

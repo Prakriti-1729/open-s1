@@ -1,0 +1,28 @@
+{
+ "system": "stage1_head_training_3m_lr3e5/best.pt",
+ "encoder": "gemma",
+ "banking77": 10.52,
+ "bfcl": 67.3,
+ "bfcl_detail": {
+  "multiple": {
+   "accuracy": 86.73,
+   "n": 98,
+   "chance": 38.1
+  },
+  "live_multiple": {
+   "accuracy": 47.87,
+   "n": 516,
+   "chance": 30.15
+  }
+ },
+ "qa": 84.74,
+ "qa_detail": {
+  "pool_recall@1": 84.74,
+  "pool_recall@5": 95.98,
+  "pool_mrr": 0.8995,
+  "pool_size": 1992,
+  "same_doc_accuracy": 93.32,
+  "same_doc_n": 1992,
+  "same_doc_chance": 12.5
+ }
+}

@@ -1,0 +1,44 @@
+vector cache: 749 texts from /home/praks/work/system-one/official_benchmark/vcache/sweep_dev_seeds_more_446666/stage2g_hn_s0_epoch003.pt
+Loading weights:   0%|          | 0/677 [00:00<?, ?it/s]Loading weights:   3%|▎         | 21/677 [00:00<00:03, 200.82it/s]Loading weights:   9%|▉         | 64/677 [00:00<00:01, 329.19it/s]Loading weights:  15%|█▌        | 104/677 [00:00<00:01, 331.43it/s]Loading weights:  21%|██▏       | 145/677 [00:00<00:01, 352.55it/s]Loading weights:  27%|██▋       | 181/677 [00:00<00:01, 330.21it/s]Loading weights:  32%|███▏      | 215/677 [00:00<00:01, 329.42it/s]Loading weights:  37%|███▋      | 250/677 [00:00<00:01, 327.04it/s]Loading weights:  42%|████▏     | 284/677 [00:00<00:01, 326.49it/s]Loading weights:  47%|████▋     | 317/677 [00:00<00:01, 326.58it/s]Loading weights:  52%|█████▏    | 352/677 [00:01<00:01, 324.77it/s]Loading weights:  57%|█████▋    | 385/677 [00:01<00:00, 319.90it/s]Loading weights:  62%|██████▏   | 418/677 [00:01<00:00, 320.29it/s]Loading weights:  67%|██████▋   | 451/677 [00:01<00:00, 308.65it/s]Loading weights:  72%|███████▏  | 488/677 [00:01<00:00, 325.55it/s]Loading weights:  77%|███████▋  | 521/677 [00:01<00:00, 308.83it/s]Loading weights:  83%|████████▎ | 560/677 [00:01<00:00, 323.80it/s]Loading weights:  88%|████████▊ | 593/677 [00:01<00:00, 300.98it/s]Loading weights:  93%|█████████▎| 629/677 [00:01<00:00, 312.78it/s]Loading weights:  98%|█████████▊| 661/677 [00:02<00:00, 307.86it/s]Loading weights: 100%|██████████| 677/677 [00:02<00:00, 322.48it/s]
+vector cache: +2 new, 751 texts saved to /home/praks/work/system-one/official_benchmark/vcache/sweep_dev_seeds_more_446666/stage2g_hn_s0_epoch003.pt
+[stage1_lockstep6_noguarded_labeled seed=105] survived=False deaths=9 best_score=86 decisions=604 agreement=0.538 latency_p50=16.5ms model_p50=1.2ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.9 last_error=None
+[stage1_lockstep6_noguarded_labeled seed=106] survived=False deaths=9 best_score=94 decisions=605 agreement=0.526 latency_p50=16.5ms model_p50=1.2ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.9 last_error=None
+[stage1_lockstep6_noguarded_labeled seed=107] survived=False deaths=9 best_score=85 decisions=606 agreement=0.55 latency_p50=16.5ms model_p50=1.2ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.9 last_error=None
+vector cache: +1 new, 752 texts saved to /home/praks/work/system-one/official_benchmark/vcache/sweep_dev_seeds_more_446666/stage2g_hn_s0_epoch003.pt
+[stage1_lockstep6_noguarded_labeled seed=108] survived=False deaths=7 best_score=112 decisions=603 agreement=0.532 latency_p50=16.5ms model_p50=1.2ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.9 last_error=None
+vector cache: +1 new, 753 texts saved to /home/praks/work/system-one/official_benchmark/vcache/sweep_dev_seeds_more_446666/stage2g_hn_s0_epoch003.pt
+[stage1_lockstep6_noguarded_labeled seed=109] survived=False deaths=8 best_score=99 decisions=603 agreement=0.529 latency_p50=16.5ms model_p50=1.2ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.9 last_error=None
+
+Policy          Guard    Survived     Deaths   Mean Score   Mean Dec     Emerg    Arr      Err    Enc_ms     Head_ms   
+--------------------------------------------------------------------------------------------------------------
+stage1_lockstep6_noguarded_labeled False    0/5          42       95.2         604.2        0        0        0      0.3        0.9       
+
+{
+ "model": "stage1",
+ "endpoint": "SystemOne local",
+ "checkpoint": "../stage2g_hn_s0/epoch003.pt",
+ "candidates": "labeled",
+ "encoder_device": "cuda:0",
+ "head_device": "cuda:0",
+ "mode": "lockstep6",
+ "shield": false,
+ "course_style": "original",
+ "prompt": "labeled",
+ "duration_s": 60.0,
+ "seeds": 5,
+ "survived": 0,
+ "deaths": 42,
+ "mean_best_score": 95.2,
+ "mean_decisions": 604.2,
+ "mean_agreement_with_planner": 0.535,
+ "latency_ms_p50_median": 16.5,
+ "model_ms_p50_median": 1.2,
+ "errors": 0,
+ "answers_discarded": 0,
+ "shield_interventions": 0,
+ "emergency_saves": 0,
+ "arrival_saves": 0,
+ "encode_ms_p50_median": 0.3209220012649894,
+ "head_ms_p50_median": 0.8726339947315864,
+ "inflight": 1
+}

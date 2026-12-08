@@ -1,0 +1,51 @@
+vector cache: 2947 texts from /home/praks/work/system-one/official_benchmark/vcache/sweep_dev_seeds_more_446666/stage1_qwen_3m_s2_epoch040.pt
+[stage1_lockstep6_noguarded_labeled seed=105] survived=False deaths=5 best_score=198 decisions=604 agreement=0.293 latency_p50=16.5ms model_p50=1.2ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.9 last_error=None
+[stage1_lockstep6_noguarded_labeled seed=106] survived=False deaths=4 best_score=149 decisions=603 agreement=0.327 latency_p50=16.5ms model_p50=1.2ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.9 last_error=None
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   4%|▍         | 15/398 [00:00<00:02, 144.23it/s]Loading weights:  12%|█▏        | 48/398 [00:00<00:01, 241.57it/s]Loading weights:  21%|██        | 82/398 [00:00<00:01, 279.86it/s]Loading weights:  30%|██▉       | 119/398 [00:00<00:00, 310.49it/s]Loading weights:  39%|███▊      | 154/398 [00:00<00:00, 321.21it/s]Loading weights:  47%|████▋     | 187/398 [00:00<00:00, 317.96it/s]Loading weights:  55%|█████▌    | 219/398 [00:00<00:00, 316.44it/s]Loading weights:  64%|██████▍   | 254/398 [00:00<00:00, 326.78it/s]Loading weights:  72%|███████▏  | 287/398 [00:00<00:00, 327.18it/s]Loading weights:  81%|████████  | 321/398 [00:01<00:00, 322.73it/s]Loading weights:  89%|████████▉ | 356/398 [00:01<00:00, 329.49it/s]Loading weights:  98%|█████████▊| 390/398 [00:01<00:00, 328.56it/s]Loading weights: 100%|██████████| 398/398 [00:01<00:00, 317.48it/s]
+[transformers] [1mQwen3Model LOAD REPORT[0m from: /home/praks/.cache/huggingface/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218
+Key            | Status     |  | 
+---------------+------------+--+-
+lm_head.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+vector cache: +10 new, 2957 texts saved to /home/praks/work/system-one/official_benchmark/vcache/sweep_dev_seeds_more_446666/stage1_qwen_3m_s2_epoch040.pt
+[stage1_lockstep6_noguarded_labeled seed=107] survived=False deaths=4 best_score=226 decisions=603 agreement=0.322 latency_p50=16.5ms model_p50=1.2ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.9 last_error=None
+vector cache: +3 new, 2960 texts saved to /home/praks/work/system-one/official_benchmark/vcache/sweep_dev_seeds_more_446666/stage1_qwen_3m_s2_epoch040.pt
+[stage1_lockstep6_noguarded_labeled seed=108] survived=False deaths=3 best_score=280 decisions=602 agreement=0.341 latency_p50=16.5ms model_p50=1.2ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.9 last_error=None
+vector cache: +4 new, 2964 texts saved to /home/praks/work/system-one/official_benchmark/vcache/sweep_dev_seeds_more_446666/stage1_qwen_3m_s2_epoch040.pt
+[stage1_lockstep6_noguarded_labeled seed=109] survived=False deaths=3 best_score=237 decisions=602 agreement=0.347 latency_p50=16.5ms model_p50=1.2ms errors=0 emerg=0 arr=0 enc_ms=0.3 head_ms=0.9 last_error=None
+
+Policy          Guard    Survived     Deaths   Mean Score   Mean Dec     Emerg    Arr      Err    Enc_ms     Head_ms   
+--------------------------------------------------------------------------------------------------------------
+stage1_lockstep6_noguarded_labeled False    0/5          19       218.0        602.8        0        0        0      0.3        0.9       
+
+{
+ "model": "stage1",
+ "endpoint": "SystemOne local",
+ "checkpoint": "../stage1_qwen_3m_s2/epoch040.pt",
+ "candidates": "labeled",
+ "encoder_device": "cuda:1",
+ "head_device": "cuda:1",
+ "mode": "lockstep6",
+ "shield": false,
+ "course_style": "original",
+ "prompt": "labeled",
+ "duration_s": 60.0,
+ "seeds": 5,
+ "survived": 0,
+ "deaths": 19,
+ "mean_best_score": 218.0,
+ "mean_decisions": 602.8,
+ "mean_agreement_with_planner": 0.326,
+ "latency_ms_p50_median": 16.5,
+ "model_ms_p50_median": 1.2,
+ "errors": 0,
+ "answers_discarded": 0,
+ "shield_interventions": 0,
+ "emergency_saves": 0,
+ "arrival_saves": 0,
+ "encode_ms_p50_median": 0.3302950062789023,
+ "head_ms_p50_median": 0.8728679968044162,
+ "inflight": 1
+}

@@ -1,0 +1,215 @@
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<01:38,  4.03it/s]Loading weights:   3%|▎         | 12/398 [00:00<00:09, 42.66it/s]Loading weights:   6%|▋         | 25/398 [00:00<00:05, 62.89it/s]Loading weights:  10%|▉         | 38/398 [00:00<00:04, 77.17it/s]Loading weights:  13%|█▎        | 52/398 [00:00<00:03, 94.91it/s]Loading weights:  16%|█▌        | 64/398 [00:00<00:03, 100.61it/s]Loading weights:  19%|█▉        | 77/398 [00:00<00:02, 107.43it/s]Loading weights:  23%|██▎       | 91/398 [00:01<00:02, 110.79it/s]Loading weights:  26%|██▌       | 103/398 [00:01<00:02, 106.83it/s]Loading weights:  29%|██▉       | 115/398 [00:01<00:02, 104.52it/s]Loading weights:  33%|███▎      | 130/398 [00:01<00:02, 114.63it/s]Loading weights:  36%|███▌      | 142/398 [00:01<00:02, 114.31it/s]Loading weights:  39%|███▉      | 155/398 [00:01<00:02, 118.25it/s]Loading weights:  42%|████▏     | 168/398 [00:01<00:01, 116.44it/s]Loading weights:  45%|████▌     | 180/398 [00:01<00:01, 111.00it/s]Loading weights:  48%|████▊     | 192/398 [00:01<00:01, 107.64it/s]Loading weights:  52%|█████▏    | 206/398 [00:02<00:01, 115.50it/s]Loading weights:  55%|█████▍    | 218/398 [00:02<00:01, 116.42it/s]Loading weights:  58%|█████▊    | 231/398 [00:02<00:01, 118.30it/s]Loading weights:  61%|██████    | 243/398 [00:02<00:01, 118.66it/s]Loading weights:  64%|██████▍   | 256/398 [00:02<00:01, 115.57it/s]Loading weights:  67%|██████▋   | 268/398 [00:02<00:01, 110.58it/s]Loading weights:  70%|███████   | 280/398 [00:02<00:01, 106.63it/s]Loading weights:  74%|███████▍  | 295/398 [00:02<00:00, 116.16it/s]Loading weights:  77%|███████▋  | 308/398 [00:02<00:00, 118.35it/s]Loading weights:  81%|████████  | 321/398 [00:03<00:00, 121.37it/s]Loading weights:  84%|████████▍ | 334/398 [00:03<00:00, 110.39it/s]Loading weights:  87%|████████▋ | 346/398 [00:03<00:00, 107.39it/s]Loading weights:  90%|█████████ | 360/398 [00:03<00:00, 115.71it/s]Loading weights:  93%|█████████▎| 372/398 [00:03<00:00, 115.33it/s]Loading weights:  96%|█████████▋| 384/398 [00:03<00:00, 114.25it/s]Loading weights: 100%|██████████| 398/398 [00:03<00:00, 106.97it/s]
+[transformers] [1mQwen3Model LOAD REPORT[0m from: /home/praks/.cache/huggingface/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218
+Key            | Status     |  | 
+---------------+------------+--+-
+lm_head.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+clm                                                     qwen       banking  12.4  bfcl  82.6  qa  71.3  (27 s)
+layer_qwen200k_s0/best_replay.pt                        qwen       banking   1.4  bfcl  25.8  qa   2.7  (1 s)
+layer_qwen200k_s0/epoch001.pt                           qwen       banking   1.9  bfcl  40.1  qa   0.1  (1 s)
+layer_qwen200k_s0/epoch020.pt                           qwen       banking   2.4  bfcl  43.9  qa   6.3  (1 s)
+layer_qwen200k_s1/best_replay.pt                        qwen       banking   1.3  bfcl  27.3  qa   2.7  (1 s)
+layer_qwen200k_s1/epoch012.pt                           qwen       banking   1.4  bfcl  28.7  qa   3.1  (1 s)
+layer_qwen200k_s1/epoch036.pt                           qwen       banking   2.9  bfcl  44.4  qa   8.3  (1 s)
+layer_qwen200k_s2/best_replay.pt                        qwen       banking   1.2  bfcl  24.0  qa   3.8  (1 s)
+layer_qwen200k_s2/epoch008.pt                           qwen       banking   1.3  bfcl  24.7  qa   2.1  (1 s)
+layer_qwen200k_s2/epoch012.pt                           qwen       banking   1.6  bfcl  29.2  qa   4.7  (1 s)
+stage1_qwen_10m/epoch001.pt                             qwen       banking   5.5  bfcl  56.2  qa  33.2  (1 s)
+stage1_qwen_10m/epoch002.pt                             qwen       banking   7.5  bfcl  56.5  qa  48.3  (1 s)
+stage1_qwen_10m/epoch003.pt                             qwen       banking   8.2  bfcl  58.4  qa  50.6  (1 s)
+stage1_qwen_10m/epoch004.pt                             qwen       banking   8.2  bfcl  57.5  qa  51.9  (1 s)
+stage1_qwen_10m/epoch005.pt                             qwen       banking   8.4  bfcl  57.9  qa  53.0  (1 s)
+stage1_qwen_10m/epoch006.pt                             qwen       banking   8.2  bfcl  57.7  qa  52.8  (1 s)
+stage1_qwen_10m/epoch007.pt                             qwen       banking   8.1  bfcl  57.9  qa  53.1  (1 s)
+stage1_qwen_10m/epoch008.pt                             qwen       banking   8.2  bfcl  57.7  qa  53.7  (1 s)
+stage1_qwen_10m/epoch009.pt                             qwen       banking   8.5  bfcl  58.1  qa  53.6  (1 s)
+stage1_qwen_10m/epoch010.pt                             qwen       banking   8.5  bfcl  58.4  qa  54.6  (1 s)
+stage1_qwen_10m/epoch011.pt                             qwen       banking   8.7  bfcl  58.1  qa  54.2  (1 s)
+stage1_qwen_10m/epoch012.pt                             qwen       banking   8.7  bfcl  57.2  qa  54.3  (1 s)
+stage1_qwen_10m/epoch013.pt                             qwen       banking   8.7  bfcl  58.3  qa  55.1  (1 s)
+stage1_qwen_10m/epoch014.pt                             qwen       banking   8.8  bfcl  58.8  qa  55.6  (1 s)
+stage1_qwen_10m/epoch015.pt                             qwen       banking   8.7  bfcl  59.4  qa  55.9  (1 s)
+stage1_qwen_10m_s1/epoch003.pt                          qwen       banking   7.0  bfcl  58.0  qa  49.2  (1 s)
+stage1_qwen_10m_s1/epoch004.pt                          qwen       banking   7.1  bfcl  57.5  qa  50.0  (1 s)
+stage1_qwen_10m_s1/epoch005.pt                          qwen       banking   7.2  bfcl  58.3  qa  51.1  (1 s)
+stage1_qwen_10m_s1/epoch006.pt                          qwen       banking   7.5  bfcl  59.0  qa  52.0  (1 s)
+stage1_qwen_10m_s1/epoch007.pt                          qwen       banking   7.8  bfcl  59.0  qa  51.7  (1 s)
+stage1_qwen_10m_s1/epoch015.pt                          qwen       banking   7.8  bfcl  57.8  qa  54.7  (1 s)
+stage1_qwen_10m_s2/epoch001.pt                          qwen       banking   4.9  bfcl  56.6  qa  33.5  (1 s)
+stage1_qwen_10m_s2/epoch003.pt                          qwen       banking   7.9  bfcl  58.8  qa  51.4  (1 s)
+stage1_qwen_10m_s2/epoch005.pt                          qwen       banking   7.7  bfcl  59.8  qa  52.3  (1 s)
+stage1_qwen_10m_s2/epoch006.pt                          qwen       banking   7.8  bfcl  60.0  qa  53.3  (1 s)
+stage1_qwen_10m_s2/epoch010.pt                          qwen       banking   9.1  bfcl  60.2  qa  54.5  (1 s)
+stage1_qwen_10m_s2/epoch015.pt                          qwen       banking   9.3  bfcl  59.9  qa  55.5  (1 s)
+stage1_qwen_1m_s0/best_replay.pt                        qwen       banking   6.0  bfcl  57.3  qa  45.6  (1 s)
+stage1_qwen_1m_s0/epoch096.pt                           qwen       banking   5.6  bfcl  56.2  qa  46.3  (1 s)
+stage1_qwen_1m_s0/epoch100.pt                           qwen       banking   5.8  bfcl  56.2  qa  46.4  (1 s)
+stage1_qwen_1m_s0/epoch120.pt                           qwen       banking   5.9  bfcl  57.1  qa  45.6  (1 s)
+stage1_qwen_1m_s0/epoch132.pt                           qwen       banking   5.9  bfcl  57.0  qa  45.5  (1 s)
+stage1_qwen_1m_s0/epoch144.pt                           qwen       banking   6.2  bfcl  57.3  qa  45.3  (1 s)
+stage1_qwen_1m_s1/epoch048.pt                           qwen       banking   6.4  bfcl  57.2  qa  45.9  (1 s)
+stage1_qwen_1m_s1/epoch060.pt                           qwen       banking   6.3  bfcl  56.6  qa  45.9  (1 s)
+stage1_qwen_1m_s1/epoch064.pt                           qwen       banking   6.6  bfcl  56.4  qa  46.3  (1 s)
+stage1_qwen_1m_s1/epoch072.pt                           qwen       banking   6.4  bfcl  56.9  qa  46.0  (1 s)
+stage1_qwen_1m_s1/epoch144.pt                           qwen       banking   6.5  bfcl  56.3  qa  45.7  (1 s)
+stage1_qwen_1m_s2/best_replay.pt                        qwen       banking   1.5  bfcl  24.7  qa   2.4  (1 s)
+stage1_qwen_1m_s2/epoch096.pt                           qwen       banking   6.2  bfcl  57.3  qa  45.1  (1 s)
+stage1_qwen_1m_s2/epoch100.pt                           qwen       banking   6.2  bfcl  57.8  qa  44.3  (1 s)
+stage1_qwen_1m_s2/epoch108.pt                           qwen       banking   6.3  bfcl  56.7  qa  45.2  (1 s)
+stage1_qwen_1m_s2/epoch132.pt                           qwen       banking   6.4  bfcl  57.0  qa  44.6  (1 s)
+stage1_qwen_1m_s2/epoch144.pt                           qwen       banking   6.1  bfcl  57.2  qa  45.1  (1 s)
+stage1_qwen_3m/epoch001.pt                              qwen       banking   1.6  bfcl  32.4  qa   4.9  (1 s)
+stage1_qwen_3m/epoch003.pt                              qwen       banking   3.3  bfcl  54.1  qa  29.1  (1 s)
+stage1_qwen_3m/epoch005.pt                              qwen       banking   6.0  bfcl  56.3  qa  42.3  (1 s)
+stage1_qwen_3m/epoch008.pt                              qwen       banking   6.6  bfcl  56.2  qa  46.6  (1 s)
+stage1_qwen_3m/epoch010.pt                              qwen       banking   6.6  bfcl  56.9  qa  47.9  (1 s)
+stage1_qwen_3m/epoch020.pt                              qwen       banking   7.4  bfcl  56.5  qa  48.4  (1 s)
+stage1_qwen_3m/epoch030.pt                              qwen       banking   8.4  bfcl  56.3  qa  49.3  (1 s)
+stage1_qwen_3m/epoch040.pt                              qwen       banking   8.6  bfcl  55.6  qa  51.1  (1 s)
+stage1_qwen_3m/latest.pt                                qwen       banking   8.3  bfcl  57.5  qa  50.8  (1 s)
+stage1_qwen_3m_replay/best_replay.pt                    qwen       banking   7.6  bfcl  54.9  qa  50.6  (1 s)
+stage1_qwen_3m_replay/epoch020.pt                       qwen       banking   6.6  bfcl  57.8  qa  48.4  (1 s)
+stage1_qwen_3m_replay/epoch030.pt                       qwen       banking   7.3  bfcl  56.6  qa  49.2  (1 s)
+stage1_qwen_3m_replay/epoch040.pt                       qwen       banking   7.0  bfcl  55.6  qa  50.4  (1 s)
+stage1_qwen_3m_replay/epoch048.pt                       qwen       banking   7.2  bfcl  54.7  qa  50.3  (1 s)
+stage1_qwen_3m_s0/best_replay.pt                        qwen       banking   6.9  bfcl  58.7  qa  50.0  (1 s)
+stage1_qwen_3m_s0/epoch010.pt                           qwen       banking   6.0  bfcl  57.3  qa  45.7  (1 s)
+stage1_qwen_3m_s0/epoch020.pt                           qwen       banking   6.8  bfcl  57.2  qa  47.9  (1 s)
+stage1_qwen_3m_s0/epoch048.pt                           qwen       banking   7.4  bfcl  59.8  qa  50.7  (1 s)
+stage1_qwen_3m_s1/epoch001.pt                           qwen       banking   2.0  bfcl  30.9  qa   5.9  (1 s)
+stage1_qwen_3m_s1/epoch003.pt                           qwen       banking   3.5  bfcl  57.7  qa  29.7  (1 s)
+stage1_qwen_3m_s1/epoch005.pt                           qwen       banking   6.9  bfcl  58.7  qa  37.1  (1 s)
+stage1_qwen_3m_s1/epoch008.pt                           qwen       banking   7.7  bfcl  58.3  qa  44.8  (1 s)
+stage1_qwen_3m_s1/epoch010.pt                           qwen       banking   7.7  bfcl  56.9  qa  46.3  (1 s)
+stage1_qwen_3m_s1/epoch020.pt                           qwen       banking   8.0  bfcl  55.2  qa  49.0  (1 s)
+stage1_qwen_3m_s1/epoch030.pt                           qwen       banking   7.8  bfcl  55.8  qa  50.2  (1 s)
+stage1_qwen_3m_s1/epoch040.pt                           qwen       banking   7.7  bfcl  57.4  qa  50.8  (1 s)
+stage1_qwen_3m_s1/epoch048.pt                           qwen       banking   7.3  bfcl  58.8  qa  52.1  (1 s)
+stage1_qwen_3m_s2/best_replay.pt                        qwen       banking   9.3  bfcl  58.8  qa  50.7  (1 s)
+stage1_qwen_3m_s2/epoch005.pt                           qwen       banking   6.4  bfcl  55.9  qa  41.8  (1 s)
+stage1_qwen_3m_s2/epoch008.pt                           qwen       banking   8.6  bfcl  57.0  qa  47.4  (1 s)
+stage1_qwen_3m_s2/epoch010.pt                           qwen       banking   8.7  bfcl  57.3  qa  46.9  (1 s)
+stage1_qwen_3m_s2/epoch020.pt                           qwen       banking   8.9  bfcl  58.2  qa  48.4  (1 s)
+stage1_qwen_3m_s2/epoch030.pt                           qwen       banking   9.3  bfcl  59.6  qa  50.5  (1 s)
+stage1_qwen_3m_s2/epoch040.pt                           qwen       banking   9.4  bfcl  59.4  qa  51.3  (1 s)
+stage1_qwen_3m_s2/epoch048.pt                           qwen       banking   9.5  bfcl  59.8  qa  52.6  (1 s)
+stage1_qwen_6m/epoch002.pt                              qwen       banking   5.7  bfcl  60.9  qa  35.2  (1 s)
+stage1_qwen_6m/epoch005.pt                              qwen       banking   6.8  bfcl  57.0  qa  51.7  (1 s)
+stage1_qwen_6m/epoch006.pt                              qwen       banking   6.6  bfcl  56.5  qa  52.0  (1 s)
+stage1_qwen_6m/epoch024.pt                              qwen       banking   7.9  bfcl  59.3  qa  55.5  (1 s)
+stage1_qwen_6m_s1/epoch009.pt                           qwen       banking   6.7  bfcl  58.1  qa  50.6  (1 s)
+stage1_qwen_6m_s1/epoch019.pt                           qwen       banking   7.2  bfcl  60.8  qa  52.5  (1 s)
+stage1_qwen_6m_s1/epoch020.pt                           qwen       banking   7.0  bfcl  61.1  qa  52.9  (1 s)
+stage1_qwen_6m_s1/epoch023.pt                           qwen       banking   7.1  bfcl  61.1  qa  54.2  (1 s)
+stage1_qwen_6m_s1/epoch024.pt                           qwen       banking   6.8  bfcl  61.2  qa  52.8  (1 s)
+stage1_qwen_6m_s2/epoch015.pt                           qwen       banking   7.6  bfcl  57.2  qa  53.8  (1 s)
+stage1_qwen_6m_s2/epoch016.pt                           qwen       banking   7.7  bfcl  56.1  qa  53.4  (1 s)
+stage1_qwen_6m_s2/epoch020.pt                           qwen       banking   8.1  bfcl  56.7  qa  54.6  (1 s)
+stage1_qwen_6m_s2/epoch021.pt                           qwen       banking   8.1  bfcl  56.2  qa  53.8  (1 s)
+stage1_qwen_6m_s2/epoch023.pt                           qwen       banking   8.1  bfcl  56.3  qa  54.5  (1 s)
+stage1_qwen_6m_s2/epoch024.pt                           qwen       banking   8.3  bfcl  56.8  qa  55.8  (1 s)
+stage2q_hn_improve/epoch001.pt                          qwen       banking   7.0  bfcl  55.6  qa  49.9  (1 s)
+stage2q_hn_improve/epoch002.pt                          qwen       banking   6.5  bfcl  55.6  qa  50.4  (1 s)
+stage2q_hn_improve/epoch003.pt                          qwen       banking   6.3  bfcl  55.9  qa  50.1  (1 s)
+stage2q_hn_improve/epoch004.pt                          qwen       banking   6.2  bfcl  54.8  qa  49.8  (1 s)
+stage2q_hn_improve/epoch005.pt                          qwen       banking   5.8  bfcl  54.0  qa  49.1  (1 s)
+stage2q_hn_improve/epoch006.pt                          qwen       banking   5.8  bfcl  54.8  qa  49.5  (1 s)
+stage2q_hn_rescue/epoch001.pt                           qwen       banking   7.0  bfcl  58.1  qa  48.9  (1 s)
+stage2q_hn_rescue/epoch002.pt                           qwen       banking   6.9  bfcl  58.0  qa  49.8  (1 s)
+stage2q_hn_rescue/epoch003.pt                           qwen       banking   6.8  bfcl  57.0  qa  49.4  (1 s)
+stage2q_hn_rescue/epoch004.pt                           qwen       banking   6.5  bfcl  57.6  qa  49.7  (1 s)
+stage2q_hn_rescue/epoch005.pt                           qwen       banking   6.6  bfcl  58.2  qa  49.5  (1 s)
+stage2q_hn_rescue/epoch006.pt                           qwen       banking   6.4  bfcl  57.5  qa  49.9  (1 s)
+Loading weights:   0%|          | 0/677 [00:00<?, ?it/s]Loading weights:   0%|          | 3/677 [00:00<01:28,  7.64it/s]Loading weights:   2%|▏         | 16/677 [00:00<00:16, 39.78it/s]Loading weights:   4%|▍         | 26/677 [00:00<00:11, 56.08it/s]Loading weights:   6%|▌         | 38/677 [00:00<00:08, 73.57it/s]Loading weights:   7%|▋         | 50/677 [00:00<00:07, 84.02it/s]Loading weights:   9%|▉         | 64/677 [00:00<00:06, 96.73it/s]Loading weights:  12%|█▏        | 78/677 [00:01<00:05, 105.95it/s]Loading weights:  13%|█▎        | 90/677 [00:01<00:05, 103.62it/s]Loading weights:  16%|█▌        | 105/677 [00:01<00:05, 113.34it/s]Loading weights:  18%|█▊        | 119/677 [00:01<00:04, 116.81it/s]Loading weights:  20%|█▉        | 133/677 [00:01<00:04, 119.13it/s]Loading weights:  22%|██▏       | 147/677 [00:01<00:04, 121.89it/s]Loading weights:  24%|██▎       | 160/677 [00:01<00:04, 120.84it/s]Loading weights:  26%|██▌       | 174/677 [00:01<00:04, 120.42it/s]Loading weights:  28%|██▊       | 188/677 [00:01<00:04, 121.31it/s]Loading weights:  30%|██▉       | 201/677 [00:02<00:03, 119.21it/s]Loading weights:  32%|███▏      | 216/677 [00:02<00:03, 122.93it/s]Loading weights:  34%|███▍      | 230/677 [00:02<00:03, 122.40it/s]Loading weights:  36%|███▌      | 244/677 [00:02<00:03, 121.55it/s]Loading weights:  38%|███▊      | 257/677 [00:02<00:03, 117.34it/s]Loading weights:  40%|████      | 271/677 [00:02<00:03, 118.38it/s]Loading weights:  42%|████▏     | 284/677 [00:02<00:03, 115.72it/s]Loading weights:  44%|████▍     | 299/677 [00:02<00:03, 120.87it/s]Loading weights:  46%|████▌     | 312/677 [00:02<00:03, 118.45it/s]Loading weights:  48%|████▊     | 326/677 [00:03<00:02, 120.71it/s]Loading weights:  50%|█████     | 339/677 [00:03<00:02, 116.27it/s]Loading weights:  52%|█████▏    | 354/677 [00:03<00:02, 117.12it/s]Loading weights:  54%|█████▍    | 368/677 [00:03<00:02, 118.60it/s]Loading weights:  56%|█████▋    | 381/677 [00:03<00:02, 117.23it/s]Loading weights:  58%|█████▊    | 396/677 [00:03<00:02, 121.63it/s]Loading weights:  61%|██████    | 410/677 [00:03<00:02, 122.03it/s]Loading weights:  62%|██████▏   | 423/677 [00:03<00:02, 116.54it/s]Loading weights:  65%|██████▍   | 437/677 [00:04<00:02, 117.22it/s]Loading weights:  67%|██████▋   | 451/677 [00:04<00:01, 117.78it/s]Loading weights:  69%|██████▊   | 464/677 [00:04<00:01, 115.82it/s]Loading weights:  71%|███████   | 478/677 [00:04<00:01, 116.01it/s]Loading weights:  73%|███████▎  | 493/677 [00:04<00:01, 121.36it/s]Loading weights:  75%|███████▍  | 506/677 [00:04<00:01, 116.42it/s]Loading weights:  77%|███████▋  | 520/677 [00:04<00:01, 118.87it/s]Loading weights:  79%|███████▉  | 534/677 [00:04<00:01, 118.08it/s]Loading weights:  81%|████████  | 548/677 [00:04<00:01, 119.70it/s]Loading weights:  83%|████████▎ | 561/677 [00:05<00:00, 117.53it/s]Loading weights:  85%|████████▌ | 576/677 [00:05<00:00, 116.71it/s]Loading weights:  87%|████████▋ | 588/677 [00:05<00:00, 109.94it/s]Loading weights:  89%|████████▉ | 603/677 [00:05<00:00, 113.02it/s]Loading weights:  91%|█████████ | 617/677 [00:05<00:00, 116.05it/s]Loading weights:  93%|█████████▎| 630/677 [00:05<00:00, 115.06it/s]Loading weights:  95%|█████████▌| 645/677 [00:05<00:00, 119.74it/s]Loading weights:  97%|█████████▋| 659/677 [00:05<00:00, 119.80it/s]Loading weights: 100%|██████████| 677/677 [00:05<00:00, 113.09it/s]
+layer_gemma_L24_s0/best_replay.pt                       gemma_L24  banking   1.4  bfcl  32.3  qa   3.8  (138 s)
+layer_gemma_L24_s0/epoch001.pt                          gemma_L24  banking   0.9  bfcl  31.1  qa   0.3  (1 s)
+layer_gemma_L24_s0/epoch008.pt                          gemma_L24  banking   1.5  bfcl  31.1  qa   3.0  (1 s)
+layer_gemma_L24_s1/best_replay.pt                       gemma_L24  banking   1.2  bfcl  30.6  qa   3.9  (1 s)
+layer_gemma_L24_s1/epoch005.pt                          gemma_L24  banking   1.6  bfcl  29.6  qa   0.7  (1 s)
+layer_gemma_L24_s1/epoch008.pt                          gemma_L24  banking   1.7  bfcl  28.0  qa   3.8  (1 s)
+layer_gemma_L24_s2/best_replay.pt                       gemma_L24  banking   1.4  bfcl  32.1  qa   4.4  (1 s)
+layer_gemma_L24_s2/epoch001.pt                          gemma_L24  banking   1.2  bfcl  38.3  qa   0.1  (1 s)
+layer_gemma_L24_s2/epoch005.pt                          gemma_L24  banking   1.3  bfcl  32.8  qa   3.3  (1 s)
+Loading weights:   0%|          | 0/677 [00:00<?, ?it/s]Loading weights:   3%|▎         | 20/677 [00:00<00:03, 179.23it/s]Loading weights:   9%|▉         | 62/677 [00:00<00:02, 306.51it/s]Loading weights:  15%|█▍        | 99/677 [00:00<00:01, 329.59it/s]Loading weights:  20%|█▉        | 133/677 [00:00<00:01, 324.34it/s]Loading weights:  26%|██▌       | 173/677 [00:00<00:01, 343.54it/s]Loading weights:  32%|███▏      | 214/677 [00:00<00:01, 362.05it/s]Loading weights:  37%|███▋      | 251/677 [00:00<00:01, 350.32it/s]Loading weights:  42%|████▏     | 287/677 [00:00<00:01, 346.52it/s]Loading weights:  48%|████▊     | 326/677 [00:00<00:01, 342.07it/s]Loading weights:  53%|█████▎    | 362/677 [00:01<00:00, 345.97it/s]Loading weights:  59%|█████▊    | 397/677 [00:01<00:00, 333.39it/s]Loading weights:  64%|██████▍   | 435/677 [00:01<00:00, 337.50it/s]Loading weights:  69%|██████▉   | 469/677 [00:01<00:00, 327.46it/s]Loading weights:  74%|███████▍  | 504/677 [00:01<00:00, 329.80it/s]Loading weights:  79%|███████▉  | 538/677 [00:01<00:00, 326.76it/s]Loading weights:  84%|████████▍ | 571/677 [00:01<00:00, 326.17it/s]Loading weights:  89%|████████▉ | 604/677 [00:01<00:00, 300.36it/s]Loading weights:  95%|█████████▍| 643/677 [00:01<00:00, 320.07it/s]Loading weights: 100%|██████████| 677/677 [00:02<00:00, 331.68it/s]
+layer_gemma_L36_s0/best_replay.pt                       gemma_L36  banking   1.3  bfcl  44.7  qa   9.3  (27 s)
+layer_gemma_L36_s0/epoch003.pt                          gemma_L36  banking   0.9  bfcl  30.5  qa   4.0  (1 s)
+layer_gemma_L36_s0/epoch005.pt                          gemma_L36  banking   1.4  bfcl  34.3  qa   4.0  (1 s)
+layer_gemma_L36_s1/best_replay.pt                       gemma_L36  banking   1.2  bfcl  30.8  qa   4.7  (1 s)
+layer_gemma_L36_s1/epoch001.pt                          gemma_L36  banking   1.5  bfcl  32.4  qa   3.9  (1 s)
+layer_gemma_L36_s1/epoch005.pt                          gemma_L36  banking   1.5  bfcl  32.7  qa   3.5  (1 s)
+layer_gemma_L36_s2/best_replay.pt                       gemma_L36  banking   1.7  bfcl  30.2  qa   4.5  (1 s)
+layer_gemma_L36_s2/epoch005.pt                          gemma_L36  banking   1.9  bfcl  31.3  qa   0.7  (1 s)
+layer_gemma_L36_s2/epoch008.pt                          gemma_L36  banking   1.6  bfcl  34.2  qa   4.8  (1 s)
+stage1_gemma_L36_3m_s0/epoch001.pt                      gemma_L36  banking   1.7  bfcl  37.4  qa   8.1  (1 s)
+stage1_gemma_L36_3m_s0/epoch040.pt                      gemma_L36  banking   5.1  bfcl  48.3  qa  67.7  (1 s)
+stage1_gemma_L36_3m_s0/epoch048.pt                      gemma_L36  banking   5.1  bfcl  47.5  qa  68.5  (1 s)
+stage1_gemma_L36_3m_s1/epoch001.pt                      gemma_L36  banking   2.5  bfcl  43.3  qa  17.6  (1 s)
+stage1_gemma_L36_3m_s1/epoch010.pt                      gemma_L36  banking   3.7  bfcl  46.8  qa  64.6  (1 s)
+stage1_gemma_L36_3m_s1/epoch020.pt                      gemma_L36  banking   4.1  bfcl  47.7  qa  66.7  (1 s)
+stage1_gemma_L36_3m_s1/epoch048.pt                      gemma_L36  banking   5.1  bfcl  50.3  qa  70.5  (1 s)
+stage1_gemma_L36_3m_s2/best_replay.pt                   gemma_L36  banking   4.7  bfcl  50.5  qa  67.6  (1 s)
+stage1_gemma_L36_3m_s2/epoch001.pt                      gemma_L36  banking   2.2  bfcl  49.6  qa  10.6  (1 s)
+stage1_gemma_L36_3m_s2/epoch020.pt                      gemma_L36  banking   3.8  bfcl  48.6  qa  64.9  (1 s)
+stage1_gemma_L36_3m_s2/epoch030.pt                      gemma_L36  banking   4.6  bfcl  51.0  qa  67.0  (1 s)
+stage1_gemma_L36_3m_s2/epoch048.pt                      gemma_L36  banking   5.9  bfcl  49.0  qa  70.2  (1 s)
+Loading weights:   0%|          | 0/677 [00:00<?, ?it/s]Loading weights:   3%|▎         | 21/677 [00:00<00:03, 209.84it/s]Loading weights:   9%|▉         | 61/677 [00:00<00:01, 308.49it/s]Loading weights:  14%|█▎        | 92/677 [00:00<00:01, 302.46it/s]Loading weights:  19%|█▉        | 131/677 [00:00<00:01, 329.16it/s]Loading weights:  24%|██▍       | 164/677 [00:00<00:01, 324.19it/s]Loading weights:  31%|███       | 208/677 [00:00<00:01, 361.64it/s]Loading weights:  37%|███▋      | 252/677 [00:00<00:01, 379.66it/s]Loading weights:  43%|████▎     | 290/677 [00:00<00:01, 371.58it/s]Loading weights:  48%|████▊     | 328/677 [00:00<00:00, 363.45it/s]Loading weights:  54%|█████▍    | 366/677 [00:01<00:00, 365.19it/s]Loading weights:  60%|█████▉    | 403/677 [00:01<00:00, 361.24it/s]Loading weights:  65%|██████▍   | 440/677 [00:01<00:00, 338.65it/s]Loading weights:  70%|███████   | 477/677 [00:01<00:00, 339.57it/s]Loading weights:  76%|███████▌  | 512/677 [00:01<00:00, 332.39it/s]Loading weights:  81%|████████  | 547/677 [00:01<00:00, 319.66it/s]Loading weights:  86%|████████▋ | 584/677 [00:01<00:00, 320.62it/s]Loading weights:  91%|█████████ | 617/677 [00:01<00:00, 310.97it/s]Loading weights:  97%|█████████▋| 657/677 [00:01<00:00, 328.93it/s]Loading weights: 100%|██████████| 677/677 [00:01<00:00, 339.40it/s]
+layer_gemma_last_s0/best_replay.pt                      gemma      banking   2.6  bfcl  50.3  qa  17.9  (34 s)
+layer_gemma_last_s0/epoch001.pt                         gemma      banking   1.2  bfcl  31.7  qa   4.0  (1 s)
+layer_gemma_last_s0/epoch003.pt                         gemma      banking   1.7  bfcl  34.5  qa   8.1  (1 s)
+layer_gemma_last_s1/best_replay.pt                      gemma      banking   1.4  bfcl  29.2  qa   1.9  (1 s)
+layer_gemma_last_s1/epoch003.pt                         gemma      banking   1.1  bfcl  33.8  qa   7.0  (1 s)
+layer_gemma_last_s1/epoch120.pt                         gemma      banking   4.3  bfcl  61.4  qa  50.2  (1 s)
+layer_gemma_last_s2/best_replay.pt                      gemma      banking   1.4  bfcl  31.3  qa   3.4  (1 s)
+layer_gemma_last_s2/epoch100.pt                         gemma      banking   4.3  bfcl  54.8  qa  47.8  (1 s)
+layer_gemma_last_s2/epoch120.pt                         gemma      banking   4.5  bfcl  56.3  qa  49.4  (1 s)
+stage1_gemma_3m_s0/best_replay.pt                       gemma      banking  11.2  bfcl  69.8  qa  70.3  (1 s)
+stage1_gemma_3m_s0/epoch030.pt                          gemma      banking  10.9  bfcl  70.0  qa  69.9  (1 s)
+stage1_gemma_3m_s0/epoch040.pt                          gemma      banking  10.6  bfcl  69.6  qa  70.4  (1 s)
+stage1_gemma_3m_s0/epoch048.pt                          gemma      banking  10.4  bfcl  70.5  qa  70.6  (1 s)
+stage1_gemma_3m_s1/best_replay.pt                       gemma      banking   8.2  bfcl  67.3  qa  66.7  (1 s)
+stage1_gemma_3m_s1/epoch008.pt                          gemma      banking   8.5  bfcl  66.7  qa  67.4  (1 s)
+stage1_gemma_3m_s1/epoch040.pt                          gemma      banking   9.6  bfcl  67.3  qa  69.6  (1 s)
+stage1_gemma_3m_s1/epoch048.pt                          gemma      banking   9.9  bfcl  67.6  qa  70.4  (1 s)
+stage1_gemma_3m_s2/best_replay.pt                       gemma      banking  10.9  bfcl  71.0  qa  69.7  (1 s)
+stage1_gemma_3m_s2/epoch030.pt                          gemma      banking   9.9  bfcl  69.4  qa  69.6  (1 s)
+stage1_gemma_3m_s2/epoch040.pt                          gemma      banking  10.6  bfcl  70.9  qa  69.7  (1 s)
+stage1_gemma_3m_s2/epoch048.pt                          gemma      banking  11.2  bfcl  71.7  qa  70.8  (1 s)
+stage2g_hn_s0/epoch001.pt                               gemma      banking   9.6  bfcl  70.6  qa  70.7  (1 s)
+stage2g_hn_s0/epoch002.pt                               gemma      banking  10.1  bfcl  70.7  qa  70.1  (1 s)
+stage2g_hn_s0/epoch003.pt                               gemma      banking   9.5  bfcl  70.0  qa  70.4  (1 s)
+stage2g_hn_s0/epoch004.pt                               gemma      banking   9.9  bfcl  70.4  qa  70.4  (1 s)
+stage2g_hn_s0/epoch005.pt                               gemma      banking   8.9  bfcl  69.4  qa  70.8  (1 s)
+stage2g_hn_s0/epoch006.pt                               gemma      banking   9.5  bfcl  70.2  qa  70.8  (1 s)
+# Scorecard (dev split), generated by `zeroshot/scorecard.py dev`
+
+Score per family = fraction of CLM's lift over chance on the same items (1.00 = CLM, 0 = chance); composite = mean of the four scores clipped to [0, 1].
+Chance: T-Rex 58 deaths (random policy, seeds 100-104), Banking77 1.3%, BFCL 34.1%, Q&A 0.05%.
+
+| # | system | encoder | composite | T-Rex | Banking77 | BFCL | Q&A | T-Rex deaths | Banking77 % | BFCL % | Q&A R@1 % |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | `clm` | qwen | **1.00** | 1.00 | 1.00 | 1.00 | 1.00 | 23 | 12.4 | 82.6 | 71.3 |
+| 2 | `stage1_gemma_3m_s0/best_replay.pt` | gemma | **0.76** | 0.43 | 0.89 | 0.74 | 0.99 | 43 | 11.2 | 69.8 | 70.3 |
+| 3 | `stage2g_hn_s0/epoch001.pt` | gemma | **0.76** | 0.54 | 0.75 | 0.75 | 0.99 | 39 | 9.6 | 70.6 | 70.7 |
+| 4 | `stage2g_hn_s0/epoch004.pt` | gemma | **0.76** | 0.51 | 0.77 | 0.75 | 0.99 | 40 | 9.9 | 70.4 | 70.4 |
+| 5 | `stage2g_hn_s0/epoch006.pt` | gemma | **0.75** | 0.54 | 0.74 | 0.74 | 0.99 | 39 | 9.5 | 70.2 | 70.8 |
+| 6 | `stage2g_hn_s0/epoch002.pt` | gemma | **0.75** | 0.49 | 0.79 | 0.75 | 0.98 | 41 | 10.1 | 70.7 | 70.1 |
+| 7 | `stage1_qwen_3m_s2/epoch040.pt` | qwen | **0.74** | 1.03 | 0.73 | 0.52 | 0.72 | 22 | 9.4 | 59.4 | 51.3 |
+| 8 | `stage1_qwen_3m_s2/epoch030.pt` | qwen | **0.74** | 1.14 | 0.72 | 0.52 | 0.71 | 18 | 9.3 | 59.6 | 50.5 |
+| 9 | `stage2g_hn_s0/epoch003.pt` | gemma | **0.74** | 0.49 | 0.74 | 0.74 | 0.99 | 41 | 9.5 | 70.0 | 70.4 |
+| 10 | `stage1_gemma_3m_s2/epoch048.pt` | gemma | **0.74** | 0.29 | 0.89 | 0.77 | 0.99 | 48 | 11.2 | 71.7 | 70.8 |
+| 11 | `stage1_gemma_3m_s2/best_replay.pt` | gemma | **0.73** | 0.31 | 0.87 | 0.76 | 0.98 | 47 | 10.9 | 71.0 | 69.7 |
+| 12 | `stage2g_hn_s0/epoch005.pt` | gemma | **0.73** | 0.51 | 0.68 | 0.73 | 0.99 | 40 | 8.9 | 69.4 | 70.8 |
+| 13 | `stage1_gemma_3m_s2/epoch040.pt` | gemma | **0.72** | 0.31 | 0.83 | 0.76 | 0.98 | 47 | 10.6 | 70.9 | 69.7 |
+| 14 | `stage1_qwen_3m_s2/best_replay.pt` | qwen | **0.72** | 0.94 | 0.72 | 0.51 | 0.71 | 25 | 9.3 | 58.8 | 50.7 |
+| 15 | `stage1_gemma_3m_s0/epoch048.pt` | gemma | **0.72** | 0.31 | 0.82 | 0.75 | 0.99 | 47 | 10.4 | 70.5 | 70.6 |
+| 16 | `stage1_gemma_3m_s0/epoch030.pt` | gemma | **0.69** | 0.17 | 0.87 | 0.74 | 0.98 | 52 | 10.9 | 70.0 | 69.9 |
+| 17 | `stage1_gemma_3m_s0/epoch040.pt` | gemma | **0.68** | 0.17 | 0.83 | 0.73 | 0.99 | 52 | 10.6 | 69.6 | 70.4 |
+| 18 | `stage1_qwen_3m_replay/best_replay.pt` | qwen | **0.68** | 1.63 | 0.57 | 0.43 | 0.71 | 1 | 7.6 | 54.9 | 50.6 |
+| 19 | `stage1_gemma_3m_s2/epoch030.pt` | gemma | **0.67** | 0.20 | 0.78 | 0.73 | 0.98 | 51 | 9.9 | 69.4 | 69.6 |
+| 20 | `stage1_qwen_3m_replay/epoch048.pt` | qwen | **0.67** | 1.46 | 0.54 | 0.42 | 0.70 | 7 | 7.2 | 54.7 | 50.3 |
+| 21 | `stage1_qwen_3m_replay/epoch040.pt` | qwen | **0.67** | 1.17 | 0.51 | 0.44 | 0.71 | 17 | 7.0 | 55.6 | 50.4 |
+| 22 | `stage2q_hn_improve/epoch001.pt` | qwen | **0.66** | 1.66 | 0.51 | 0.44 | 0.70 | 0 | 7.0 | 55.6 | 49.9 |
+| 23 | `stage1_gemma_3m_s1/epoch048.pt` | gemma | **0.66** | 0.17 | 0.77 | 0.69 | 0.99 | 52 | 9.9 | 67.6 | 70.4 |
+| 24 | `stage2q_hn_improve/epoch002.pt` | qwen | **0.65** | 1.66 | 0.47 | 0.44 | 0.71 | 0 | 6.5 | 55.6 | 50.4 |

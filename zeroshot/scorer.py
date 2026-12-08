@@ -75,7 +75,9 @@ class System:
             self.encoder, self.layer = "qwen", None
         else:
             ck = torch.load(which, map_location="cpu", weights_only=False)
-            w = ck["clm"]
+            w = ck["clm"] if "clm" in ck else {  # train_stage3.py layout: separate head state dicts
+                **{f"{h}.{n}": v for h in ("state_head", "action_head") for n, v in ck[h].items()},
+                "logit_scale": torch.as_tensor(ck["logit_scale"])}
             d = w["state_head.input_layer.weight"].shape[1]
             self.heads = []
             for k in ("state_head.", "action_head."):

@@ -14,6 +14,11 @@ Every number below comes from a file in this repo, cited inline.
 > **Day 4 (`official_benchmark/results/DAY4_RESULTS.md`).** 3M pairs at layer 36 (22.3 GPU-hours of encoding) fail
 > at T-Rex in all 3 seeds (60-65 validation deaths, random policy 58) but recover Q&A retrieval (70.5). So T-Rex
 > label reading comes from many passes over few pairs, as Day 2 found on Qwen, not from more data.
+>
+> **Day 5 (`official_benchmark/results/DAY5_RESULTS.md`).** Hard negatives on the other two Gemma 3M seeds don't move
+> T-Rex (s1 52 → 51-54, s2 48.8 → 48.2-49.0 deaths per 5 games; s0 had gone 44 → 39), and s1 loses some Banking77. So
+> hard negatives won't close Gemma's T-Rex gap. With 20 T-Rex dev seeds for the shortlist the ranking holds (CLM 22.8,
+> best Gemma `stage2g_hn_s0/epoch001.pt` 39.0); the top Gemma checkpoints tie at 0.745-0.751 on dev.
 
 > **Zero-shot suite (2026-11-28, `zeroshot/RESULTS.md`).** No training on any benchmark. The T-Rex winner (Gemma L36)
 > is a specialist: near chance on Banking77/BFCL. Gemma 3M + HN (last layer) ties CLM on held-out Q&A retrieval

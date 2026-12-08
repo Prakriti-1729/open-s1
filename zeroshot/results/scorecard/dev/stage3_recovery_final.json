@@ -1,0 +1,28 @@
+{
+ "system": "stage3_recovery_final.pt",
+ "encoder": "gemma",
+ "banking77": 5.44,
+ "bfcl": 60.765,
+ "bfcl_detail": {
+  "multiple": {
+   "accuracy": 73.47,
+   "n": 98,
+   "chance": 38.1
+  },
+  "live_multiple": {
+   "accuracy": 48.06,
+   "n": 516,
+   "chance": 30.15
+  }
+ },
+ "qa": 54.97,
+ "qa_detail": {
+  "pool_recall@1": 54.97,
+  "pool_recall@5": 81.58,
+  "pool_mrr": 0.6696,
+  "pool_size": 1992,
+  "same_doc_accuracy": 80.52,
+  "same_doc_n": 1992,
+  "same_doc_chance": 12.5
+ }
+}

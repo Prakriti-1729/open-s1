@@ -1,0 +1,13 @@
+../stage2g_hn_s2/epoch002.pt                            {"deaths": 47, "survived": 0, "mean_best_score": 88.0, "mean_agreement_with_planner": 0.522, "seeds": 5}
+../stage2g_hn_s2/epoch001.pt                            {"deaths": 48, "survived": 0, "mean_best_score": 84.0, "mean_agreement_with_planner": 0.529, "seeds": 5}
+../stage2g_hn_s2/epoch006.pt                            {"deaths": 47, "survived": 0, "mean_best_score": 83.8, "mean_agreement_with_planner": 0.529, "seeds": 5}
+vector cache gemma: 765 -> 765 texts
+../stage2g_hn_s2/epoch002.pt                            {"deaths": 50, "survived": 0, "mean_best_score": 78.8, "mean_agreement_with_planner": 0.532, "seeds": 5}
+../stage2g_hn_s2/epoch001.pt                            {"deaths": 50, "survived": 0, "mean_best_score": 75.8, "mean_agreement_with_planner": 0.536, "seeds": 5}
+../stage2g_hn_s2/epoch006.pt                            {"deaths": 48, "survived": 0, "mean_best_score": 78.8, "mean_agreement_with_planner": 0.533, "seeds": 5}
+vector cache gemma: 765 -> 767 texts
+../stage2g_hn_s2/epoch002.pt                            {"deaths": 51, "survived": 0, "mean_best_score": 75.4, "mean_agreement_with_planner": 0.534, "seeds": 5}
+../stage2g_hn_s2/epoch001.pt                            {"deaths": 51, "survived": 0, "mean_best_score": 75.4, "mean_agreement_with_planner": 0.533, "seeds": 5}
+../stage2g_hn_s2/epoch006.pt                            {"deaths": 51, "survived": 0, "mean_best_score": 80.2, "mean_agreement_with_planner": 0.536, "seeds": 5}
+vector cache gemma: 767 -> 769 texts
+ALL_DONE

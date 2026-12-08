@@ -1,0 +1,100 @@
+{
+ "../stage2g_hn_s1/epoch001.pt@seed100x5": {
+  "deaths": 51,
+  "survived": 0,
+  "mean_best_score": 76.2,
+  "mean_agreement_with_planner": 0.687,
+  "seeds": 5
+ },
+ "../stage2g_hn_s1/epoch002.pt@seed100x5": {
+  "deaths": 54,
+  "survived": 0,
+  "mean_best_score": 66.6,
+  "mean_agreement_with_planner": 0.689,
+  "seeds": 5
+ },
+ "../stage2g_hn_s1/epoch003.pt@seed100x5": {
+  "deaths": 52,
+  "survived": 0,
+  "mean_best_score": 68.6,
+  "mean_agreement_with_planner": 0.688,
+  "seeds": 5
+ },
+ "../stage2g_hn_s1/epoch004.pt@seed100x5": {
+  "deaths": 53,
+  "survived": 0,
+  "mean_best_score": 68.6,
+  "mean_agreement_with_planner": 0.69,
+  "seeds": 5
+ },
+ "../stage2g_hn_s1/epoch005.pt@seed100x5": {
+  "deaths": 54,
+  "survived": 0,
+  "mean_best_score": 64.4,
+  "mean_agreement_with_planner": 0.694,
+  "seeds": 5
+ },
+ "../stage2g_hn_s1/epoch006.pt@seed100x5": {
+  "deaths": 54,
+  "survived": 0,
+  "mean_best_score": 66.6,
+  "mean_agreement_with_planner": 0.692,
+  "seeds": 5
+ },
+ "../stage2g_hn_s2/epoch001.pt@seed100x5": {
+  "deaths": 47,
+  "survived": 0,
+  "mean_best_score": 99.8,
+  "mean_agreement_with_planner": 0.528,
+  "seeds": 5
+ },
+ "../stage2g_hn_s2/epoch002.pt@seed100x5": {
+  "deaths": 47,
+  "survived": 0,
+  "mean_best_score": 99.8,
+  "mean_agreement_with_planner": 0.525,
+  "seeds": 5
+ },
+ "../stage2g_hn_s2/epoch003.pt@seed100x5": {
+  "deaths": 47,
+  "survived": 0,
+  "mean_best_score": 99.8,
+  "mean_agreement_with_planner": 0.525,
+  "seeds": 5
+ },
+ "../stage2g_hn_s2/epoch004.pt@seed100x5": {
+  "deaths": 47,
+  "survived": 0,
+  "mean_best_score": 100.0,
+  "mean_agreement_with_planner": 0.529,
+  "seeds": 5
+ },
+ "../stage2g_hn_s2/epoch005.pt@seed100x5": {
+  "deaths": 48,
+  "survived": 0,
+  "mean_best_score": 93.2,
+  "mean_agreement_with_planner": 0.539,
+  "seeds": 5
+ },
+ "../stage2g_hn_s2/epoch006.pt@seed100x5": {
+  "deaths": 47,
+  "survived": 0,
+  "mean_best_score": 100.0,
+  "mean_agreement_with_planner": 0.531,
+  "seeds": 5
+ },
+ "../stage2g_hn_s1/best_replay.pt@seed100x5": {
+  "deaths": 51,
+  "survived": 0,
+  "mean_best_score": 76.2,
+  "mean_agreement_with_planner": 0.687,
+  "seeds": 5
+ },
+ "../stage2g_hn_s2/best_replay.pt@seed100x5": {
+  "deaths": 47,
+  "survived": 0,
+  "mean_best_score": 100.0,
+  "mean_agreement_with_planner": 0.531,
+  "seeds": 5
+ }
+}
