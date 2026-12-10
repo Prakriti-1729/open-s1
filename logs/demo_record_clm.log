@@ -1,0 +1,7 @@
+vector cache: 3056 texts from demo/trex/data/clm.qwen.vcache.pt
+seed 0: deaths=6 best_score=119 decisions=603 agreement=0.886 errors=0 frames=4147 [80s]
+seed 1: deaths=8 best_score=120 decisions=604 agreement=0.859 errors=0 frames=4329 [82s]
+seed 2: deaths=1 best_score=348 decisions=601 agreement=0.884 errors=0 frames=3692 [72s]
+seed 3: deaths=2 best_score=317 decisions=601 agreement=0.892 errors=0 frames=3783 [73s]
+seed 4: deaths=5 best_score=173 decisions=603 agreement=0.891 errors=0 frames=4056 [78s]
+wrote demo/trex/data/clm.json: deaths 22 over 5 seeds

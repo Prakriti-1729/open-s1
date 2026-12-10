@@ -1,0 +1,7 @@
+vector cache: 2611 texts from demo/trex/data/gemma_L36.gemma_L36.vcache.pt
+seed 0: deaths=0 best_score=697 decisions=600 agreement=0.922 errors=0 frames=3601 [71s]
+seed 1: deaths=0 best_score=697 decisions=600 agreement=0.912 errors=0 frames=3601 [70s]
+seed 2: deaths=0 best_score=697 decisions=600 agreement=0.915 errors=0 frames=3601 [70s]
+seed 3: deaths=0 best_score=697 decisions=600 agreement=0.925 errors=0 frames=3601 [70s]
+seed 4: deaths=0 best_score=697 decisions=600 agreement=0.91 errors=0 frames=3601 [70s]
+wrote demo/trex/data/gemma_L36.json: deaths 0 over 5 seeds

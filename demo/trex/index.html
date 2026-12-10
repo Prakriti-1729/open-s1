@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>T-Rex Side by Side</title>
+<meta name="claude:search" content="A replay viewer that plays recorded runner-game sessions of three choice models side by side on the same course: CLM-v0.1-8B and two Gemma 4 12B System One models. Step through every decision to see the exact prompt, the labelled options, the model's probabilities and whether it picked a safe or unsafe action. Looks like a lab trace viewer with stacked game lanes and a shared timeline.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+<style>
+/* VOICE work: a research replay, read by people who will check every claim
+   IDEA a lab trace viewer: stacked lanes on one clock, like a multi-channel scope
+   PICTURE three game lanes playing the same course, each with the decision it is acting on
+   COLOUR white / near-black ground, graphite ink, red for collisions and unsafe picks, blue for the model's pick
+   TYPE IBM Plex Sans for text, IBM Plex Mono for the exact model input
+   LAYOUT title + key figures, controls, lanes full width; on a phone each lane stacks game over decision */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1115);--ink:light-dark(#15171c,#e8eaee);--soft:light-dark(#5b616b,#9aa1ac);--line:light-dark(#e3e5e9,#262a31);--panel:light-dark(#f5f6f8,#171a20);--game:light-dark(#4a4f57,#c9ced6);--red:light-dark(#d42f25,#ff5a4e);--blue:light-dark(#1f5cff,#6f97ff)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,3vw,40px) max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(28px,3.6vw,44px);line-height:1.08;letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance;max-width:22em}
+h2{font-size:22px;margin:0 0 8px;letter-spacing:-.01em}
+p{margin:0 0 10px;max-width:70ch}
+.lede{color:var(--soft)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(12em,1fr));gap:12px;margin:18px 0 0}
+.fg{border-top:2px solid var(--ink);padding-top:8px}
+.fg b{display:block;font-size:clamp(26px,3vw,36px);line-height:1.1;font-variant-numeric:tabular-nums}
+.fg span{font-size:14px;color:var(--soft)}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(4vw,16px)}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;max-width:1240px;margin:0 auto}
+button{font:600 15px/1 "IBM Plex Sans",sans-serif;min-height:44px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--soft)}
+button:focus-visible,input:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grp{display:flex;gap:4px;align-items:center}
+.grp>span{font-size:14px;color:var(--soft);margin-right:2px}
+.clock{font:600 15px "IBM Plex Mono",monospace;white-space:nowrap;margin-left:auto}
+.tl{position:relative;height:56px;margin:10px auto 0;max-width:1240px;cursor:pointer;touch-action:none}
+.tl svg{position:absolute;inset:0;width:100%;height:100%}
+.lane{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.lh{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline}
+.lh h3{margin:0;font-size:18px}
+.lh .st{font-size:14px;color:var(--soft)}
+.lh .dead{color:var(--red);font-weight:600}
+.cv{position:relative;aspect-ratio:600/150;background:var(--panel);border-radius:8px;overflow:hidden}
+.cv canvas{position:absolute;inset:0;width:100%;height:100%}
+.dec{font-size:14px}
+.facts{font:13px/1.45 "IBM Plex Mono",monospace;background:var(--panel);border-radius:8px;padding:8px 10px;margin-bottom:8px;overflow-wrap:anywhere}
+.opt{display:grid;grid-template-columns:3.6em minmax(0,1fr) 3.4em;gap:8px;align-items:center;padding:3px 0}
+.opt .a{font-weight:600}
+.opt .c{font:13px/1.35 "IBM Plex Mono",monospace;color:var(--soft);overflow-wrap:anywhere}
+.opt .c i{font-style:normal;font-weight:600}
+.opt .c i.u{color:var(--red)}
+.opt .c i.s{color:var(--ink)}
+.opt .p{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pb{grid-column:2/4;height:5px;background:var(--line);border-radius:3px;overflow:hidden;margin-top:-1px}
+.pb i{display:block;height:100%;background:var(--soft)}
+.opt.pick .a,.opt.pick .p{color:var(--blue)}
+.opt.pick .pb i{background:var(--blue)}
+.opt.pick.bad .a,.opt.pick.bad .p{color:var(--red)}
+.opt.pick.bad .pb i{background:var(--red)}
+.verdict{margin-top:6px;font-weight:600}
+.verdict.bad{color:var(--red)}
+.verdict.ok{color:var(--soft);font-weight:400}
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(18em,1fr));gap:24px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+code{font:13px "IBM Plex Mono",monospace;overflow-wrap:anywhere}
+.scroll{overflow-x:auto}
+.load{color:var(--soft);font-size:15px}
+.err{color:var(--red)}
+@media(max-width:760px){.lane{grid-template-columns:minmax(0,1fr)}.clock{margin-left:0}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+<h1>Same course, same labels: Gemma layer 36 survives where CLM keeps crashing</h1>
+<p class="lede">Recorded games on the five held-out test courses, played back on one clock. Each decision shows the exact text the model read, the three labelled options and the model's probabilities. The general Gemma model is shown too: it does not yet match CLM here.</p>
+<div class="figs" id="figs"><div class="fg"><b>…</b><span class="load" id="load">Loading recordings</span></div></div>
+</div></header>
+
+<div class="bar">
+<div class="ctl">
+<button id="play" aria-pressed="false">Play</button>
+<div class="grp" id="seeds"><span>Course</span></div>
+<div class="grp" id="speeds"><span>Speed</span></div>
+<button id="prevd">◀ Death</button><button id="nextd">Death ▶</button>
+<button id="step">Step</button>
+<span class="clock" id="clock">0.0 s</span>
+</div>
+<div class="tl" id="tl" aria-label="Timeline: click to seek"><svg id="tls"></svg></div>
+</div>
+
+<main class="band" style="padding-top:8px"><div class="wrap" id="lanes"></div></main>
+
+<section class="band" style="border-top:1px solid var(--line)"><div class="wrap notes">
+<div>
+<h2>How these games were played</h2>
+<p>Lockstep: the game freezes while the model answers and gets one decision every 6 frames, so latency cannot cause a crash and every crash is a wrong choice. The shield is off: the model's pick stands even when the planner labelled it Unsafe. Each course runs 60 s of game time; a crash restarts it after 1.5 s, which is why lanes with more crashes run longer.</p>
+<p>The options are labelled by a physics planner (Safe / Unsafe, and one Best). The task is to read those labels. CLM and both Gemma models get identical text. Red ticks on the timeline are picks of an option the prompt labelled Unsafe; red bars are crashes. When every option collides, the harness still labels the planner's pick "Safe … Best"; those crashes were decided by an earlier pick. In these recordings every crash follows an Unsafe-labelled pick earlier in the same run.</p>
+<p>In real time on the same courses (one GPU each, run side by side), Gemma layer 36 had 8 deaths and CLM 25, at the same 16 ms median latency.</p>
+</div>
+<div>
+<h2>What this does and doesn't show</h2>
+<p>The layer-36 model is a specialist. On the project scorecard (T-Rex, Banking77, BFCL, held-out Q&amp;A, each as a share of CLM's lift over chance) it scores 0.32: near chance off this game. The general Gemma model scores 0.73 and matches CLM on Q&amp;A retrieval, but loses this game.</p>
+<div class="scroll"><table id="tab"><thead><tr><th>System</th><th>Checkpoint</th><th class="n">Test deaths</th><th class="n">Agreement</th></tr></thead><tbody></tbody></table></div>
+<p style="margin-top:10px;font-size:14px;color:var(--soft)">Recorded with <code>demo/trex/record.py</code> through the benchmark's own <code>play_model</code>. Settings: lockstep 6, shield off, labelled candidates, seeds 0–4.</p>
+</div>
+</div></section>
+
+<script>
+{
+const SYSTEMS = [
+  {file: "data/clm.json", short: "CLM"},
+  {file: "data/gemma_L36.json", short: "Gemma L36"},
+  {file: "data/gemma_general.json", short: "Gemma general"},
+];
+const CHECKPOINT_NOTE = {"clm": "CLM_v0.1-8B.pt"};
+const KIND = [{w: 17, h: 35}, {w: 25, h: 50}, {w: 46, h: 40}];
+const SPEEDS = [0.5, 1, 2, 4];
+const FPS = 60;
+const GUT = 112;  // timeline label column, px
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+let runs = [], seed = 0, t = 0, playing = false, speed = 1, last = 0, lanes = [];
+
+async function fetchJSON(url, onBytes) {
+  const r = await fetch(url);
+  if (!r.ok) throw new Error(url + ": HTTP " + r.status);
+  const reader = r.body.getReader(), parts = [];
+  let n = 0;
+  for (;;) { const {done, value} = await reader.read(); if (done) break; parts.push(value); n += value.length; onBytes(value.length); }
+  const buf = new Uint8Array(n); let o = 0;
+  for (const p of parts) { buf.set(p, o); o += p.length; }
+  return JSON.parse(new TextDecoder().decode(buf));
+}
+
+const probe = document.createElement("span");
+probe.style.display = "none";
+document.body.append(probe);
+function css(name) { probe.style.color = `var(${name})`; return getComputedStyle(probe).color; }
+
+// What the model was told: an option is wrong to pick if its text starts with "Unsafe". When every option
+// collides, the harness still calls the planner's best "Safe ... Best", so the plan's safe flags can't be used.
+const labelledUnsafe = (d, a) => /^Unsafe/.test((d.criteria && d.criteria[a]) || "");
+const doomed = d => d.safe && Object.values(d.safe).every(v => v === false);
+
+function prep(run) {
+  for (const g of run.games) {
+    g.bySeq = new Map(g.log.map(d => [d.seq, d]));
+    g.deathsAt = [];
+    g.badAt = [];
+    for (let i = 1; i < g.frames.length; i++) if (g.frames[i][2] && !g.frames[i - 1][2]) g.deathsAt.push(i);
+    for (const d of g.log) if (labelledUnsafe(d, d.executed)) g.badAt.push(d.frame);
+  }
+}
+
+function buildLanes() {
+  $("lanes").innerHTML = runs.map((r, i) => `
+    <section class="lane" aria-label="${esc(r.label)}">
+      <div class="lh"><h3>${esc(r.label)}</h3><span class="st" id="st${i}"></span></div>
+      <div class="cv"><canvas id="cv${i}"></canvas></div>
+      <div class="dec" id="dec${i}"></div>
+    </section>`).join("");
+  lanes = runs.map((r, i) => ({canvas: $("cv" + i), st: $("st" + i), dec: $("dec" + i), lastSeq: -1}));
+  const ro = new ResizeObserver(() => { for (const l of lanes) size(l.canvas); drawAll(); drawTimeline(); });
+  for (const l of lanes) ro.observe(l.canvas);
+}
+
+function size(c) {
+  const r = c.getBoundingClientRect(), d = window.devicePixelRatio || 1;
+  c.width = Math.round(r.width * d); c.height = Math.round(r.height * d);
+}
+
+function maxFrames() { return Math.max(...runs.map(r => r.games[seed].frames.length)); }
+
+function drawDino(ctx, y, ducking, dead, ink, red) {
+  const x = 50;
+  ctx.fillStyle = dead ? red : ink;
+  if (ducking) {
+    ctx.fillRect(x, y + 22, 40, 14); ctx.fillRect(x + 34, y + 18, 24, 12);
+    ctx.fillRect(x + 6, y + 36, 6, 8); ctx.fillRect(x + 24, y + 36, 6, 8);
+    ctx.fillStyle = css("--panel"); ctx.fillRect(x + 48, y + 21, 3, 3);
+    return;
+  }
+  ctx.fillRect(x + 22, y, 22, 16); ctx.fillRect(x + 10, y + 14, 22, 20); ctx.fillRect(x, y + 16, 12, 8);
+  ctx.fillRect(x + 30, y + 20, 8, 3); ctx.fillRect(x + 12, y + 34, 6, 13); ctx.fillRect(x + 24, y + 34, 6, 13);
+  ctx.fillStyle = css("--panel");
+  if (dead) { ctx.fillRect(x + 27, y + 3, 6, 6); ctx.fillStyle = red; ctx.fillRect(x + 29, y + 5, 2, 2); }
+  else ctx.fillRect(x + 28, y + 4, 4, 4);
+}
+
+function drawObstacle(ctx, o, ink, frame) {
+  const [k, x, y, w, n] = o;
+  ctx.fillStyle = ink;
+  if (k === 2) {
+    const flap = Math.floor(frame / 10) % 2;
+    ctx.fillRect(x + 4, y + 14, 34, 8); ctx.fillRect(x, y + 12, 8, 6); ctx.fillRect(x + 36, y + 16, 10, 4);
+    ctx.beginPath();
+    if (flap) { ctx.moveTo(x + 14, y + 14); ctx.lineTo(x + 26, y); ctx.lineTo(x + 30, y + 14); }
+    else { ctx.moveTo(x + 14, y + 22); ctx.lineTo(x + 26, y + 38); ctx.lineTo(x + 30, y + 22); }
+    ctx.fill();
+    return;
+  }
+  const kw = KIND[k].w, kh = KIND[k].h;
+  for (let i = 0; i < n; i++) {
+    const cx = x + i * kw, s = kw / 25;
+    ctx.fillRect(cx + 8 * s, y, 9 * s, kh);
+    ctx.fillRect(cx + 1 * s, y + kh * .25, 5 * s, kh * .4); ctx.fillRect(cx + 1 * s, y + kh * .6, 8 * s, 4 * s);
+    ctx.fillRect(cx + 19 * s, y + kh * .15, 5 * s, kh * .35); ctx.fillRect(cx + 16 * s, y + kh * .47, 8 * s, 4 * s);
+  }
+}
+
+function drawLane(i) {
+  const run = runs[i], g = run.games[seed], l = lanes[i], c = l.canvas, ctx = c.getContext("2d");
+  const fi = Math.min(Math.floor(t), g.frames.length - 1), f = g.frames[fi];
+  const ink = css("--game"), red = css("--red"), soft = css("--line");
+  ctx.setTransform(c.width / 600, 0, 0, c.height / 150, 0, 0);
+  ctx.clearRect(0, 0, 600, 150);
+  ctx.fillStyle = soft; ctx.fillRect(0, 139, 600, 1.5);
+  for (const o of f[7]) drawObstacle(ctx, o, ink, fi);
+  drawDino(ctx, f[0], f[1], f[2], ink, red);
+  ctx.fillStyle = ink; ctx.font = "600 13px 'IBM Plex Mono', monospace"; ctx.textAlign = "right";
+  ctx.fillText(String(f[3]).padStart(5, "0"), 592, 18);
+  if (t >= g.frames.length - 1) { ctx.textAlign = "center"; ctx.fillText("60 s complete", 300, 70); }
+  const deaths = f[4];
+  l.st.innerHTML = `<span class="${deaths ? "dead" : ""}">${deaths} death${deaths === 1 ? "" : "s"} so far</span> · ${g.deaths} on this course · ${(g.agreement * 100).toFixed(0)}% agreement with planner`;
+  if (f[6] !== l.lastSeq) { l.lastSeq = f[6]; l.dec.innerHTML = decisionHTML(g.bySeq.get(f[6])); }
+}
+
+function decisionHTML(d) {
+  if (!d) return `<div class="facts">Waiting for the first decision…</div>`;
+  const rows = ["jump", "duck", "run"].map(a => {
+    const crit = (d.criteria && d.criteria[a]) || "";
+    const m = crit.match(/^(Safe|Unsafe)\.\s*(.*)$/);
+    const tag = m ? `<i class="${m[1] === "Unsafe" ? "u" : "s"}">${esc(m[1])}.</i> ${esc(m[2])}` : esc(crit);
+    const pick = a === d.executed, bad = pick && labelledUnsafe(d, a);
+    const p = d.p[a] || 0;
+    return `<div class="opt${pick ? " pick" : ""}${bad ? " bad" : ""}"><span class="a">${a}</span><span class="c">${tag}</span><span class="p">${(p * 100).toFixed(0)}%</span><span class="pb"><i style="width:${(p * 100).toFixed(1)}%"></i></span></div>`;
+  }).join("");
+  const verdict = labelledUnsafe(d, d.executed) ? `<div class="verdict bad">Picked ${esc(d.executed)}, which the prompt labelled Unsafe</div>`
+    : doomed(d) ? `<div class="verdict ok">No safe action left: every option collides, and the prompt still calls the planner's pick Safe. An earlier choice decided this crash.</div>`
+    : d.agreed ? `<div class="verdict ok">Picked ${esc(d.executed)}; matches the planner's best</div>`
+    : `<div class="verdict ok">Picked ${esc(d.executed)} (safe); planner's best was ${esc(d.best)}</div>`;
+  return `<div class="facts">${esc(d.facts || "")}</div>${rows}${verdict}`;
+}
+
+function drawTimeline() {
+  const s = $("tls"), W = s.clientWidth, H = s.clientHeight, N = maxFrames();
+  if (!W || !runs.length) return;
+  const rowH = (H - 8) / runs.length, X = f => GUT + (W - GUT - 8) * f / N;
+  const rows = runs.map((r, i) => {
+    const g = r.games[seed], y = 4 + i * rowH, mid = y + rowH / 2;
+    const bad = g.badAt.map(f => `<line x1="${X(f)}" x2="${X(f)}" y1="${mid - 3}" y2="${mid + 3}" stroke="var(--red)" stroke-opacity=".45"/>`).join("");
+    const dead = g.deathsAt.map(f => `<rect x="${X(f) - 2}" y="${y + 2}" width="4" height="${rowH - 4}" fill="var(--red)"/>`).join("");
+    return `<text x="0" y="${mid + 4}" font-size="12" fill="var(--soft)">${esc(r.short)}</text>
+      <line x1="${GUT}" x2="${X(g.frames.length)}" y1="${mid}" y2="${mid}" stroke="var(--line)" stroke-width="2"/>${bad}${dead}`;
+  }).join("");
+  s.innerHTML = rows + `<line id="head" x1="${X(t)}" x2="${X(t)}" y1="0" y2="${H}" stroke="var(--blue)" stroke-width="2"/>`;
+}
+
+function drawAll() {
+  if (!runs.length) return;
+  runs.forEach((_, i) => drawLane(i));
+  $("clock").textContent = (t / FPS).toFixed(1) + " s";
+  const head = $("head"), s = $("tls");
+  if (head) { const x = GUT + (s.clientWidth - GUT - 8) * t / maxFrames(); head.setAttribute("x1", x); head.setAttribute("x2", x); }
+}
+
+function seek(f) { t = Math.max(0, Math.min(f, maxFrames() - 1)); drawAll(); }
+
+function setSeed(s) {
+  seed = s; t = 0; lanes.forEach(l => l.lastSeq = -1);
+  document.querySelectorAll("#seeds button").forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.s === s)));
+  drawTimeline(); drawAll();
+}
+
+function loop(now) {
+  if (playing) {
+    t += (now - last) / 1000 * FPS * speed;
+    if (t >= maxFrames() - 1) { t = maxFrames() - 1; setPlaying(false); }
+    drawAll();
+  }
+  last = now;
+  requestAnimationFrame(loop);
+}
+
+function setPlaying(p) { playing = p; $("play").textContent = p ? "Pause" : "Play"; $("play").setAttribute("aria-pressed", String(p)); }
+
+function jumpDeath(dir) {
+  const all = runs.flatMap(r => r.games[seed].deathsAt).sort((a, b) => a - b);
+  const target = dir > 0 ? all.find(f => f > t + 1) : [...all].reverse().find(f => f < t - 1);
+  if (target !== undefined) { setPlaying(false); seek(Math.max(0, target - 45)); }
+}
+
+function summary() {
+  const fig = runs.map(r => {
+    const d = r.games.reduce((a, g) => a + g.deaths, 0), sv = r.games.filter(g => g.deaths === 0).length;
+    const bad = r.games.reduce((a, g) => a + g.badAt.length, 0);
+    return `<div class="fg"><b>${d}</b><span>${esc(r.short)}: deaths on 5 test courses, ${sv}/5 without a crash; ${bad} picks of an option labelled Unsafe</span></div>`;
+  }).join("");
+  $("figs").innerHTML = fig;
+  $("tab").tBodies[0].innerHTML = runs.map(r => {
+    const d = r.games.reduce((a, g) => a + g.deaths, 0);
+    const ag = r.games.reduce((a, g) => a + g.agreement, 0) / r.games.length;
+    return `<tr><td>${esc(r.label)}</td><td><code>${esc(CHECKPOINT_NOTE[r.system] || r.system)}</code></td><td class="n">${d}</td><td class="n">${(ag * 100).toFixed(1)}%</td></tr>`;
+  }).join("");
+}
+
+async function start() {
+  let got = 0;
+  const tick = n => { got += n; $("load").textContent = `Loading recordings: ${(got / 1e6).toFixed(1)} MB`; };
+  try {
+    runs = await Promise.all(SYSTEMS.map(s => fetchJSON(s.file, tick).then(r => Object.assign(r, {short: s.short}))));
+  } catch (e) {
+    $("figs").innerHTML = `<p class="err">Could not load the recordings (${esc(e.message)}). Serve this folder over HTTP, e.g. <code>python -m http.server</code> in demo/trex.</p>`;
+    return;
+  }
+  runs.forEach(prep);
+  $("seeds").insertAdjacentHTML("beforeend", runs[0].games.map((g, i) => `<button data-s="${i}" aria-pressed="${i === 0}">${g.seed}</button>`).join(""));
+  $("speeds").insertAdjacentHTML("beforeend", SPEEDS.map(v => `<button data-v="${v}" aria-pressed="${v === 1}">${v}×</button>`).join(""));
+  summary(); buildLanes(); setSeed(0);
+  const first = runs[0].games[0].deathsAt[0];  // open just before CLM's first crash on course 0
+  if (first !== undefined) seek(first - 20);
+  requestAnimationFrame(n => { last = n; loop(n); });
+}
+
+$("play").addEventListener("click", () => setPlaying(!playing));
+$("step").addEventListener("click", () => { setPlaying(false); seek(Math.floor(t) + 6); });
+$("nextd").addEventListener("click", () => jumpDeath(1));
+$("prevd").addEventListener("click", () => jumpDeath(-1));
+$("seeds").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { setPlaying(false); setSeed(+b.dataset.s); } });
+$("speeds").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  speed = +b.dataset.v;
+  document.querySelectorAll("#speeds button").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+});
+const scrub = e => { const r = $("tl").getBoundingClientRect(); seek((e.clientX - r.left - GUT) / (r.width - GUT - 8) * maxFrames()); };
+$("tl").addEventListener("pointerdown", e => { $("tl").setPointerCapture(e.pointerId); scrub(e); });
+$("tl").addEventListener("pointermove", e => { if (e.buttons) scrub(e); });
+document.addEventListener("keydown", e => {
+  if (e.target.closest("button,input")) return;
+  if (e.key === " ") { e.preventDefault(); setPlaying(!playing); }
+  else if (e.key === "ArrowRight") seek(Math.floor(t) + 6);
+  else if (e.key === "ArrowLeft") seek(Math.floor(t) - 6);
+});
+new ResizeObserver(drawTimeline).observe($("tl"));
+start();
+}
+</script>
+</body>
+</html>
