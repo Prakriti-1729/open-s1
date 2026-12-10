@@ -1,0 +1,19 @@
+../layer_gemma_L24_s1/best_replay.pt                    {"deaths": 60, "survived": 0, "mean_best_score": 46.0, "mean_agreement_with_planner": 0.01, "seeds": 5}
+../layer_gemma_L24_s1/epoch005.pt                       {"deaths": 65, "survived": 0, "mean_best_score": 46.0, "mean_agreement_with_planner": 0.132, "seeds": 5}
+../layer_gemma_L24_s2/epoch005.pt                       {"error": "exit 1, see /home/praks/work/system-one/official_benchmark/results/sweeps/layers/layer_gemma_L24_s2_epoch005_seed100x5.log"}
+../layer_gemma_L24_s2/epoch001.pt                       {"deaths": 65, "survived": 0, "mean_best_score": 46.0, "mean_agreement_with_planner": 0.0, "seeds": 5}
+vector cache gemma_L24: 1702 -> 1705 texts
+../layer_gemma_L36_s0/best_replay.pt                    {"error": "exit 1, see /home/praks/work/system-one/official_benchmark/results/sweeps/test_seeds/layer_gemma_L36_s0_best_replay_seed0x5.log"}
+../layer_gemma_L36_s0/epoch003.pt                       {"error": "exit 1, see /home/praks/work/system-one/official_benchmark/results/sweeps/test_seeds/layer_gemma_L36_s0_epoch003_seed0x5.log"}
+vector cache gemma_L36: 2068 -> 2068 texts
+Traceback (most recent call last):
+  File "/home/praks/work/system-one/official_benchmark/game_sweep.py", line 118, in <module>
+    main()
+  File "/home/praks/work/system-one/official_benchmark/game_sweep.py", line 110, in main
+    shutil.rmtree(work)
+  File "/usr/lib/python3.12/shutil.py", line 775, in rmtree
+    onexc(os.lstat, path, err)
+  File "/usr/lib/python3.12/shutil.py", line 773, in rmtree
+    orig_st = os.lstat(path, dir_fd=dir_fd)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/praks/work/system-one/official_benchmark/vcache/sweep_test_seeds'

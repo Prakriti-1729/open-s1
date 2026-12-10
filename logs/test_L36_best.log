@@ -1,0 +1,2 @@
+../layer_gemma_L36_s0/best_replay.pt                    {"deaths": 0, "survived": 5, "mean_best_score": 697.0, "mean_agreement_with_planner": 0.917, "seeds": 5}
+vector cache gemma_L36: 2484 -> 2606 texts

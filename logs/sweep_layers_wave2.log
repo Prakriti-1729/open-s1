@@ -1,0 +1,40 @@
+/tmp/claude-1001/-home-praks-work-system-one/739b6580-005e-417d-8ddc-ba7480c9dd3f/scratchpad/wrong_layer/L36heads_on_last.pt {"deaths": 65, "survived": 0, "mean_best_score": 46.0, "mean_agreement_with_planner": 0.827, "seeds": 5}
+/tmp/claude-1001/-home-praks-work-system-one/739b6580-005e-417d-8ddc-ba7480c9dd3f/scratchpad/wrong_layer/L36heads_on_L24.pt {"deaths": 65, "survived": 0, "mean_best_score": 46.0, "mean_agreement_with_planner": 0.0, "seeds": 5}
+../layer_gemma_L36_s0/epoch005.pt                       {"error": "exit 1, see /home/praks/work/system-one/official_benchmark/results/sweeps/layers/layer_gemma_L36_s0_epoch005_seed100x5.log"}
+../layer_gemma_L36_s0/epoch003.pt                       {"deaths": 0, "survived": 5, "mean_best_score": 697.0, "mean_agreement_with_planner": 0.785, "seeds": 5}
+../layer_gemma_L36_s1/best_replay.pt                    {"deaths": 20, "survived": 0, "mean_best_score": 282.0, "mean_agreement_with_planner": 0.873, "seeds": 5}
+../layer_gemma_L36_s1/epoch001.pt                       {"deaths": 21, "survived": 0, "mean_best_score": 211.2, "mean_agreement_with_planner": 0.838, "seeds": 5}
+../layer_gemma_L36_s1/epoch005.pt                       {"deaths": 60, "survived": 0, "mean_best_score": 46.0, "mean_agreement_with_planner": 0.01, "seeds": 5}
+../layer_gemma_L36_s2/best_replay.pt                    {"deaths": 36, "survived": 0, "mean_best_score": 125.4, "mean_agreement_with_planner": 0.879, "seeds": 5}
+../layer_gemma_L36_s2/epoch005.pt                       {"error": "exit 1, see /home/praks/work/system-one/official_benchmark/results/sweeps/layers/layer_gemma_L36_s2_epoch005_seed100x5.log"}
+../layer_gemma_L36_s2/epoch008.pt                       {"deaths": 52, "survived": 0, "mean_best_score": 60.2, "mean_agreement_with_planner": 0.653, "seeds": 5}
+../layer_gemma_L24_s0/epoch001.pt                       {"error": "exit 1, see /home/praks/work/system-one/official_benchmark/results/sweeps/layers/layer_gemma_L24_s0_epoch001_seed100x5.log"}
+../layer_gemma_L24_s0/epoch008.pt                       {"deaths": 60, "survived": 0, "mean_best_score": 46.0, "mean_agreement_with_planner": 0.683, "seeds": 5}
+../layer_gemma_L24_s1/best_replay.pt                    {"error": "exit 1, see /home/praks/work/system-one/official_benchmark/results/sweeps/layers/layer_gemma_L24_s1_best_replay_seed100x5.log"}
+../layer_gemma_L24_s1/epoch008.pt                       {"deaths": 60, "survived": 0, "mean_best_score": 46.0, "mean_agreement_with_planner": 0.01, "seeds": 5}
+../layer_gemma_L24_s1/epoch005.pt                       {"error": "exit 1, see /home/praks/work/system-one/official_benchmark/results/sweeps/layers/layer_gemma_L24_s1_epoch005_seed100x5.log"}
+../layer_gemma_L24_s2/best_replay.pt                    {"deaths": 44, "survived": 0, "mean_best_score": 80.8, "mean_agreement_with_planner": 0.817, "seeds": 5}
+../layer_gemma_L24_s2/epoch005.pt                       {"error": "exit 1, see /home/praks/work/system-one/official_benchmark/results/sweeps/layers/layer_gemma_L24_s2_epoch005_seed100x5.log"}
+../layer_gemma_L24_s2/epoch001.pt                       {"error": "exit 1, see /home/praks/work/system-one/official_benchmark/results/sweeps/layers/layer_gemma_L24_s2_epoch001_seed100x5.log"}
+../layer_gemma_last_s0/best_replay.pt                   {"deaths": 60, "survived": 0, "mean_best_score": 52.2, "mean_agreement_with_planner": 0.018, "seeds": 5}
+../layer_gemma_last_s0/epoch001.pt                      {"error": "exit 1, see /home/praks/work/system-one/official_benchmark/results/sweeps/layers/layer_gemma_last_s0_epoch001_seed100x5.log"}
+../layer_gemma_last_s0/epoch003.pt                      {"deaths": 60, "survived": 0, "mean_best_score": 46.6, "mean_agreement_with_planner": 0.223, "seeds": 5}
+../layer_gemma_last_s1/best_replay.pt                   {"error": "exit 1, see /home/praks/work/system-one/official_benchmark/results/sweeps/layers/layer_gemma_last_s1_best_replay_seed100x5.log"}
+../layer_gemma_last_s1/epoch003.pt                      {"deaths": 60, "survived": 0, "mean_best_score": 46.0, "mean_agreement_with_planner": 0.067, "seeds": 5}
+../layer_gemma_last_s1/epoch120.pt                      {"deaths": 60, "survived": 0, "mean_best_score": 46.0, "mean_agreement_with_planner": 0.06, "seeds": 5}
+../layer_gemma_last_s2/best_replay.pt                   {"error": "exit 1, see /home/praks/work/system-one/official_benchmark/results/sweeps/layers/layer_gemma_last_s2_best_replay_seed100x5.log"}
+../layer_gemma_last_s2/epoch120.pt                      {"deaths": 60, "survived": 0, "mean_best_score": 46.0, "mean_agreement_with_planner": 0.738, "seeds": 5}
+../layer_gemma_last_s2/epoch100.pt                      {"deaths": 60, "survived": 0, "mean_best_score": 46.0, "mean_agreement_with_planner": 0.781, "seeds": 5}
+../layer_qwen200k_s0/best_replay.pt                     {"deaths": 44, "survived": 0, "mean_best_score": 97.2, "mean_agreement_with_planner": 0.353, "seeds": 5}
+../layer_qwen200k_s0/epoch001.pt                        {"deaths": 65, "survived": 0, "mean_best_score": 46.0, "mean_agreement_with_planner": 0.133, "seeds": 5}
+../layer_qwen200k_s0/epoch020.pt                        {"deaths": 44, "survived": 0, "mean_best_score": 97.2, "mean_agreement_with_planner": 0.176, "seeds": 5}
+../layer_qwen200k_s1/best_replay.pt                     {"deaths": 60, "survived": 0, "mean_best_score": 46.0, "mean_agreement_with_planner": 0.921, "seeds": 5}
+../layer_qwen200k_s1/epoch036.pt                        {"deaths": 28, "survived": 0, "mean_best_score": 172.4, "mean_agreement_with_planner": 0.365, "seeds": 5}
+../layer_qwen200k_s1/epoch012.pt                        {"deaths": 35, "survived": 0, "mean_best_score": 117.2, "mean_agreement_with_planner": 0.775, "seeds": 5}
+../layer_qwen200k_s2/best_replay.pt                     {"deaths": 30, "survived": 0, "mean_best_score": 155.0, "mean_agreement_with_planner": 0.11, "seeds": 5}
+../layer_qwen200k_s2/epoch008.pt                        {"deaths": 60, "survived": 0, "mean_best_score": 46.0, "mean_agreement_with_planner": 0.683, "seeds": 5}
+../layer_qwen200k_s2/epoch012.pt                        {"deaths": 60, "survived": 0, "mean_best_score": 51.4, "mean_agreement_with_planner": 0.045, "seeds": 5}
+vector cache gemma_L36: 1473 -> 2068 texts
+vector cache gemma: 684 -> 693 texts
+vector cache gemma_L24: 1521 -> 1702 texts
+vector cache qwen: 2934 -> 2947 texts

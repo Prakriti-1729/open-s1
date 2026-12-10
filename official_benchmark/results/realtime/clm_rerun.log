@@ -1,0 +1,47 @@
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<00:47,  8.28it/s]Loading weights:   4%|▍         | 16/398 [00:00<00:04, 80.59it/s]Loading weights:   9%|▉         | 36/398 [00:00<00:02, 126.27it/s]Loading weights:  12%|█▏        | 49/398 [00:00<00:02, 124.86it/s]Loading weights:  17%|█▋        | 69/398 [00:00<00:02, 145.71it/s]Loading weights:  21%|██        | 84/398 [00:00<00:02, 140.58it/s]Loading weights:  26%|██▌       | 102/398 [00:00<00:01, 148.62it/s]Loading weights:  29%|██▉       | 117/398 [00:00<00:01, 143.19it/s]Loading weights:  34%|███▎      | 134/398 [00:01<00:01, 147.39it/s]Loading weights:  37%|███▋      | 149/398 [00:01<00:01, 142.97it/s]Loading weights:  42%|████▏     | 168/398 [00:01<00:01, 152.15it/s]Loading weights:  46%|████▌     | 184/398 [00:01<00:01, 147.20it/s]Loading weights:  51%|█████     | 201/398 [00:01<00:01, 149.65it/s]Loading weights:  55%|█████▍    | 217/398 [00:01<00:01, 149.53it/s]Loading weights:  59%|█████▉    | 234/398 [00:01<00:01, 151.88it/s]Loading weights:  63%|██████▎   | 250/398 [00:01<00:00, 153.92it/s]Loading weights:  67%|██████▋   | 268/398 [00:01<00:00, 158.25it/s]Loading weights:  72%|███████▏  | 287/398 [00:01<00:00, 167.31it/s]Loading weights:  76%|███████▋  | 304/398 [00:02<00:00, 161.80it/s]Loading weights:  81%|████████▏ | 324/398 [00:02<00:00, 166.93it/s]Loading weights:  87%|████████▋ | 345/398 [00:02<00:00, 174.94it/s]Loading weights:  92%|█████████▏| 366/398 [00:02<00:00, 183.83it/s]Loading weights:  97%|█████████▋| 388/398 [00:02<00:00, 186.84it/s]Loading weights: 100%|██████████| 398/398 [00:02<00:00, 155.49it/s]
+[transformers] [1mQwen3Model LOAD REPORT[0m from: /home/praks/.cache/huggingface/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218
+Key            | Status     |  | 
+---------------+------------+--+-
+lm_head.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[clm_realtime_noguarded_labeled seed=0] survived=False deaths=6 best_score=118 decisions=4581 agreement=0.897 latency_p50=16.4ms model_p50=0.7ms errors=0 emerg=0 arr=0 enc_ms=0.1 head_ms=0.6 last_error=None
+[clm_realtime_noguarded_labeled seed=1] survived=False deaths=7 best_score=99 decisions=5277 agreement=0.913 latency_p50=16.2ms model_p50=0.6ms errors=0 emerg=0 arr=0 enc_ms=0.1 head_ms=0.5 last_error=None
+[clm_realtime_noguarded_labeled seed=2] survived=False deaths=5 best_score=158 decisions=5657 agreement=0.884 latency_p50=16.1ms model_p50=0.5ms errors=0 emerg=0 arr=0 enc_ms=0.1 head_ms=0.4 last_error=None
+[clm_realtime_noguarded_labeled seed=3] survived=False deaths=2 best_score=256 decisions=5313 agreement=0.828 latency_p50=16.2ms model_p50=0.4ms errors=0 emerg=0 arr=0 enc_ms=0.1 head_ms=0.3 last_error=None
+[clm_realtime_noguarded_labeled seed=4] survived=False deaths=5 best_score=172 decisions=5711 agreement=0.866 latency_p50=16.0ms model_p50=0.4ms errors=0 emerg=0 arr=0 enc_ms=0.1 head_ms=0.4 last_error=None
+
+Policy          Guard    Survived     Deaths   Mean Score   Mean Dec     Emerg    Arr      Err    Enc_ms     Head_ms   
+--------------------------------------------------------------------------------------------------------------
+clm_realtime_noguarded_labeled False    0/5          25       160.6        5307.8       0        0        0      0.1        0.4       
+
+{
+ "model": "clm",
+ "endpoint": "SystemOne local",
+ "checkpoint": null,
+ "candidates": "labeled",
+ "encoder_device": "cuda:0",
+ "head_device": "cuda:0",
+ "mode": "realtime",
+ "shield": false,
+ "course_style": "original",
+ "prompt": "labeled",
+ "duration_s": 60.0,
+ "seeds": 5,
+ "survived": 0,
+ "deaths": 25,
+ "mean_best_score": 160.6,
+ "mean_decisions": 5307.8,
+ "mean_agreement_with_planner": 0.878,
+ "latency_ms_p50_median": 16.2,
+ "model_ms_p50_median": 0.5,
+ "errors": 0,
+ "answers_discarded": 10,
+ "shield_interventions": 0,
+ "emergency_saves": 0,
+ "arrival_saves": 0,
+ "encode_ms_p50_median": 0.08779193740338087,
+ "head_ms_p50_median": 0.3667284036055207,
+ "inflight": 1
+}

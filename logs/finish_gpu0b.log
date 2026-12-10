@@ -1,0 +1,2 @@
+../layer_gemma_L24_s2/epoch005.pt                       {"deaths": 60, "survived": 0, "mean_best_score": 50.8, "mean_agreement_with_planner": 0.926, "seeds": 5}
+vector cache gemma_L24: 2244 -> 2246 texts

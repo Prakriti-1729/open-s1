@@ -1,0 +1,6 @@
+../layer_gemma_last_s0/epoch001.pt                      {"deaths": 59, "survived": 0, "mean_best_score": 54.0, "mean_agreement_with_planner": 0.923, "seeds": 5}
+../layer_gemma_last_s1/best_replay.pt                   {"deaths": 55, "survived": 0, "mean_best_score": 65.8, "mean_agreement_with_planner": 0.551, "seeds": 5}
+../layer_gemma_last_s2/best_replay.pt                   {"deaths": 33, "survived": 0, "mean_best_score": 128.2, "mean_agreement_with_planner": 0.557, "seeds": 5}
+vector cache gemma: 693 -> 749 texts
+../layer_gemma_L24_s0/best_replay.pt                    {"deaths": 0, "survived": 5, "mean_best_score": 702.0, "mean_agreement_with_planner": 0.683, "seeds": 5}
+vector cache gemma_L24: 1705 -> 2244 texts
