@@ -1,0 +1,30 @@
+version: 2.1
+
+jobs:
+  pytest:
+    docker:
+      - image: cimg/python:3.12
+    steps:
+      - checkout
+      - restore_cache:
+          keys:
+            - pip-v1-{{ checksum "requirements-dev.txt" }}
+      - run:
+          name: Install (CPU-only PyTorch)
+          command: pip install --user -r requirements-dev.txt --extra-index-url https://download.pytorch.org/whl/cpu
+      - save_cache:
+          key: pip-v1-{{ checksum "requirements-dev.txt" }}
+          paths:
+            - ~/.cache/pip
+      - run:
+          name: Run tests
+          command: |
+            mkdir -p test-results
+            python -m pytest -q --junitxml=test-results/junit.xml
+      - store_test_results:
+          path: test-results
+
+workflows:
+  tests:
+    jobs:
+      - pytest

@@ -1,6 +1,6 @@
 # open-s1
 
-[![tests](https://github.com/Prakriti-1729/open-s1/actions/workflows/tests.yml/badge.svg)](https://github.com/Prakriti-1729/open-s1/actions/workflows/tests.yml)
+[![tests](https://dl.circleci.com/status-badge/img/gh/Prakriti-1729/open-s1/tree/main.svg?style=shield)](https://dl.circleci.com/status-badge/redirect/gh/Prakriti-1729/open-s1/tree/main)
 
 **An open rebuild of a "System 1" choice model on Gemma 4 12B, with the evaluation tooling to check where it
 matches the original and where it doesn't.**
@@ -82,7 +82,7 @@ official_benchmark/        T-Rex harness, sweeps, probes, crash analysis
   results/                 every benchmark result (JSON + logs) and the experiment logs (01_ to 05_*.md)
 zeroshot/                  zero-shot suite, scorecard, SCORECARD_{dev,test}.md
 runs/                      training curves (history.json) of every run
-tests/                     unit tests (CPU only, no models needed), run in CI on every push
+tests/                     unit tests (CPU only, no models needed), run in CI (CircleCI) on every push
 demo/trex/                 side-by-side replay viewer (open index.html via a local web server)
 terminal-demo/             small next-command demo for the agent-trajectory model
 logs/                      raw training and encoding logs
@@ -130,7 +130,8 @@ pytest
 
 The tests cover the head architecture, the InfoNCE losses (same-document masking, hard-negative weighting and padding), the
 validation split, the scorecard's normalisation and clipping, and the pinned model-path resolution. They run on CPU in
-seconds, with no models or data, and GitHub Actions runs them on every push (`.github/workflows/tests.yml`).
+seconds, with no models or data, and CircleCI runs them on every push (`.circleci/config.yml`; an equivalent GitHub Actions workflow is in
+`.github/workflows/tests.yml`).
 
 ## License
 
