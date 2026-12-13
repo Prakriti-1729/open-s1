@@ -1,4 +1,4 @@
-# Day 1: encoder vs data scale (2026-11-27)
+# Experiment 1: encoder vs data scale (2026-11-27)
 
 Question: at our data size (3M Nemotron Q&A pairs), is the label-reading failure caused by the Gemma 4 12B encoder or by
 too little data?

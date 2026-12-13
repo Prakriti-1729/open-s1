@@ -1,8 +1,8 @@
-# Day 4: 3M pairs at Gemma layer 36 (2026-12-04), and the scorecard (2026-12-06)
+# Experiment 4: 3M pairs at Gemma layer 36 (2026-12-04), and the scorecard (2026-12-06)
 
-## Part 1: the Day 3 recipe on 3M layer-36 pairs
+## Part 1: the Experiment 3 recipe on 3M layer-36 pairs
 
-Question: layer 36 reads T-Rex labels at 200K pairs (Day 3b), and 3M pairs give general Q&A retrieval (Day 3).
+Question: layer 36 reads T-Rex labels at 200K pairs (Experiment 3b), and 3M pairs give general Q&A retrieval (Experiment 3).
 Does 3M pairs at layer 36 give both?
 
 Setup, identical to `scripts/run_gemma_seeds.sh` except for the vectors (`scripts/run_l36_3m.sh`):
@@ -28,14 +28,14 @@ Setup, identical to `scripts/run_gemma_seeds.sh` except for the vectors (`script
   (`results/sweep_control_L36_200k_recheck.json`).
 - **Off-game, 3M pairs at layer 36 work.** `stage1_gemma_L36_3m_s1/epoch048.pt`: held-out Q&A recall@1 70.5
   (layer 36 at 200K: 9.3), BFCL 66.0 / 36.2, Banking77 5.1 (`zeroshot/results/gemma_L36_3m_s1_e48.json`).
-- **This matches Day 2.** On Qwen, label reading came from many passes over few pairs (1M x 144, 3M x 48 epochs) and
+- **This matches Experiment 2.** On Qwen, label reading came from many passes over few pairs (1M x 144, 3M x 48 epochs) and
   not from more unique data (6M, 10M: 0 of 6 runs). Layer 36 at 200K x 144 epochs reads the labels. Layer 36 at 3M x
   48 doesn't, and no seed got lucky. What the 200K run learns looks like a narrow fit to the label template, picked
   out by game-based checkpoint selection, rather than a capability that grows with data.
 
 ## Part 2: the scorecard
 
-Day 4 also changes how the project picks models. The goal is a general Gemma 4 12B alternative to CLM, so T-Rex is
+Experiment 4 also changes how the project picks models. The goal is a general Gemma 4 12B alternative to CLM, so T-Rex is
 now one of four families in `zeroshot/scorecard.py` rather than the target. See `zeroshot/RESULTS.md` ("Scorecard") and
 `zeroshot/SCORECARD_{dev,test}.md`.
 - Each family is scored as the fraction of CLM's lift over chance. The composite is the mean, each clipped to [0, 1].

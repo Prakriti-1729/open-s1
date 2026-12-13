@@ -1,6 +1,6 @@
-# Day 3: the Day 2 recipe on the Gemma 4 12B encoder (2026-11-27)
+# Experiment 3: the Experiment 2 recipe on the Gemma 4 12B encoder (2026-11-27)
 
-Question: Day 2 found a recipe that beats CLM on CLM's own Qwen3-8B encoder. Does the same recipe make the
+Question: Experiment 2 found a recipe that beats CLM on CLM's own Qwen3-8B encoder. Does the same recipe make the
 **Gemma 4 12B** System One (the project's own model, on our own 3M encoded pairs) read the labels?
 
 Setup, identical to the Qwen 3M seed runs except for the vectors:
@@ -18,7 +18,7 @@ Lockstep 6, shield off, labelled prompt, 60 s per seed, deaths summed over 5 see
 | Model | Validation deaths (100-104) | Test deaths (0-4) | Survived (test) | Agreement (test) |
 |---|---|---|---|---|
 | CLM-v0.1-8B | 23 | 22 | 0/5 | 88% |
-| Gemma Stage 1, Day 1 lineage | 60 | | | |
+| Gemma Stage 1, Experiment 1 lineage | 60 | | | |
 | Gemma 3M seed 0, `best_replay.pt` (epoch 41) | 43 | 46 | 0/5 | 55% |
 | Gemma 3M seed 2, best | 47 | | | |
 | Gemma 3M seed 1, best | 52 | | | |
@@ -46,7 +46,7 @@ in `results/sweep_gemma_hn.json`; test seeds in `results/sweep_test_seeds.json`.
 The cheapest test of the "last layer" explanation: encode ~200K pairs from a middle layer (and a ¾-depth layer)
 of Gemma 4 12B and train the same heads. That needs new encoding, but ~1/15 of the original 3M.
 
-# Day 3b: middle-layer Gemma encoding (2026-11-28)
+# Experiment 3b: middle-layer Gemma encoding (2026-11-28)
 
 The test above, run. `encode_layers.py` re-encoded the first 200,704 Stage 1 pairs (same texts, order, truncation and
 pooling as `stage1_cache`) with Gemma 4 12B, taking the residual stream after decoder layer 24 (½ depth) and 36
@@ -79,7 +79,7 @@ Control: the layer-36 heads fed last-layer or layer-24 vectors die 65 times, so 
 Real time: run side by side, CLM on GPU 0 and Gemma on GPU 1, no other jobs on either GPU
 (`results/realtime/contention_day3.log`); shield off, labelled prompt, 60 s per seed. Files:
 `results/realtime/{gemma_L36_s0_best,clm_rerun}.json`, traces in `results/traces/realtime/{gemma_L36,clm_rerun}/`.
-CLM's rerun (25) agrees with its Day 2 real-time run (20).
+CLM's rerun (25) agrees with its Experiment 2 real-time run (20).
 
 **Where the real-time deaths come from.** 24 of CLM's 25 deaths follow an Unsafe pick in the 12 decisions before.
 That's true of only 3 of Gemma's 8; the other 5 follow slow decisions (>50 ms) with no Unsafe pick. Gemma 4 12B

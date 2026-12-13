@@ -1,0 +1,5 @@
+# What the unit tests need (CPU only, no models or data). PyTorch CPU wheels: --index-url https://download.pytorch.org/whl/cpu
+torch>=2.15
+numpy>=2.5
+huggingface_hub>=2.4
+pytest>=8

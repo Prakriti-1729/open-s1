@@ -10,7 +10,7 @@ CLM's DeepSWE fine-tuned head reproduces its published **81.58%** (31/38) on Dee
 | Benchmark (metric) | CLM-v0.1-8B | **Gemma L36** (our T-Rex model) | Gemma 3M + HN (last layer) | Qwen control 3M + HN | Chance / random |
 |---|---|---|---|---|---|
 | T-Rex, lockstep, test seeds (deaths, lower is better) | 22 | **0** | 41 | 0 | |
-| T-Rex, real time, test seeds (deaths) | 25 | **8** | | 1 (Day 2; CLM 20 that run) | |
+| T-Rex, real time, test seeds (deaths) | 25 | **8** | | 1 (Experiment 2; CLM 20 that run) | |
 | SWE-bench Verified Bo3, Gemini-3-flash (% resolved picked) | 65.0 | 67.0 | **68.0** | 63.0 | 66.7 (oracle 73.0) |
 | SWE-bench Verified, AUROC for resolved | 0.366 | 0.451 | **0.475** | 0.463 | 0.5 |
 | DeepSWE Bo4, 38 held-out tasks (%) | 71.1 zero-shot (81.6 fine-tuned) | n/a | n/a | n/a | 73.7 (oracle 89.5) |
@@ -65,7 +65,7 @@ only for reporting the picks. SWE is reported but left out: nothing beats random
 - The T-Rex-winning L36 model ranks 131st of 173 on dev. On this scorecard, "Gemma beats CLM" is a T-Rex-only result.
 - On dev, the top dozen Gemma checkpoints (3M last layer, with or without HN) sit within 0.04 of each other. That's
   inside T-Rex's 5-seed noise, so there's no meaningful winner among them yet.
-- Update (Day 5, `official_benchmark/results/DAY5_RESULTS.md`): the dev shortlist now has 20 T-Rex seeds (blocks
+- Update (Experiment 5, `official_benchmark/results/05_gemma_hard_negatives_and_dev_seeds.md`): the dev shortlist now has 20 T-Rex seeds (blocks
   100, 105, 110, 115). The dev pick becomes `stage2g_hn_s0/epoch001.pt` (0.751), tied with its epochs 2/4/6 and with
   `stage1_gemma_3m_s0/best_replay.pt` (0.745). Hard negatives on Gemma seeds 1 and 2 didn't help.
 

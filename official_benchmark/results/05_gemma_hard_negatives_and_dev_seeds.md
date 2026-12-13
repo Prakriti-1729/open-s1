@@ -1,8 +1,8 @@
-# Day 5: hard negatives on the other Gemma seeds, and 20 T-Rex dev seeds (2026-12-06/08)
+# Experiment 5: hard negatives on the other Gemma seeds, and 20 T-Rex dev seeds (2026-12-06/08)
 
 ## Part 1: hard negatives on Gemma 3M seeds 1 and 2
 
-Question: hard negatives took Gemma seed 0 from 44 to 39 T-Rex deaths per 5 games (Day 3). Do they do the same for
+Question: hard negatives took Gemma seed 0 from 44 to 39 T-Rex deaths per 5 games (Experiment 3). Do they do the same for
 the other two 3M seeds?
 
 Setup, identical to `stage2g_hn_s0` (see its `history.json`), in `scripts/run_hardneg_gemma_s12.sh`:
@@ -16,7 +16,7 @@ Setup, identical to `stage2g_hn_s0` (see its `history.json`), in `scripts/run_ha
 
 | Seed | Before HN (`best_replay.pt`) | After HN, epochs 1-6 | Composite before | Composite after |
 |---|---|---|---|---|
-| s0 (Day 3) | 44.0 (20) | 39.0-41.0 (20) | 0.74 | 0.73-0.75 |
+| s0 (Experiment 3) | 44.0 (20) | 39.0-41.0 (20) | 0.74 | 0.73-0.75 |
 | s1 | 52 (5) | 51-54 (5) | 0.60 | 0.57-0.60 |
 | s2 | 48.8 (20) | 48.2-49.0 (20) | 0.71 | 0.71-0.72 |
 
@@ -29,7 +29,7 @@ Reference on the same 20 seeds: CLM 22.8, random policy 56.2 (mean of 58/55/56/5
   ranking 8th-15th. On 20 seeds they fall to 48-49 deaths and 0.71-0.72, level with s2 before hard negatives. Four s2
   epochs (`best_replay`, 3, 4, 5) still have only the 5-seed block; they differ little from the three replayed.
 - So hard negatives are not the way to close Gemma's T-Rex gap. They sharpen a run that already reads labels somewhat
-  (s0), which matches Day 2 on Qwen.
+  (s0), which matches Experiment 2 on Qwen.
 
 ## Part 2: 15 more T-Rex dev seeds for the shortlist
 

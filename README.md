@@ -37,7 +37,7 @@ Held-out test split, scored as the fraction of CLM's improvement over chance (1.
    the planner labelled Unsafe, and changing the prompt wording doesn't fix it.
 3. **Label reading comes from repeated passes, not more data.** With the training budget fixed, 1M–3M pairs beat CLM in
    5 of 8 runs, and 6M–10M pairs in 0 of 6. More data lowers validation loss but doesn't teach the skill.
-   ![test deaths vs unique pairs](official_benchmark/figures/day2_data_vs_passes.png)
+   ![test deaths vs unique pairs](official_benchmark/figures/data_vs_passes.png)
 4. **The encoder layer matters more than the training tricks.** Gemma's last layer never learned label reading. Layer 36
    of 48 did, on the same data and with the same heads.
 5. **Hard negatives sharpen a skill but don't create it**, and **validation loss picks the wrong checkpoints.**
@@ -77,9 +77,10 @@ train_stage{1,2,3}.py      head training
 encode_layers.py, encode_l36_3m.py, make_probe_cache.py, replay_probe.py
 scripts/                   the exact run scripts behind each experiment
 official_benchmark/        T-Rex harness, sweeps, probes, crash analysis
-  results/                 every benchmark result (JSON + logs) and the experiment logs (DAY*_RESULTS.md)
+  results/                 every benchmark result (JSON + logs) and the experiment logs (01_ to 05_*.md)
 zeroshot/                  zero-shot suite, scorecard, SCORECARD_{dev,test}.md
 runs/                      training curves (history.json) of every run
+tests/                     unit tests (CPU only, no models needed), run in CI on every push
 demo/trex/                 side-by-side replay viewer (open index.html via a local web server)
 terminal-demo/             small next-command demo for the agent-trajectory model
 logs/                      raw training and encoding logs
@@ -90,8 +91,8 @@ archive/                   earlier reports, kept for history (they contain claim
 
 Model checkpoints and embedding caches (hundreds of GB) are not included. The code expects:
 
-- **Python 3.12, PyTorch and `transformers` with Gemma 4 support**, plus `huggingface_hub` and `pyarrow`. The run scripts
-  use `$PYTHON` (default `python`).
+- **Python 3.12** and `pip install -r requirements.txt` (install the PyTorch build that matches your CUDA first). The run
+  scripts use `$PYTHON` (default `python`).
 - **Encoders in the local Hugging Face cache** at the revisions pinned in `official_benchmark/hub.py` and
   `official_benchmark/qwen_reference.json`: `google/gemma-4-12B`, `Qwen/Qwen3-8B`, and CLM's heads
   `Contrastive-LM/CLM-v0.1-8B`. Set `GEMMA_PATH` to use a local copy of Gemma.
@@ -117,6 +118,17 @@ cd official_benchmark && python game_sweep.py --help
 # rebuild the dev scorecard for every swept checkpoint (rows are cached in zeroshot/results/scorecard/)
 cd zeroshot && python scorecard.py dev --swept
 ```
+
+## Tests
+
+```bash
+pip install -r requirements-dev.txt --extra-index-url https://download.pytorch.org/whl/cpu
+pytest
+```
+
+The tests cover the head architecture, the InfoNCE losses (same-document masking, hard-negative weighting and padding), the
+validation split, the scorecard's normalisation and clipping, and the pinned model-path resolution. They run on CPU in
+seconds, with no models or data, and GitHub Actions runs them on every push (`.github/workflows/tests.yml`).
 
 ## License
 

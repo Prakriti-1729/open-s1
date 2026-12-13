@@ -1,0 +1,10 @@
+# Versions this project was run with (Python 3.12). Install the PyTorch build that matches your CUDA from pytorch.org.
+torch>=2.15
+transformers>=5.22      # Gemma 4 support
+accelerate>=1.15
+huggingface_hub>=2.4
+safetensors>=0.8
+numpy>=2.5
+pyarrow>=26.0           # zero-shot suite: parquet datasets
+datasets>=5.2           # zero-shot suite: Banking77
+requests>=2.34

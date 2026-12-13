@@ -1,4 +1,4 @@
-# Day 2: a game-faithful probe, cheap game evaluation, and what makes heads read labels (2026-11-27)
+# Experiment 2: a game-faithful probe, cheap game evaluation, and what makes heads read labels (2026-11-27)
 
 Everything here uses CLM's published Qwen3-8B embeddings (`Contrastive-LM/CLM-v0.1-Pretrain-Nemotron`), so
 our heads and CLM's heads sit on the **same frozen encoder** and differ only in head training. T-Rex never
@@ -53,9 +53,9 @@ Taken together:
 
 Models don't read the labels; each settles on fixed habits:
 - Gemma Stage 1 ducks when only jump is safe.
-- The Day 1 Qwen heads duck in the air when ducking is the unsafe option.
+- The Experiment 1 Qwen heads duck in the air when ducking is the unsafe option.
 
-Whether a habit looks right depends on which option happens to be unsafe. That's why Day 1's 54-state
+Whether a habit looks right depends on which option happens to be unsafe. That's why Experiment 1's 54-state
 probe, which only tested one pattern, misled us. The probe reproduces the game traces pattern by pattern.
 
 Label reading, when a run learns it, is **decisive, not a near-tie**. On danger questions the best
@@ -65,14 +65,14 @@ just as confident the other way (−1.2): the data doesn't settle the direction,
 The static probe is a screen, not a selector. Game errors compound: a model that waits when it should
 jump then meets a must-jump-now state. For example, Gemma Stage 2 scores 0.81 on the probe but dies 59 times.
 So checkpoints are chosen by **game play on validation seeds 100–104**. Those agree with test seeds 0–4
-within a few deaths (CLM 23 vs 22, Day 1 epoch 30 34 vs 31, final epoch 60 vs 60).
+within a few deaths (CLM 23 vs 22, Experiment 1 epoch 30 34 vs 31, final epoch 60 vs 60).
 
-**Validation loss picks the wrong checkpoint.** In the Day 1 run, best validation loss is the final epoch
+**Validation loss picks the wrong checkpoint.** In the Experiment 1 run, best validation loss is the final epoch
 (60 deaths). The game-selected epoch 30 of the same run dies 31 times.
 
 ## 3. Data size vs passes (same ~144M training samples per run)
 
-![test deaths vs unique pairs](../figures/day2_data_vs_passes.png)
+![test deaths vs unique pairs](../figures/data_vs_passes.png)
 
 Validation-selected checkpoint per run, test-seed deaths (CLM = 22):
 
@@ -98,7 +98,7 @@ published negatives are aligned with (10 negatives per pair, 95.5% of pairs have
 | Start checkpoint | Before (test deaths) | After, validation seeds (per epoch 1–6) | After, test seeds |
 |---|---|---|---|
 | best 3M run (`stage1_qwen_3m_replay/best_replay.pt`) | 2 | **0, 0, 0, 0, 0, 0** (5/5 survive each) | **0** (epoch 3 and epoch 6) |
-| failed 3M run (Day 1 final epoch, `stage1_qwen_3m/latest.pt`) | 60 | 57, 47, 44, 43, 55, 51 | 43 (epoch 4) |
+| failed 3M run (Experiment 1 final epoch, `stage1_qwen_3m/latest.pt`) | 60 | 57, 47, 44, 43, 55, 51 | 43 (epoch 4) |
 
 Hard negatives turn a model that reads labels most of the time into one that reads them every time. The
 replay probe goes 0.96 → 1.00 and agreement 0.80 → 0.92, and it stays that way at every epoch.

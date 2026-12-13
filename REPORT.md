@@ -3,7 +3,7 @@
 An independent, open attempt to rebuild a "System 1" choice model, in the style of Contrastive-LM's CLM-v0.1-8B,
 on **Gemma 4 12B**, and to measure carefully where it matches CLM and where it doesn't.
 This report is organized by finding. Every number comes from a file in this repo, cited inline. The chronological
-experiment logs these findings come from are in `official_benchmark/results/DAY{1..5}_RESULTS.md`, `zeroshot/RESULTS.md`
+experiment logs these findings come from are in `official_benchmark/results/0{1..5}_*.md`, `zeroshot/RESULTS.md`
 and `official_benchmark/results/LABELED_SUMMARY.md`.
 
 ## Contents
@@ -86,7 +86,7 @@ Test split (`zeroshot/SCORECARD_test.md`):
 - It **matches CLM on held-out Q&A retrieval** (69.9 vs 68.0 recall@1 on the fresh pool). It trails on T-Rex,
   Banking77 and BFCL.
 - On dev, the top dozen Gemma checkpoints are within 0.04 of each other, inside the T-Rex noise. Using 20 dev seeds
-  instead of 5 kept the ranking (`official_benchmark/results/DAY5_RESULTS.md`).
+  instead of 5 kept the ranking (`official_benchmark/results/05_gemma_hard_negatives_and_dev_seeds.md`).
 
 ## 4. Finding: the old benchmark numbers were artifacts
 
@@ -121,9 +121,9 @@ Like for like, shield off, the first Gemma pipeline died twice as often as CLM (
 ## 6. Finding: label reading comes from repeated passes, not more data
 
 Qwen control, same budget of ~144M training samples per run, test-seed deaths of the validation-selected checkpoint
-(CLM = 22; `official_benchmark/results/DAY2_RESULTS.md`):
+(CLM = 22; `official_benchmark/results/02_label_reading_passes_vs_data.md`):
 
-![test deaths vs unique pairs](official_benchmark/figures/day2_data_vs_passes.png)
+![test deaths vs unique pairs](official_benchmark/figures/data_vs_passes.png)
 
 | Unique pairs | Epochs | Test deaths per run | Beat CLM |
 |---|---|---|---|
@@ -135,7 +135,7 @@ Qwen control, same budget of ~144M training samples per run, test-seed deaths of
 More unique data lowers validation loss (3M 1.06 → 10M 0.91) but **doesn't produce label reading**. In every run
 that learned it, the skill appeared after 25–40 passes over the same pairs.
 
-The same thing happens on Gemma (`official_benchmark/results/DAY4_RESULTS.md`). Layer 36 at 200K pairs × 144 epochs
+The same thing happens on Gemma (`official_benchmark/results/04_gemma_layer36_3m_and_scorecard.md`). Layer 36 at 200K pairs × 144 epochs
 reads the labels, but layer 36 at 3M pairs × 48 epochs fails in all 3 seeds: 60–65 validation deaths, at random-policy
 level (58). The 3M model does recover Q&A retrieval (70.5 recall@1 vs 9.3 at 200K). This looks like a narrow fit to the
 label template, picked out by game-based checkpoint selection, rather than a capability that grows with data.
@@ -144,7 +144,7 @@ label template, picked out by game-based checkpoint selection, rather than a cap
 
 With the recipe and data held fixed, the Qwen control beat CLM on T-Rex in 3 of 5 runs at 3M pairs. Gemma 4 12B's last
 layer got 0 of 18 checkpoints within 15 deaths of CLM, even though it learns Q&A retrieval as well as Qwen
-(`official_benchmark/results/DAY3_RESULTS.md`).
+(`official_benchmark/results/03_gemma_recipe_and_layer_test.md`).
 
 To test whether the *last layer* was the problem, I re-encoded 200K pairs from Gemma's layers 24 and 36 of 48
 (`encode_layers.py`). Its last-layer output matches the stored vectors, with cosine similarity 0.9996. Validation
@@ -175,7 +175,7 @@ Hard-negative training: 6 epochs, CLM's published negatives for Qwen and my own 
 
 Hard negatives turn a model that mostly reads labels into one that always does. They don't set the direction
 of a run that learned it backwards, and they don't close Gemma's gap
-(`official_benchmark/results/DAY2_RESULTS.md`, `DAY5_RESULTS.md`).
+(`official_benchmark/results/02_label_reading_passes_vs_data.md`, `05_gemma_hard_negatives_and_dev_seeds.md`).
 
 ## 9. Finding: validation loss picks the wrong checkpoints
 
