@@ -1,5 +1,7 @@
 # open-s1
 
+[![tests](https://github.com/Prakriti-1729/open-s1/actions/workflows/tests.yml/badge.svg)](https://github.com/Prakriti-1729/open-s1/actions/workflows/tests.yml)
+
 **An open rebuild of a "System 1" choice model on Gemma 4 12B, with the evaluation tooling to check where it
 matches the original and where it doesn't.**
 
