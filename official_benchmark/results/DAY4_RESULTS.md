@@ -5,7 +5,7 @@
 Question: layer 36 reads T-Rex labels at 200K pairs (Day 3b), and 3M pairs give general Q&A retrieval (Day 3).
 Does 3M pairs at layer 36 give both?
 
-Setup, identical to `run_gemma_seeds.sh` except for the vectors (`run_l36_3m.sh`):
+Setup, identical to `scripts/run_gemma_seeds.sh` except for the vectors (`scripts/run_l36_3m.sh`):
 - Vectors: `stage1_cache_L36` (1M) + `stage1_cache_extra_2m_L36` (2M) from `encode_l36_3m.py`. 22.3 GPU-hours
   in all (`logs/gpu_hours_l36.tsv`).
 - `train_stage1.py --format gemma --max-pairs 3000000`, schedule `5:1e-3,3:1e-4,40:3e-5`, batch 8192, fresh heads,

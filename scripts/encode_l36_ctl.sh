@@ -1,16 +1,17 @@
 #!/bin/bash
 # Pause/resume control for the 3M-pair layer-36 encoding (encode_l36_3m.py), with a GPU-hours ledger.
 #
-#   ./encode_l36_ctl.sh start    # launch 4 shards (2 per GPU); finished chunks are skipped, so this also resumes
-#   ./encode_l36_ctl.sh pause    # stop the shards and free both GPUs; nothing finished is lost
-#   ./encode_l36_ctl.sh status   # running or not, chunk counts
-#   ./encode_l36_ctl.sh hours    # GPU-hours ledger and total
+#   scripts/encode_l36_ctl.sh start    # launch 4 shards (2 per GPU); finished chunks are skipped, so this also resumes
+#   scripts/encode_l36_ctl.sh pause    # stop the shards and free both GPUs; nothing finished is lost
+#   scripts/encode_l36_ctl.sh status   # running or not, chunk counts
+#   scripts/encode_l36_ctl.sh hours    # GPU-hours ledger and total
 #
 # Chunks are written to a .tmp file and renamed, so a stop can only lose the chunks in progress.
 # Ledger (logs/gpu_hours_l36.tsv): one line per session, GPU-hours = wall-clock x GPUs occupied (2).
 # The GPUs are shared with another user, so this is the time our jobs held them, not exclusive use.
-cd "$(dirname "$0")" || exit 1
-PY=/home/praks/work/envs/si-env/bin/python
+SELF="$(cd "$(dirname "$0")" && pwd)/$(basename "$0")"
+cd "$(dirname "$0")/.." || exit 1
+PY=${PYTHON:-python}
 LEDGER=logs/gpu_hours_l36.tsv
 PIDS=logs/encode_l36.pids
 SUP=logs/encode_l36.supervisor.pid
@@ -22,7 +23,7 @@ running() { [ -f "$SUP" ] && kill -0 "$(cat "$SUP")" 2>/dev/null; }
 case "$1" in
 start)
   running && { echo "already running (supervisor $(cat $SUP))"; exit 1; }
-  nohup "$0" _run >> logs/encode_l36_ctl.log 2>&1 &
+  nohup "$SELF" _run >> logs/encode_l36_ctl.log 2>&1 &
   echo $! > "$SUP"
   echo "started supervisor $!; chunks done: $(count)/1466"
   ;;
@@ -57,5 +58,5 @@ hours)
   column -t -s $'\t' "$LEDGER"
   awk -F'\t' 'NR > 1 { h += $6 } END { printf "total: %.2f GPU-hours\n", h }' "$LEDGER"
   ;;
-*) sed -n '2,10p' "$0" ;;
+*) sed -n '2,10p' "$SELF" ;;
 esac

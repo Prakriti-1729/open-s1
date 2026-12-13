@@ -123,7 +123,8 @@ def load_heads(path, device):
     if path == "clm":
         sys.path.insert(0, str(ROOT / "official_benchmark"))
         import official_qwen_heads as official
-        ref = json.loads((ROOT / "official_benchmark/qwen_reference.json").read_text())
+        from hub import qwen_reference
+        ref = qwen_reference()
         ck = torch.load(ref["head_path"], map_location="cpu", weights_only=True)
         cfg = ck["cfg"]
         kw = dict(width=cfg["width"], depth=cfg["depth"], proj=ck.get("projection_dim", cfg.get("projection_dim", 512)),

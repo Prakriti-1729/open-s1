@@ -14,17 +14,19 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 
-sys.path.insert(0, "/home/praks/work/system-one/official_benchmark/clm_reference/examples/t_rex")
+ROOT = Path(__file__).resolve().parents[1]  # repo root
+sys.path.insert(0, str(ROOT / "official_benchmark/clm_reference/examples/t_rex"))
 from trex.brain import LocalBrain
 from trex.course import StagedCourse
 from trex.engine import FPS, FRAME_MS
 from trex.pilot import Arena, Pilot
 from trex.planner import snapshot
 
-sys.path.insert(0, "/home/praks/work/system-one/official_benchmark/clm_reference/src")
+sys.path.insert(0, str(ROOT / "official_benchmark/clm_reference/src"))
 from clm.schema import build_pairs
-sys.path.insert(0, "/home/praks/work/system-one/official_benchmark")  # same state/candidate text layout as the CLM server
+sys.path.insert(0, str(ROOT / "official_benchmark"))  # same state/candidate text layout as the CLM server
 import threading
+from hub import gemma_path, qwen_reference  # noqa: E402
 
 
 ENCODER_DEVICE = "cuda:1"  # overridden by --encoder-device
@@ -41,7 +43,7 @@ def get_encoder(name):
         from transformers import AutoTokenizer
         if name == "qwen":
             from transformers import AutoModel
-            ref = json.loads(Path("/home/praks/work/system-one/official_benchmark/qwen_reference.json").read_text())
+            ref = qwen_reference()
             tokenizer = AutoTokenizer.from_pretrained(ref["encoder_path"], local_files_only=True)
             if tokenizer.pad_token_id is None:
                 tokenizer.pad_token = tokenizer.eos_token
@@ -49,7 +51,7 @@ def get_encoder(name):
                                               local_files_only=True)
         else:
             from transformers import Gemma4UnifiedModel
-            path = "/home/praks/.cache/huggingface/hub/models--google--gemma-4-12B/snapshots/1a2c7729392586f5ecddae8807ee2ef741eabb9a"
+            path = gemma_path()
             tokenizer = AutoTokenizer.from_pretrained(path, local_files_only=True)
             model = Gemma4UnifiedModel.from_pretrained(path, dtype=torch.bfloat16, device_map=ENCODER_DEVICE,
                                                        local_files_only=True, low_cpu_mem_usage=True)
@@ -144,7 +146,7 @@ class QwenCLMBrain(LocalBrain):
 
     def __init__(self, device="cuda:0", candidates="labeled", inflight=1, **options):
         import official_qwen_heads as official
-        ref = json.loads(Path("/home/praks/work/system-one/official_benchmark/qwen_reference.json").read_text())
+        ref = qwen_reference()
         ck = torch.load(ref["head_path"], map_location="cpu", weights_only=True)
         cfg = ck["cfg"]
         kw = dict(width=cfg["width"], depth=cfg["depth"], proj=ck.get("projection_dim", cfg.get("projection_dim", 512)),
@@ -457,20 +459,20 @@ def main():
     
     if use_model:
         if args.model == "stage1":
-            model_path = "/home/praks/work/system-one/stage1_head_training_3m_lr3e5/best.pt"
+            model_path = str(ROOT / "stage1_head_training_3m_lr3e5/best.pt")
             model_name = "systemone-stage1"
         else:
-            model_path = "/home/praks/work/system-one/stage3_head_training_now/best.pt"
+            model_path = str(ROOT / "stage3_head_training_now/best.pt")
             model_name = "systemone-stage3"
     
     # For policy=stage3, use stage3 checkpoint; for policy=stage1, use stage1 checkpoint
     policy_checkpoint = None
     if args.policy == "stage3":
-        policy_checkpoint = "/home/praks/work/system-one/stage3_head_training_now/best.pt"
+        policy_checkpoint = str(ROOT / "stage3_head_training_now/best.pt")
     elif args.policy == "stage1":
-        policy_checkpoint = "/home/praks/work/system-one/stage1_head_training_3m_lr3e5/best.pt"
+        policy_checkpoint = str(ROOT / "stage1_head_training_3m_lr3e5/best.pt")
     elif args.policy == "stage2":
-        policy_checkpoint = "/home/praks/work/system-one/stage2_head_training_v2/best.pt"
+        policy_checkpoint = str(ROOT / "stage2_head_training_v2/best.pt")
     if args.checkpoint:
         policy_checkpoint = args.checkpoint
     
@@ -522,7 +524,7 @@ def main():
             "inflight": 1 if args.lockstep else args.inflight
         }
     
-    output_path = args.out or f"/home/praks/work/system-one/official_benchmark/results/{tag}.json"
+    output_path = args.out or f"{ROOT}/official_benchmark/results/{tag}.json"
     with open(output_path, "w") as f:
         json.dump({"summary": summary, "results": results}, f, indent=2)
     

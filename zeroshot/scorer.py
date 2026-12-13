@@ -60,7 +60,8 @@ class System:
         before = getattr(self, "encoder", None)
         self.name = which
         if which == "clm":
-            ref = json.loads((ROOT / "official_benchmark/qwen_reference.json").read_text())
+            from hub import qwen_reference
+            ref = qwen_reference()
             ck = torch.load(ref["head_path"], map_location="cpu", weights_only=True)
             c = ck["cfg"]
             kw = dict(width=c["width"], depth=c["depth"], proj=c.get("projection_dim", 512),

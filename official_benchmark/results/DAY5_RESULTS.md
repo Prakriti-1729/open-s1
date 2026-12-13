@@ -5,7 +5,7 @@
 Question: hard negatives took Gemma seed 0 from 44 to 39 T-Rex deaths per 5 games (Day 3). Do they do the same for
 the other two 3M seeds?
 
-Setup, identical to `stage2g_hn_s0` (see its `history.json`), in `run_hardneg_gemma_s12.sh`:
+Setup, identical to `stage2g_hn_s0` (see its `history.json`), in `scripts/run_hardneg_gemma_s12.sh`:
 - `train_stage1.py --format gemma --data stage1_cache stage1_cache_extra_2m --max-pairs 3000000`, init from
   `stage1_gemma_3m_s{1,2}/best_replay.pt`, schedule `6:3e-5`, batch 8192, `--hardneg stage2_cache_aligned` (3 Gemini
   negatives per pair, first 1M pairs), weight 2, `--seed` = run seed. Out: `stage2g_hn_s{1,2}`. About 5 min each.

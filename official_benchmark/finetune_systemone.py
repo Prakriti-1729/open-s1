@@ -9,7 +9,8 @@ import torch
 import torch.nn as nn
 from torch.utils.data import DataLoader, TensorDataset
 
-sys.path.insert(0, "official_benchmark/clm_reference/examples/t_rex")
+ROOT = Path(__file__).resolve().parents[1]  # repo root
+sys.path.insert(0, str(ROOT / "official_benchmark/clm_reference/examples/t_rex"))
 sys.path.insert(0, "official_benchmark")
 from zeroshot_prompts import get_template_functions, load_stage3_checkpoint
 from distill_mlp import MLP, extract_features
@@ -118,7 +119,7 @@ def main():
                 state_head, action_head, logit_scale = brain.state_head, brain.action_head, brain.logit_scale
             else:
                 from zeroshot_prompts import SystemOneBrain
-                sb = SystemOneBrain("/home/praks/work/system-one/stage3_head_training_now/best.pt", device="cuda:0")
+                sb = SystemOneBrain(str(ROOT / "stage3_head_training_now/best.pt"), device="cuda:0")
                 state_head, action_head, logit_scale = sb.state_head, sb.action_head, sb.logit_scale
 
             state_head = state_head.to("cuda:0")

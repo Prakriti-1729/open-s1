@@ -5,7 +5,7 @@ Enter a task and optionally paste the previous command and its terminal output. 
 ## Run on the GPU server
 
 1. Copy this folder to the server. Use the same Python environment as the Gemma notebook, with PyTorch, Transformers and Accelerate available.
-2. Check the checkpoint, Gemma snapshot and CUDA device in `model.json`. The supplied paths are for the existing server run.
+2. Check the checkpoint, Gemma model (a Hugging Face Hub id or a local path) and CUDA device in `model.json`. Paths are relative to `model.json`.
 3. Run `python serve.py --config model.json` from the copied folder.
 4. Forward the port from your computer using `ssh -N -L 8765:127.0.0.1:8765 praks@proxpc` (use your usual SSH hostname), then open <http://127.0.0.1:8765>.
 

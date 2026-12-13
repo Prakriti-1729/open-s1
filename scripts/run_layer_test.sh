@@ -3,8 +3,8 @@
 # Schedule = the Qwen 1M runs' (15:1e-3,9:1e-4,120:3e-5, 144 epochs), save every 12, 3 seeds.
 #   phase A: gemma last layer (stage1_cache) and the Qwen 200K control (can 200K pairs teach labels at all?)
 #   phase B: gemma layers 24 and 36 (stage1_cache_L24/L36, from encode_layers.py)
-cd /home/praks/work/system-one
-P=/home/praks/work/envs/si-env/bin/python
+cd "$(dirname "$0")/.." || exit 1
+P=${PYTHON:-python}
 N=200704
 run() {  # name format data probe replay seed device
   $P train_stage1.py --format $2 --data $3 --max-pairs $N --schedule 15:1e-3,9:1e-4,120:3e-5 --batch-size 8192 \

@@ -15,7 +15,8 @@ import torch.nn as nn
 import torch.nn.functional as F
 from torch.utils.data import DataLoader, TensorDataset
 
-sys.path.insert(0, "/home/praks/work/system-one/official_benchmark/clm_reference/examples/t_rex")
+ROOT = Path(__file__).resolve().parents[1]  # repo root
+sys.path.insert(0, str(ROOT / "official_benchmark/clm_reference/examples/t_rex"))
 from trex.brain import LocalBrain
 from trex.course import StagedCourse
 from trex.engine import FPS
@@ -230,7 +231,7 @@ def step_2_collect(num_seeds=50, duration=60.0):
         print(f"  {action}: {count} ({count / len(all_samples) * 100:.1f}%)")
 
     # Save to pickle
-    output_path = Path("/home/praks/work/system-one/official_benchmark/data/planner_data.pkl")
+    output_path = Path(str(ROOT / "official_benchmark/data/planner_data.pkl"))
     output_path.parent.mkdir(parents=True, exist_ok=True)
 
     with open(output_path, 'wb') as f:
@@ -383,7 +384,7 @@ def step_3_train(all_samples, train_seeds=range(40), val_seeds=range(40, 50)):
         print(row_str)
 
     # Save model
-    output_path = Path("/home/praks/work/system-one/official_benchmark/models/mlp.pt")
+    output_path = Path(str(ROOT / "official_benchmark/models/mlp.pt"))
     output_path.parent.mkdir(parents=True, exist_ok=True)
 
     torch.save({
@@ -414,7 +415,7 @@ def main():
 
     if args.step == 3 or args.step is None:
         # Load data if not already loaded
-        data_path = Path("/home/praks/work/system-one/official_benchmark/data/planner_data.pkl")
+        data_path = Path(str(ROOT / "official_benchmark/data/planner_data.pkl"))
         if data_path.exists():
             with open(data_path, 'rb') as f:
                 samples = pickle.load(f)

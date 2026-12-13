@@ -23,3 +23,12 @@ __pycache__/
 zeroshot_data/
 zeroshot/cache/
 stage1_cache_extra_2m_L36/
+# Local run folders (checkpoints); their history.json is mirrored under runs/
+/stage1_*/
+/stage2*/
+/stage3*/
+/layer_*/
+# Third-party code and data: fetched separately (see README)
+official_benchmark/clm_reference/
+official_benchmark/official_qwen_heads.py
+final_qa_test_text.json

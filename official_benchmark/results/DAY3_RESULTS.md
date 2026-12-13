@@ -51,7 +51,7 @@ of Gemma 4 12B and train the same heads. That needs new encoding, but ~1/15 of t
 The test above, run. `encode_layers.py` re-encoded the first 200,704 Stage 1 pairs (same texts, order, truncation and
 pooling as `stage1_cache`) with Gemma 4 12B, taking the residual stream after decoder layer 24 (½ depth) and 36
 (¾ depth) of 48. Check: its last-layer output matches the stored vectors (cosine 0.9996 states, 0.9998 actions).
-Identical heads and schedule for every run (`run_layer_test.sh`: 200K pairs, 144 epochs, 3 seeds); Gemma last
+Identical heads and schedule for every run (`scripts/run_layer_test.sh`: 200K pairs, 144 epochs, 3 seeds); Gemma last
 layer and Qwen on the same 200K pairs as controls.
 
 ## Validation seeds 100-104, lockstep (deaths; CLM 23)

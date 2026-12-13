@@ -5,8 +5,8 @@
 #   6M : 3:1e-3, 2:1e-4, 19:3e-5   (24 epochs)
 #   10M: 2:1e-3, 1:1e-4, 12:3e-5   (15 epochs)
 # Every epoch is scored on the replay probe; best_replay.pt is kept next to best.pt (val loss).
-cd /home/praks/work/system-one
-PY=/home/praks/work/envs/si-env/bin/python
+cd "$(dirname "$0")/.." || exit 1
+PY=${PYTHON:-python}
 wait_for() { until grep -q '^DONE' "$1" 2>/dev/null; do sleep 30; done; }
 
 wait_for logs/qwen_download_10m.log

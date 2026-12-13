@@ -18,9 +18,9 @@ import torch.nn.functional as F
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "official_benchmark"))
+from hub import gemma_path, qwen_reference  # noqa: E402
 from probe_labels import WORDINGS, states  # noqa: E402
 
-GEMMA = "/home/praks/.cache/huggingface/hub/models--google--gemma-4-12B/snapshots/1a2c7729392586f5ecddae8807ee2ef741eabb9a"
 
 
 def split_encoder(name):
@@ -34,11 +34,11 @@ def load(encoder, device):
     encoder = split_encoder(encoder)[0]
     if encoder == "gemma":
         from transformers import Gemma4UnifiedModel
-        tok = AutoTokenizer.from_pretrained(GEMMA, local_files_only=True)
-        model = Gemma4UnifiedModel.from_pretrained(GEMMA, dtype=torch.bfloat16, device_map=device, local_files_only=True)
+        tok = AutoTokenizer.from_pretrained(gemma_path(), local_files_only=True)
+        model = Gemma4UnifiedModel.from_pretrained(gemma_path(), dtype=torch.bfloat16, device_map=device, local_files_only=True)
     else:
         from transformers import AutoModel
-        ref = json.loads((ROOT / "official_benchmark/qwen_reference.json").read_text())
+        ref = qwen_reference()
         tok = AutoTokenizer.from_pretrained(ref["encoder_path"], local_files_only=True)
         if tok.pad_token_id is None:
             tok.pad_token = tok.eos_token

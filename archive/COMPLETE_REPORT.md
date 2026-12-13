@@ -387,7 +387,7 @@ Potential improvement:
 
 **Key insight:** The training objective and data type matter significantly. Agent-style trajectory training (Stage 3) outperforms direct Q&A training (Stage 1) on the T-Rex task, even though Stage 1 had better validation metrics.
 
-**For Claude's review:**
+**For review:**
 - Consider why Stage 3 achieves perfect survival with such high scores
 - Analyze the difference between 100% survival (Stage 3) vs 40% survival (CLM)
 - Explore whether the higher latency is acceptable for the improved performance

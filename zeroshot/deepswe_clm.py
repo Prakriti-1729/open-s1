@@ -13,14 +13,16 @@ from pathlib import Path
 import pyarrow.parquet as pq
 import torch, torch.nn.functional as F
 
-sys.path.insert(0, "/home/praks/work/system-one/official_benchmark")
+ROOT = Path(__file__).resolve().parents[1]  # repo root
+sys.path.insert(0, str(ROOT / "official_benchmark"))
 import official_qwen_heads as official  # noqa: E402
 
 HUB = Path.home() / ".cache/huggingface/hub"
 FT = glob.glob(str(HUB / "models--Contrastive-LM--deepswe-clm-heads-8k/snapshots/*/best_head.pt"))[0]
 HELDOUT = json.load(open(glob.glob(str(HUB / "models--Contrastive-LM--deepswe-clm-heads-8k/snapshots/*/heldout_tasks.json"))[0]))
 HELDOUT = set(HELDOUT if isinstance(HELDOUT, list) else HELDOUT.get("tasks", HELDOUT.get("heldout_tasks")))
-BASE = json.load(open("/home/praks/work/system-one/official_benchmark/qwen_reference.json"))["head_path"]
+from hub import qwen_reference  # noqa: E402
+BASE = qwen_reference()["head_path"]
 
 
 def heads(path, dev):

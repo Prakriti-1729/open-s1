@@ -2,8 +2,8 @@
 # Hard negatives on the other two Gemma 3M seeds, same recipe as stage2g_hn_s0 (see its history.json config):
 # init from the seed's best_replay.pt, 6 epochs at 3e-5, stage2_cache_aligned (3 Gemini negatives per pair, first 1M
 # pairs), weight 2. Waits for the dev_seeds_more sweep to finish, then plays every epoch on validation seeds 100-104.
-cd /home/praks/work/system-one
-PY=/home/praks/work/envs/si-env/bin/python
+cd "$(dirname "$0")/.." || exit 1
+PY=${PYTHON:-python}
 until grep -aq '^ALL_DONE' logs/dev_seeds_more_resume.log; do sleep 60; done
 run() {  # seed device
   $PY train_stage1.py --format gemma --data stage1_cache stage1_cache_extra_2m --max-pairs 3000000 \

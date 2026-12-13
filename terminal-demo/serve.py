@@ -96,7 +96,8 @@ def main():
     config_path = args.config.resolve()
     config = json.loads(config_path.read_text(encoding="utf-8"))
     for key in ("checkpoint", "backbone"):
-        if key in config:
+        # Paths are relative to the config file; a backbone may also be a Hugging Face Hub id.
+        if key in config and (key == "checkpoint" or (config_path.parent / config[key]).exists()):
             config[key] = str(config_path.parent / config[key])
     module, factory = config["adapter"].split(":", 1)
     load_model = getattr(importlib.import_module(module), factory)

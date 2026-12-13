@@ -5,6 +5,7 @@ For synthetic T-Rex states (obstacle x distance), compare the score of a safe ca
 unsafe candidate under several wordings. Reports the fraction of states where the SAFE text wins
 (50% = can't tell them apart, below 50% = reads the labels backwards).
 """
+from pathlib import Path
 import json
 import sys
 
@@ -71,7 +72,7 @@ def swap_heads(brain, path):
 
 
 if __name__ == "__main__":
-    root = "/home/praks/work/system-one/"
+    root = str(Path(__file__).resolve().parents[1]) + "/"
     ckpts = {"stage1": root + "stage1_head_training_3m_lr3e5/best.pt",
              "stage2": root + "stage2_head_training_v2/best.pt",
              "stage3": root + "stage3_head_training_now/best.pt"}

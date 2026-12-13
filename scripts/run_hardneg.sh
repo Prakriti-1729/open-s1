@@ -3,8 +3,8 @@
 # 3M pairs they are aligned with, 6 epochs at 3e-5, starting from finished Stage 1 checkpoints:
 #   rescue : Day 1 run's last epoch (60 test deaths)
 #   improve: 3M rerun's replay-best epoch (2 test deaths)
-cd /home/praks/work/system-one
-PY=/home/praks/work/envs/si-env/bin/python
+cd "$(dirname "$0")/.." || exit 1
+PY=${PYTHON:-python}
 until grep -aq '^DONE' logs/qwen_hardneg_download.log; do sleep 30; done
 run() {
   $PY train_stage1.py --format qwen --data qwen_pretrain_cache/shard_00 --max-pairs 3000000 --init "$2" \

@@ -1,7 +1,7 @@
 #!/bin/bash
 # 10M seeds 1 and 2, one at a time (164 GB of RAM each), after the 6M seed runs free their memory.
-cd /home/praks/work/system-one
-PY=/home/praks/work/envs/si-env/bin/python
+cd "$(dirname "$0")/.." || exit 1
+PY=${PYTHON:-python}
 while pgrep -f "out stage1_qwen_6m_s" >/dev/null; do sleep 30; done
 for sd in 1 2; do
   $PY train_stage1.py --format qwen --data qwen_pretrain_cache/shard_00 qwen_pretrain_cache/shard_01 \

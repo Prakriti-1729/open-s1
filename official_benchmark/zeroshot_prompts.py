@@ -12,12 +12,13 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 
-sys.path.insert(0, "/home/praks/work/system-one/official_benchmark/clm_reference/examples/t_rex")
+ROOT = Path(__file__).resolve().parents[1]  # repo root
+sys.path.insert(0, str(ROOT / "official_benchmark/clm_reference/examples/t_rex"))
 from trex.engine import FPS
 from trex.planner import snapshot
 
 # Import the encoder from benchmark_honest.py
-sys.path.insert(0, "/home/praks/work/system-one/official_benchmark")
+sys.path.insert(0, str(ROOT / "official_benchmark"))
 from benchmark_honest import SystemOneBrain, SystemOneBackend
 
 
@@ -103,7 +104,7 @@ def get_template_functions():
 
 def load_stage3_checkpoint():
     """Load Stage 3 checkpoint and setup encoder."""
-    checkpoint_path = "/home/praks/work/system-one/stage3_head_training_now/best.pt"
+    checkpoint_path = str(ROOT / "stage3_head_training_now/best.pt")
     device = "cuda:0"
     
     # Create brain to load checkpoint
@@ -114,7 +115,7 @@ def load_stage3_checkpoint():
 
 def load_planner_data():
     """Load planner data from pickle file."""
-    data_path = Path("/home/praks/work/system-one/official_benchmark/data/planner_data.pkl")
+    data_path = Path(str(ROOT / "official_benchmark/data/planner_data.pkl"))
     
     if not data_path.exists():
         print(f"Error: Data file not found at {data_path}")
@@ -288,11 +289,11 @@ def main():
     print("STEP 1: Print Stage 3 Training Data Examples")
     print("=" * 60)
     
-    print("\nStage 3 training data path: /home/praks/work/system-one/stage3_agent_cache/")
+    print(f"\nStage 3 training data path: {ROOT}/stage3_agent_cache/")
     print("Note: Data stored as 3840-dim embeddings (not raw text)")
     
     # Load a sample chunk to show structure
-    data_path = Path("/home/praks/work/system-one/stage3_agent_cache/chunk_000000.pt")
+    data_path = Path(str(ROOT / "stage3_agent_cache/chunk_000000.pt"))
     with open(data_path, 'rb') as f:
         buffer = __import__('io').BytesIO(f.read())
     chunk = torch.load(buffer, map_location="cpu")
@@ -308,7 +309,7 @@ def main():
         print(f"  Sample {i+1}: state emb shape={state_emb.shape}, action emb shape={action_emb.shape}")
     
     # Get training data from checkpoint
-    checkpoint_path = "/home/praks/work/system-one/stage3_head_training_now/best.pt"
+    checkpoint_path = str(ROOT / "stage3_head_training_now/best.pt")
     with open(checkpoint_path, 'rb') as f:
         buffer = __import__('io').BytesIO(f.read())
     checkpoint = torch.load(buffer, map_location="cpu")
@@ -362,13 +363,13 @@ def main():
     print(f"\nChance baseline (binary jump vs run): {chance:.1f}%")
     
     # Save text cache
-    cache_path = Path("/home/praks/work/system-one/official_benchmark/data/text_cache.pt")
+    cache_path = Path(str(ROOT / "official_benchmark/data/text_cache.pt"))
     cache_path.parent.mkdir(parents=True, exist_ok=True)
     torch.save(cache, cache_path)
     print(f"\nText cache saved to: {cache_path}")
     
     # Save results
-    results_path = Path("/home/praks/work/system-one/official_benchmark/results/zeroshot_results.json")
+    results_path = Path(str(ROOT / "official_benchmark/results/zeroshot_results.json"))
     results_path.parent.mkdir(parents=True, exist_ok=True)
     with open(results_path, 'w') as f:
         json.dump(results, f, indent=2)
